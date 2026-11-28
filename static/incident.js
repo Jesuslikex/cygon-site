@@ -8,8 +8,8 @@ const currency = new Intl.NumberFormat("en-US", {style: "currency", currency: "U
 const fullDate = new Intl.DateTimeFormat("en-GB", {dateStyle: "medium", timeZone: "UTC"});
 const dateAndTime = new Intl.DateTimeFormat("en-GB", {dateStyle: "medium", timeStyle: "short", timeZone: "UTC"});
 
-function amount(value) {
-  return Number.isFinite(value) ? "≈ " + currency.format(value) : "Undisclosed";
+function amount(value, lowerBound) {
+  return Number.isFinite(value) ? (lowerBound ? "> " : "≈ ") + currency.format(value) : "Undisclosed";
 }
 
 function element(tag, value) {
@@ -37,7 +37,8 @@ function show(row) {
   el("incident-summary").textContent = row.summary || "";
   el("incident-summary").hidden = !row.summary;
   el("loss-heading").textContent = row.amountLabel || "Latest reported loss";
-  el("current-loss").textContent = amount(row.amount);
+  el("current-loss").textContent = amount(row.amount, row.lowerBound);
+  el("loss-context").textContent = row.amountContext || (row.lowerBound ? "Reported USD lower bound" : "USD estimate");
   document.title = row.name + " | Cygon";
 
   const history = [...(row.lossHistory || [])].reverse();
@@ -60,7 +61,7 @@ function show(row) {
     const item = document.createElement("li");
     const date = element("time", fullDate.format(new Date(figure.date)));
     date.dateTime = figure.date;
-    item.append(element("span", figure.label), element("strong", amount(figure.amount)), date);
+    item.append(element("span", figure.label), element("strong", figure.display || amount(figure.amount, figure.lowerBound)), date);
     const source = sourceLink(figure.source, figure.publisher + " report");
     if (source) item.append(source);
     el("fund-figures").append(item);
@@ -75,10 +76,11 @@ function show(row) {
     const stamp = element("time", displayDate);
     stamp.dateTime = entry.date;
     const detail = document.createElement("div");
-    detail.append(element("strong", amount(entry.amount)), element("small", entry.kind));
+    detail.append(element("strong", amount(entry.amount, entry.lowerBound)), element("small", entry.kind));
     const prior = history[index + 1];
     const previousAmount = prior?.amount;
-    if (entry.series === prior?.series && Number.isFinite(entry.amount) && Number.isFinite(previousAmount) && entry.amount !== previousAmount) {
+    if (entry.series === prior?.series && !entry.lowerBound && !prior?.lowerBound &&
+        Number.isFinite(entry.amount) && Number.isFinite(previousAmount) && entry.amount !== previousAmount) {
       const change = entry.amount - previousAmount;
       detail.append(element("small", (change > 0 ? "+" : "−") + currency.format(Math.abs(change)) + " vs. previous estimate"));
     }

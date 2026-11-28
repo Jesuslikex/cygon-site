@@ -16,6 +16,14 @@ BINANCE_UPDATE = "https://www.binance.com/en-AE/support/announcement/detail/d330
 BINANCE_FINDINGS = "https://www.binance.com/en/blog/community/3229153443759566763"
 BYBIT_FBI = "https://www.fbi.gov/investigate/cyber/alerts/2025/north-korea-responsible-for-1-5-billion-bybit-hack"
 BYBIT_TIMELINE = "https://www.bybit.com/en/learn/this-week-in-bybit/bybit-security-incident-timeline"
+EULER_FOUNDATION = "https://forum.euler.finance/t/special-announcement/900"
+EULER_LABS = "https://euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery"
+HARMONY_FBI = "https://www.fbi.gov/news/press-releases/fbi-confirms-lazarus-group-cyber-actors-responsible-for-harmonys-horizon-bridge-currency-theft"
+RONIN_SEIZURE = "https://www.chainalysis.com/blog/axie-infinity-ronin-bridge-dprk-hack-seizure/"
+RONIN_TESTIMONY = "https://www.congress.gov/117/meeting/house/115144/witnesses/HHRG-117-BA10-Wstate-RedbordA-20220920.pdf"
+BITFINEX_REPORT = "https://blog.bitfinex.com/announcements/bitfinex-announces-sizable-token-equity-exchange-customers/"
+BITFINEX_DOJ = "https://www.justice.gov/usao-dc/pr/two-arrested-alleged-conspiracy-launder-45-billion-stolen-cryptocurrency"
+BITFINEX_AFFIDAVIT = "https://www.justice.gov/archives/opa/press-release/file/1470211/dl?inline="
 NOTABLE = (
     {
         "name": "Binance",
@@ -53,6 +61,78 @@ NOTABLE = (
              "label": "FBI public advisory", "kind": "Published estimate", "series": "FBI"},
             {"date": "2025-03-03", "amount": 1_460_000_000, "source": BYBIT_TIMELINE,
              "label": "Bybit incident chronology", "kind": "Published estimate", "series": "Bybit"},
+        ],
+    },
+    {
+        "name": "Euler Finance",
+        "date": "2023-03-13",
+        "amount": 197_000_000,
+        "source": EULER_LABS,
+        "publisher": "Euler Labs",
+        "summary": "Euler V1 lost assets in a March 2023 exploit. The Euler Foundation later confirmed that all recoverable funds had been returned.",
+        "fundStatus": [
+            {"label": "Return reported", "display": "All recoverable funds", "date": "2023-04-03",
+             "source": EULER_FOUNDATION, "publisher": "Euler Foundation"},
+        ],
+        "lossHistory": [
+            {"date": "2023-04-04", "amount": 200_000_000, "source": EULER_FOUNDATION,
+             "label": "Euler Foundation announcement", "kind": "Published estimate", "series": "Euler Foundation"},
+            {"date": "2024-01-10", "amount": 197_000_000, "source": EULER_LABS,
+             "label": "Euler Labs retrospective", "kind": "Published estimate", "series": "Euler Labs"},
+        ],
+    },
+    {
+        "name": "Harmony Horizon Bridge",
+        "date": "2022-06-24",
+        "amount": 100_000_000,
+        "source": HARMONY_FBI,
+        "publisher": "FBI",
+        "summary": "The FBI attributed the roughly $100 million theft from Harmony’s Horizon Bridge to the Lazarus Group.",
+        "fundStatus": [
+            {"label": "Portion reported frozen", "date": "2023-01-23",
+             "source": HARMONY_FBI, "publisher": "FBI"},
+        ],
+        "lossHistory": [
+            {"date": "2023-01-23", "amount": 100_000_000, "source": HARMONY_FBI,
+             "label": "FBI attribution statement", "kind": "Published estimate", "series": "FBI"},
+        ],
+    },
+    {
+        "name": "Ronin Bridge",
+        "date": "2022-03-23",
+        "amount": 600_000_000,
+        "lowerBound": True,
+        "source": RONIN_SEIZURE,
+        "publisher": "Chainalysis",
+        "summary": "The bridge serving Axie Infinity was drained of ETH and USDC in March 2022. Chainalysis later reported that law enforcement and investigators had seized part of the stolen assets.",
+        "fundStatus": [
+            {"label": "Seized at time of report", "amount": 30_000_000, "lowerBound": True, "date": "2022-09-08",
+             "source": RONIN_SEIZURE, "publisher": "Chainalysis"},
+        ],
+        "lossHistory": [
+            {"date": "2022-09-08", "amount": 600_000_000, "lowerBound": True, "source": RONIN_SEIZURE,
+             "label": "Chainalysis seizure report", "kind": "Published lower bound", "series": "Chainalysis"},
+            {"date": "2022-09-20", "amount": 600_000_000, "lowerBound": True, "source": RONIN_TESTIMONY,
+             "label": "TRM Labs congressional testimony", "kind": "Published lower bound", "series": "TRM Labs"},
+        ],
+    },
+    {
+        "name": "Bitfinex",
+        "date": "2016-08-02",
+        "amount": 71_000_000,
+        "amountContext": "USD estimate at the time of the 2016 breach.",
+        "source": BITFINEX_AFFIDAVIT,
+        "publisher": "U.S. Department of Justice",
+        "summary": "Approximately 120,000 BTC were stolen from Bitfinex in 2016. U.S. authorities later seized more than 94,000 BTC associated with the theft.",
+        "fundStatus": [
+            {"label": "Seized at 2022 valuation", "amount": 3_600_000_000, "lowerBound": True, "date": "2022-02-08",
+             "source": BITFINEX_DOJ, "publisher": "U.S. Department of Justice"},
+        ],
+        "lossHistory": [
+            {"date": "2016-10-13", "amount": 70_000_000, "lowerBound": True, "source": BITFINEX_REPORT,
+             "label": "Bitfinex customer update", "kind": "2016 value · reported lower bound", "series": "Bitfinex"},
+            {"date": "2022-02-07", "amount": 71_000_000, "source": BITFINEX_AFFIDAVIT,
+             "label": "U.S. Department of Justice affidavit", "kind": "Retrospective estimate of 2016 value", "series": "DOJ"},
         ],
     },
 )

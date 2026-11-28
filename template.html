@@ -387,9 +387,9 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
         <p class="note hack-note">Checks every 15 minutes for incidents listed by both <a href="https://defillama.com/hacks" target="_blank" rel="noopener">DefiLlama</a> and <a href="https://hacked.slowmist.io/" target="_blank" rel="noopener">SlowMist</a>. Loss figures are reported estimates.</p>
       </div>
       <div class="panel">
-        <h3 class="label">Notable exchange breaches</h3>
+        <h3 class="label">Notable crypto incidents</h3>
         <ul class="vlist hack-list" id="notableHackList"></ul>
-        <p class="note hack-note">Official reports from the affected exchange or an investigating authority.</p>
+        <p class="note hack-note">Disclosures from affected projects, authorities, and investigators.</p>
       </div>
     </div>
     <div class="panel hack-archive">
@@ -565,7 +565,7 @@ safe('crypto hacks', () => {
       ? `<a href="${esc(source.href)}" target="_blank" rel="noopener">${esc(incident.publisher ? incident.publisher + ' report' : 'Incident reference')}</a>`
       : '';
     const loss = Number.isFinite(incident.amount) && incident.amount > 0
-      ? `<div class="hack-loss"><b title="${esc(dollars.format(incident.amount))} USD">~${esc(money.format(incident.amount))}</b><span>Reported loss · USD</span></div>`
+      ? `<div class="hack-loss"><b title="${esc(dollars.format(incident.amount))} USD">${incident.lowerBound ? '&gt;' : '~'}${esc(money.format(incident.amount))}</b><span>Reported loss · USD</span></div>`
       : '<div class="hack-loss"><span>Loss undisclosed</span></div>';
     return `<li><div>${name}<time class="meta" datetime="${esc(incident.date)}">${esc(dates.format(new Date(incident.date)))}</time></div>${loss}<div class="d">${link}</div></li>`;
   };

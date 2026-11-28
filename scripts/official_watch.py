@@ -61,6 +61,8 @@ def telegram_posts(get):
     if len(posts) < 3:
         raise ValueError("Telegram channel messages missing")
     for number, markup in zip(posts[1::2], posts[2::2]):
+        if "tgme_widget_message_forwarded_from" in markup:
+            continue
         stamp = re.search(r'<time datetime="([^"]+)"', markup)
         body = re.search(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', markup, re.S)
         if stamp and body:

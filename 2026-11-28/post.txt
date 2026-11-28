@@ -3,7 +3,7 @@ CYGON Threat of the Day · Nov 28
 🔴 Exploited in the wild: Drupal Core CVE-2026-136716 (CISA KEV)
 
 🌍 Most flagged IPs today: United States (40,419)
-🧨 Fresh CVE: TRENDnet TEW-751DR CVE-2026-138005, CVSS 10
+🧨 Fresh CVE: caronc apprise CVE-2026-138256, CVSS 8.3
 
 Live tracker 👉 https://cygon.xyz
 $CYGON #cybersecurity

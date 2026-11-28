@@ -1,0 +1,23 @@
+[Unit]
+Description=Refresh the Cygon crypto hacks feed
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=cygon-feed
+Group=cygon-feed
+WorkingDirectory=/var/lib/cygon-feed
+StateDirectory=cygon-feed
+StateDirectoryMode=0700
+ExecStart=/bin/sh /var/lib/cygon-feed/refresh-vps.sh sesh-video-test-timer
+TimeoutStartSec=100s
+Nice=15
+IOSchedulingClass=idle
+CPUQuota=15%
+MemoryMax=192M
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes

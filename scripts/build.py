@@ -181,13 +181,15 @@ def cve_part(D):
 
 
 STATUS_HOSTS = [h for _, h in json.load(open(os.path.join(ROOT, "scripts", "services.json")))]
+STATUS_API_HOSTS = {"status.zoom.us": "www.zoomstatus.com"}
 
 
 def status_part(D):
     out = []
     for h in STATUS_HOSTS:
         try:
-            req = urllib.request.Request(f"https://{h}/api/v2/summary.json", headers={**UA, "Origin": "https://jesuslikex.github.io"})
+            api_host = STATUS_API_HOSTS.get(h, h)
+            req = urllib.request.Request(f"https://{api_host}/api/v2/summary.json", headers={**UA, "Origin": "https://cygon.xyz"})
             with urllib.request.urlopen(req, timeout=20) as r:
                 cors = r.headers.get("Access-Control-Allow-Origin")
                 j = json.loads(r.read())
@@ -294,7 +296,7 @@ def fill_csp(html):
         digest = base64.b64encode(hashlib.sha256(body.encode()).digest()).decode()
         hashes.append(f"'sha256-{digest}'")
     html = html.replace("/*CSP_SCRIPT*/", " ".join(hashes))
-    connect = [f"https://{h}" for h in STATUS_HOSTS] + [hacks.SNAPSHOT_URL]
+    connect = [f"https://{host}" for host in sorted(set(STATUS_HOSTS) | set(STATUS_API_HOSTS.values()))] + [hacks.SNAPSHOT_URL]
     return html.replace("/*CSP_CONNECT*/", " ".join(connect))
 
 
@@ -306,6 +308,7 @@ def main():
     ok, failed = 0, []
     D["notableHacks"] = [hacks.with_observation(row, None) for row in hacks.NOTABLE]
     D["hacksFeedUrl"] = hacks.SNAPSHOT_URL
+    D["statusApiHosts"] = STATUS_API_HOSTS
     feeds = (
         ("ipsum", lambda: ipsum_part(D, centroids)),
         ("kev", lambda: kev_part(D)),

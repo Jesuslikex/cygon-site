@@ -1031,7 +1031,8 @@ safe('status', ()=>{
     await Promise.all(SVC.map(async ([n,h])=>{
       try{
         const ctl = new AbortController(); const to = setTimeout(()=>ctl.abort(), 8000);
-        const r = await fetch(`https://${h}/api/v2/summary.json`, {cache:'no-store', signal: ctl.signal});
+        const apiHost = D.statusApiHosts?.[h] || h;
+        const r = await fetch(`https://${apiHost}/api/v2/summary.json`, {cache:'no-store', signal: ctl.signal});
         clearTimeout(to);
         if(!r.ok) return;
         const j = await r.json();

@@ -1,0 +1,107 @@
+"use strict";
+
+const feedUrl = "https://raw.githubusercontent.com/Jesuslikex/cygon-site/refs/heads/hacks-feed/hacks.json";
+const el = id => document.getElementById(id);
+const seed = JSON.parse(el("incident-record").textContent);
+const id = seed?.id || new URLSearchParams(location.search).get("id");
+const currency = new Intl.NumberFormat("en-US", {style: "currency", currency: "USD", maximumFractionDigits: 0});
+const fullDate = new Intl.DateTimeFormat("en-GB", {dateStyle: "medium", timeZone: "UTC"});
+const dateAndTime = new Intl.DateTimeFormat("en-GB", {dateStyle: "medium", timeStyle: "short", timeZone: "UTC"});
+
+function amount(value) {
+  return Number.isFinite(value) ? "≈ " + currency.format(value) : "Undisclosed";
+}
+
+function element(tag, value) {
+  const node = document.createElement(tag);
+  node.textContent = value;
+  return node;
+}
+
+function sourceLink(url, label) {
+  try {
+    const target = new URL(url);
+    if (target.protocol !== "https:" || target.username || target.password) return null;
+    const anchor = element("a", label);
+    anchor.href = target.href;
+    anchor.rel = "noopener";
+    return anchor;
+  } catch {
+    return null;
+  }
+}
+
+function show(row) {
+  el("incident-name").textContent = row.name;
+  el("incident-date").textContent = "Incident date · " + fullDate.format(new Date(row.date));
+  el("current-loss").textContent = amount(row.amount);
+  document.title = row.name + " | Cygon";
+
+  const history = [...(row.lossHistory || [])].reverse();
+  const sources = new Map([[row.source, row.publisher || "Incident reference"]]);
+  for (const entry of history) sources.set(entry.source, entry.label);
+  if (!row.publisher) sources.set("https://hacked.slowmist.io/", "SlowMist catalog");
+  el("sources").replaceChildren();
+  for (const [url, label] of sources) {
+    const link = sourceLink(url, label);
+    if (!link) continue;
+    const item = document.createElement("li");
+    item.append(link);
+    el("sources").append(item);
+  }
+
+  el("timeline").replaceChildren();
+  for (const entry of history) {
+    const item = document.createElement("li");
+    const displayDate = entry.date.includes("T")
+      ? dateAndTime.format(new Date(entry.date)) + " UTC"
+      : fullDate.format(new Date(entry.date));
+    const stamp = element("time", displayDate);
+    stamp.dateTime = entry.date;
+    const detail = document.createElement("div");
+    detail.append(element("strong", amount(entry.amount)), element("small", entry.kind));
+    const link = sourceLink(entry.source, entry.label);
+    if (link) detail.append(link);
+    item.append(stamp, detail);
+    el("timeline").append(item);
+  }
+  if (!history.length) el("timeline").append(element("li", "No dated estimates available."));
+  el("status").hidden = true;
+  el("record").hidden = false;
+  el("share").hidden = false;
+}
+
+async function load() {
+  if (seed) show(seed);
+  if (seed?.publisher) return;
+  if (!id) {
+    el("status").textContent = "Choose an incident from the Cygon hacks feed.";
+    return;
+  }
+  try {
+    const response = await fetch(feedUrl, {cache: "no-store", signal: AbortSignal.timeout(10000)});
+    if (!response.ok) throw new Error("Feed unavailable");
+    const snapshot = await response.json();
+    const latest = (snapshot.archive || snapshot.incidents).find(row => row.id === id);
+    if (latest) {
+      const latestDate = latest.lossHistory?.at(-1)?.date || "";
+      const seedDate = seed?.lossHistory?.at(-1)?.date || "";
+      if (!seed || latestDate >= seedDate) show(latest);
+    } else if (!seed) {
+      el("status").textContent = "Incident not found. Open the latest link from the Cygon hacks feed.";
+    }
+  } catch {
+    if (!seed) el("status").textContent = "Incident data is temporarily unavailable. Refresh to try again.";
+  }
+}
+
+el("share").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(location.href);
+    el("share").textContent = "Link copied";
+  } catch {
+    el("share").textContent = "Copy the URL from your address bar";
+  }
+});
+
+load();

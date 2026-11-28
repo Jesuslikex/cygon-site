@@ -20,10 +20,14 @@ path = Path(sys.argv[1])
 previous = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 incidents = hacks.collect(get, dt.datetime.now(dt.timezone.utc).date())
 checked = dt.datetime.now(dt.timezone.utc).replace(second=0, microsecond=0)
+stamp = checked.strftime("%Y-%m-%dT%H:%MZ")
+archive = hacks.merge_archive(previous.get("archive", previous.get("incidents", [])),
+                              incidents, previous.get("checked"), stamp)
+by_incident = {(hacks.name_key(row["name"]), row["date"]): row for row in archive}
 snapshot = {
-    "checked": checked.strftime("%Y-%m-%dT%H:%MZ"),
-    "incidents": incidents,
-    "archive": hacks.merge_archive(previous.get("archive", previous.get("incidents", [])), incidents),
+    "checked": stamp,
+    "incidents": [by_incident[hacks.name_key(row["name"]), row["date"]] for row in incidents],
+    "archive": archive,
     "trigger": os.environ.get("CYGON_TRIGGER", "github-actions"),
 }
 if previous.get("checked"):

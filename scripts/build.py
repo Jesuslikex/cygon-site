@@ -9,6 +9,7 @@ when it gets old, and scripts/health.py fails the workflow so GitHub raises an a
 """
 import bisect, collections, datetime as dt, ipaddress, json, os, random, sys, urllib.request
 import hacks
+from incident_pages import build_pages
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "site")
@@ -303,7 +304,7 @@ def main():
     fresh = D.setdefault("fresh", {})
     prev_snap = D.get("snapshot")
     ok, failed = 0, []
-    D["notableHacks"] = hacks.NOTABLE
+    D["notableHacks"] = [hacks.with_observation(row, None) for row in hacks.NOTABLE]
     D["hacksFeedUrl"] = hacks.SNAPSHOT_URL
     feeds = (
         ("ipsum", lambda: ipsum_part(D, centroids)),
@@ -332,6 +333,10 @@ def main():
     except Exception as ex:
         D.pop("tod", None)
         print("threat of the day unavailable:", ex, file=sys.stderr)
+    for key in ("hacks", "hackArchive"):
+        if key in D:
+            D[key] = [hacks.with_observation(row, fresh.get("hacks")) for row in D[key]]
+    D["incidentPages"] = build_pages(ROOT, OUT, D)
     tpl = open(os.path.join(ROOT, "template.html")).read()
     blob = json.dumps(D, separators=(",", ":")).replace("</", "<\\/")
     html = tpl.replace("/*DATA*/null/*END*/", blob)

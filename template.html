@@ -543,6 +543,11 @@ safe('crypto hacks', () => {
     day:'numeric', month:'short', year:'numeric', timeZone:'UTC'
   });
   const row = incident => {
+    const id = incident.id;
+    const page = (D.incidentPages || []).includes(id)
+      ? `/incidents/${encodeURIComponent(id)}/`
+      : `/incidents/?id=${encodeURIComponent(id)}`;
+    const name = id ? `<a class="id" href="${esc(page)}">${esc(incident.name)}</a>` : `<b>${esc(incident.name)}</b>`;
     const source = new URL(incident.source);
     const link = source.protocol === 'https:'
       ? `<a href="${esc(source.href)}" target="_blank" rel="noopener">${esc(incident.publisher || 'Incident reference')}</a>`
@@ -550,7 +555,7 @@ safe('crypto hacks', () => {
     const loss = Number.isFinite(incident.amount) && incident.amount > 0
       ? `<div class="hack-loss"><b title="${esc(dollars.format(incident.amount))} USD">~${esc(money.format(incident.amount))}</b><span>Reported loss · USD</span></div>`
       : '<div class="hack-loss"><span>Loss undisclosed</span></div>';
-    return `<li><div><b>${esc(incident.name)}</b><time class="meta" datetime="${esc(incident.date)}">${esc(dates.format(new Date(incident.date)))}</time></div>${loss}<div class="d">${link}</div></li>`;
+    return `<li><div>${name}<time class="meta" datetime="${esc(incident.date)}">${esc(dates.format(new Date(incident.date)))}</time></div>${loss}<div class="d">${link}</div></li>`;
   };
   const archive = () => {
     const rows = [...(D.hackArchive || D.hacks || []), ...(D.notableHacks || [])];

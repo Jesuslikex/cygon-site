@@ -10,21 +10,35 @@ from urllib.parse import urlsplit
 DEFILLAMA = "https://api.llama.fi/hacks"
 SLOWMIST = "https://hacked.slowmist.io/"
 SNAPSHOT_URL = "https://raw.githubusercontent.com/Jesuslikex/cygon-site/refs/heads/hacks-feed/hacks.json"
+DEFILLAMA_CATALOG = "https://defillama.com/hacks"
 
+BINANCE_UPDATE = "https://www.binance.com/en-AE/support/announcement/detail/d3306d9dca5243548c813b605e1d1751"
+BINANCE_FINDINGS = "https://www.binance.com/en/blog/community/3229153443759566763"
+BYBIT_FBI = "https://www.fbi.gov/investigate/cyber/alerts/2025/north-korea-responsible-for-1-5-billion-bybit-hack"
 NOTABLE = (
     {
         "name": "Binance",
         "date": "2026-10-29",
-        "amount": 6_300_000_000,
-        "source": "https://www.binance.com/en/blog/community/3229153443759566763",
+        "amount": 6_340_000_000,
+        "source": BINANCE_FINDINGS,
         "publisher": "Binance",
+        "lossHistory": [
+            {"date": "2026-10-30", "amount": 6_300_000_000, "source": BINANCE_UPDATE,
+             "label": "Binance security update", "kind": "Published estimate"},
+            {"date": "2026-11-03", "amount": 6_340_000_000, "source": BINANCE_FINDINGS,
+             "label": "Binance initial findings", "kind": "Published estimate"},
+        ],
     },
     {
         "name": "Bybit",
         "date": "2025-02-21",
         "amount": 1_500_000_000,
-        "source": "https://www.fbi.gov/investigate/cyber/alerts/2025/north-korea-responsible-for-1-5-billion-bybit-hack",
+        "source": BYBIT_FBI,
         "publisher": "FBI",
+        "lossHistory": [
+            {"date": "2025-02-26", "amount": 1_500_000_000, "source": BYBIT_FBI,
+             "label": "FBI public advisory", "kind": "Published estimate"},
+        ],
     },
 )
 
@@ -38,18 +52,35 @@ def name_key(name):
     return ALIASES.get(key, key)
 
 
-def merge_archive(previous, latest):
+def incident_id(row):
+    return row.get("id") or f"{row['date']}-{name_key(row['name'])}"
+
+
+def with_observation(row, checked):
+    history = list(row.get("lossHistory", ()))
+    amount = row.get("amount")
+    if checked and (not history or history[-1]["amount"] != amount):
+        history.append({"date": checked, "amount": amount, "source": DEFILLAMA_CATALOG,
+                        "label": "DefiLlama catalog", "kind": "Recorded by Cygon"})
+    return {**row, "id": incident_id(row), "lossHistory": history}
+
+
+def merge_archive(previous, latest, previous_checked=None, checked=None):
     """Replace revised reports while keeping incidents that leave the catalogs."""
     rows = {}
     by_source = {}
-    for row in [*previous, *latest]:
+    baseline = [with_observation(row, previous_checked) for row in previous]
+    for row in [*baseline, *latest]:
         name = name_key(row["name"])
         key = (name, row["date"])
         ref = (name, row["source"])
         old = by_source.get(ref)
+        prior = rows.get(key) or rows.get(old)
         if old and old != key:
             rows.pop(old, None)
-        rows[key] = row
+        if prior:
+            row = {**row, "id": incident_id(prior), "lossHistory": prior.get("lossHistory", [])}
+        rows[key] = with_observation(row, checked)
         by_source[ref] = key
     return sorted(rows.values(), key=lambda row: (row["date"], row["name"]), reverse=True)
 

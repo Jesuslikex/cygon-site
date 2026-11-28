@@ -1,8 +1,9 @@
-CYGON Threat of the Day · Nov 27
+CYGON Threat of the Day · Nov 28
 
-🌍 United States hosts the most IPs on today's blocklists: 40,694 (28% of 145,238).
+🔴 Exploited in the wild: Drupal Core CVE-2026-136716 (CISA KEV)
 
-🔴 Exploited in the wild: Vates Xen Orchestra CVE-2026-133469 (CISA KEV)
+🌍 Most flagged IPs today: United States (40,419)
+🧨 Fresh CVE: TRENDnet TEW-751DR CVE-2026-138005, CVSS 10
 
 Live tracker 👉 https://cygon.xyz
 $CYGON #cybersecurity

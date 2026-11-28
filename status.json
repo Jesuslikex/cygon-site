@@ -3691,6 +3691,14 @@
      "start": "2026-11-17T20:05:29Z",
      "status": "resolved"
     },
+    "gi1o8ptw764t": {
+     "end": "2026-11-28T15:07:10Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/gi1o8ptw764t",
+     "name": "Increased HTTP 5xx Errors in Bangkok, Thailand region",
+     "start": "2026-11-28T14:33:43Z",
+     "status": "resolved"
+    },
     "h6fgl47h6iht": {
      "end": "2026-10-28T21:12:24Z",
      "impact": "minor",

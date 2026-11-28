@@ -6,7 +6,7 @@
 <!-- Pages can't send security headers, so the policy lives here. build.py fills in the hashes of the inline scripts and the status hosts. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' /*CSP_SCRIPT*/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self'; connect-src 'self' /*CSP_CONNECT*/; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>$CYGON Threat Monitor · Live cyber attack tracker</title>
+<title>$CYGON Threat Monitor · Crypto hacks and internet threats</title>
 <meta name="description" content="Track confirmed crypto hacks, reported USD losses, exploited vulnerabilities and service outages with Cygon.">
 <link rel="canonical" href="https://cygon.xyz/">
 <meta name="robots" content="index,follow">
@@ -68,7 +68,7 @@ nav a:hover{color:var(--fg);background:var(--panel-2)}
 
 /* hero */
 .hero{padding-block:28px 8px}
-.hero-top{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr) auto;gap:16px 32px;align-items:center;margin-bottom:18px}
+.hero-top{display:grid;grid-template-columns:minmax(0,226px) minmax(0,1fr) minmax(0,252px);gap:16px 26px;align-items:center;margin-bottom:22px}
 .hero-logo{position:relative;background:radial-gradient(closest-side at 50% 42%,color-mix(in srgb,var(--brand) 16%,transparent),transparent)}
 .logo-vid{display:block;width:100%;height:auto;aspect-ratio:480/376;mix-blend-mode:screen}
 .wordmark{font-style:italic;background:linear-gradient(180deg,#ffffff 0%,#c3c8cf 55%,#8c9199 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -77,12 +77,13 @@ nav a:hover{color:var(--fg);background:var(--panel-2)}
 h1{font:700 clamp(30px,5.4vw,58px)/.98 var(--f-display);letter-spacing:.01em;margin:6px 0 0;text-wrap:balance;text-transform:uppercase}
 h1 em{font-style:normal;color:var(--brand);text-shadow:0 0 24px color-mix(in srgb,var(--brand) 45%,transparent)}
 .hero p{margin:10px 0 0;color:var(--muted);max-width:56ch}
-.severity{display:grid;gap:6px;justify-items:end;text-align:right}
-.sev-val{font:700 26px/1 var(--f-display);color:var(--brand);letter-spacing:.06em}
-.sev-scale{display:flex;gap:3px}
-.sev-scale span{width:26px;height:6px;background:var(--line-2)}
-.sev-scale span.on{background:var(--amber)}
-.sev-scale span.on.hot{background:var(--crit)}
+.hero-incident{display:grid;gap:8px;padding:16px;border-radius:6px;border:1px solid color-mix(in srgb,var(--brand) 40%,var(--line));background:linear-gradient(140deg,#1b1014,var(--panel));color:var(--fg);text-decoration:none}
+.hero-incident[hidden]{display:none}
+.hero-incident:hover,.hero-incident:focus-visible{border-color:var(--brand)}
+.hero-incident strong{font:700 22px/1.1 var(--f-display);overflow-wrap:anywhere}
+.hero-incident b{color:var(--amber);font:700 17px var(--f-mono)}
+.hero-incident .label{line-height:1.3}
+.hero-incident .incident-cta{color:var(--ice);font:600 11px var(--f-mono)}
 
 .mapbox{position:relative;border:1px solid var(--line);background:radial-gradient(ellipse at 50% 45%,#1c0809 0%,#030303 70%);border-radius:6px;overflow:hidden}
 #map{display:block;width:100%;height:auto;aspect-ratio:16/9;max-width:100%;cursor:grab;touch-action:pan-y}
@@ -224,8 +225,8 @@ footer .wrap{display:grid;gap:8px}
 footer p{margin:0;max-width:90ch}
 
 @media (max-width:980px){.grid3{grid-template-columns:1fr 1fr}.grid3 .panel:first-child{grid-column:1/-1}.outages{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:980px){.hero-top{grid-template-columns:minmax(0,200px) minmax(0,1fr)}.severity{grid-column:1/-1;justify-items:start;text-align:left}}
-@media (max-width:720px){.hero-top{grid-template-columns:1fr}.hero-logo{max-width:280px;margin:0 auto}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2,.token{grid-template-columns:1fr}nav{order:3;width:100%;margin:0 -4px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}nav::-webkit-scrollbar{display:none}.bar{gap:10px 16px}.live{margin-left:auto}.severity{justify-items:start;text-align:left}}
+@media (max-width:980px){.hero-top{grid-template-columns:minmax(0,200px) minmax(0,1fr)}.hero-incident{grid-column:1/-1}}
+@media (max-width:720px){.hero-top{grid-template-columns:1fr}.hero-logo{max-width:158px;margin:0 auto}.hero-copy{text-align:center}.hero-copy p{margin-inline:auto}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2,.token{grid-template-columns:1fr}nav{order:3;width:100%;margin:0 -4px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}nav::-webkit-scrollbar{display:none}.bar{gap:10px 16px}.live{margin-left:auto}}
 @media (max-width:560px){.grid3{grid-template-columns:1fr}.outages{grid-template-columns:1fr}
   .tl::before{left:5px}.tl li{grid-template-columns:1fr;gap:2px;padding-left:24px}.tl li::before{left:1px}.tl .when{text-align:left}
   .map-legend,.map-tag{display:none}}
@@ -319,14 +320,14 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
       <div class="hero-copy">
         <div class="label">Cyber Polygon Watch · Solana</div>
         <h1>Crypto hacks and<br><em>internet threats.</em></h1>
-        <p>$CYGON tracks the real internet under fire: malicious IPs flagged across dozens of blocklists, vulnerabilities being exploited in the wild, and the outages that keep taking the world offline.</p>
+        <p>Source-linked crypto incidents and reported losses, exploited vulnerabilities, flagged IP activity and service outages.</p>
       </div>
-      <div class="severity" role="group" aria-label="Global threat level">
-        <span class="label">Threat level</span>
-        <span class="sev-val" id="sevVal">ELEVATED</span>
-        <div class="sev-scale" id="sevScale" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-        <span class="note" id="sevNote"></span>
-      </div>
+      <a class="hero-incident" id="heroIncident" hidden>
+        <span class="label" id="heroIncidentDate"></span>
+        <strong id="heroIncidentName"></strong>
+        <b id="heroIncidentLoss"></b>
+        <span class="incident-cta">Sources and loss timeline →</span>
+      </a>
     </div>
 
     <div class="stale-bar" id="staleBar" role="status" hidden></div>
@@ -542,12 +543,11 @@ safe('crypto hacks', () => {
   const dates = new Intl.DateTimeFormat('en-GB', {
     day:'numeric', month:'short', year:'numeric', timeZone:'UTC'
   });
+  const incidentUrl = id => (D.incidentPages || []).includes(id)
+    ? `/incidents/${encodeURIComponent(id)}/`
+    : `/incidents/?id=${encodeURIComponent(id)}`;
   const row = incident => {
-    const id = incident.id;
-    const page = (D.incidentPages || []).includes(id)
-      ? `/incidents/${encodeURIComponent(id)}/`
-      : `/incidents/?id=${encodeURIComponent(id)}`;
-    const name = id ? `<a class="id" href="${esc(page)}">${esc(incident.name)}</a>` : `<b>${esc(incident.name)}</b>`;
+    const name = incident.id ? `<a class="id" href="${esc(incidentUrl(incident.id))}">${esc(incident.name)}</a>` : `<b>${esc(incident.name)}</b>`;
     const source = new URL(incident.source);
     const link = source.protocol === 'https:'
       ? `<a href="${esc(source.href)}" target="_blank" rel="noopener">${esc(incident.publisher ? incident.publisher + ' report' : 'Incident reference')}</a>`
@@ -578,6 +578,14 @@ safe('crypto hacks', () => {
   $('archiveQuery').addEventListener('input',renderArchive);
   const render = () => {
     renderArchive();
+    const featured = D.hacks?.find(incident => incident.id) || D.notableHacks?.[0];
+    if (featured?.id) {
+      $('heroIncidentDate').textContent = 'Latest tracked hack · ' + dates.format(new Date(featured.date));
+      $('heroIncidentName').textContent = featured.name;
+      $('heroIncidentLoss').textContent = featured.amount == null ? 'Loss undisclosed' : '≈ ' + money.format(featured.amount) + ' reported';
+      $('heroIncident').href = incidentUrl(featured.id);
+      $('heroIncident').hidden = false;
+    }
     const list = $('hackList');
     const markup = (D.hacks || []).slice(0, 8).map(row).join('')
       || emptyLi('The automatic incident feed is temporarily unavailable.');
@@ -626,16 +634,6 @@ safe('counters', ()=>{
   countUp($('sCountries'), D.countries ? Object.keys(D.countries).length : undefined);
   countUp($('sCves'), D.cvesNew24h);
   countUp($('sKev'), D.kev30);
-});
-
-/* threat level from exploited-vuln pace */
-safe('severity', ()=>{
-  if (typeof D.kev30 !== 'number'){ $('sevVal').textContent = 'UNKNOWN'; return; }
-  const lvl = D.kev30 >= 40 ? 5 : D.kev30 >= 25 ? 4 : D.kev30 >= 12 ? 3 : D.kev30 >= 5 ? 2 : 1;
-  const names = ['','GUARDED','LOW','ELEVATED','HIGH','SEVERE'];
-  $('sevVal').textContent = names[lvl];
-  [...$('sevScale').children].forEach((s,i)=>{ if(i<lvl){ s.classList.add('on'); if(i>=3) s.classList.add('hot'); }});
-  $('sevNote').textContent = D.kev30 + ' exploited vulns added in 30 days';
 });
 
 safe('mapTag', ()=>{

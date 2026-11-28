@@ -11,6 +11,8 @@ The `sesh-video-test` VPS runs `scheduler/refresh-vps.sh` at :00, :15, :30 and :
 
 The page loads the snapshot on open and checks every five minutes while visible. The site build embeds a fallback copy. Each automatic entry requires a match between DefiLlama and SlowMist plus a SlowMist reference link. Dates and estimated losses come from DefiLlama. Notable exchange breaches link to official reports. The archive retains corroborated incidents and updated estimates, and the snapshot records the interval between successful checks. The monthly total covers archived incidents with a known USD estimate.
 
+Incident pages have stable URLs, source links and a loss estimate timeline. Catalog entries record the baseline and later changes using the time Cygon observed each amount. Curated disclosures use the source’s publication date. The site prebuilds pages with share metadata and reads the current snapshot for new incidents and revisions between deployments.
+
 If a feed fails, the build keeps its last good data (read back from the live `data.json`) and the page shows a "Delayed" notice once data is more than 6 hours old (or one source is more than 12 hours old). `scripts/health.py` fails the run when any feed has had no good refresh for 12 hours, and the workflow then opens a "Site data refresh is failing" issue, which closes itself on the next good run.
 
 Status history: `.github/workflows/status-history.yml` polls the 13 status pages every 15 minutes and stores incidents and state changes as JSON on the `status-history` branch (`scripts/history.py`, no database). A state change triggers a redeploy. `build.py` turns that file into the 90-day bars, 30-day uptime and incident timeline in the Outages section.

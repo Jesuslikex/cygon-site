@@ -103,15 +103,35 @@ async function load() {
     if (index) {
       el("status").hidden = true;
       const rows = [...index.querySelectorAll(".index-list li")];
-      el("index-query").addEventListener("input", event => {
-        const query = event.target.value.trim().toLowerCase();
+      const yearButtons = [...index.querySelectorAll(".index-year")];
+      const requestedYear = new URL(location.href).searchParams.get("year");
+      let year = yearButtons.some(button => button.dataset.year === requestedYear) ? requestedYear : "";
+      const renderIndex = () => {
+        const query = el("index-query").value.trim().toLowerCase();
         let visible = 0;
         for (const row of rows) {
-          row.hidden = !row.textContent.toLowerCase().includes(query);
+          row.hidden = (year && row.dataset.year !== year) || !row.textContent.toLowerCase().includes(query);
           if (!row.hidden) visible++;
         }
+        for (const button of yearButtons) button.setAttribute("aria-pressed", String(button.dataset.year === year));
+        el("index-all").setAttribute("aria-pressed", String(!year));
         el("index-count").textContent = visible + " of " + rows.length + " incidents";
-      });
+        el("index-empty").hidden = visible !== 0;
+      };
+      const selectYear = selected => {
+        year = selected;
+        const url = new URL(location.href);
+        if (year) url.searchParams.set("year", year);
+        else url.searchParams.delete("year");
+        history.replaceState(null, "", url);
+        renderIndex();
+      };
+      for (const button of yearButtons) button.addEventListener("click", () => selectYear(button.dataset.year));
+      el("index-all").addEventListener("click", () => selectYear(""));
+      el("index-query").addEventListener("input", renderIndex);
+      el("index-years").hidden = false;
+      el("index-search").hidden = false;
+      renderIndex();
       return;
     }
     el("status").textContent = "Choose an incident from the Cygon hacks feed.";

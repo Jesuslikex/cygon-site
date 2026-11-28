@@ -3,6 +3,7 @@
 import html
 import json
 import re
+from collections import Counter
 from pathlib import Path
 
 import hacks
@@ -19,6 +20,7 @@ def build_pages(root, out, data):
         for row in [*data.get("hackArchive", data.get("hacks", [])), *data["notableHacks"]]
     }
     archive_rows = []
+    year_counts = Counter()
     for incident_id, row in sorted(incidents.items(), key=lambda item: item[1]["date"], reverse=True):
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-[a-z0-9]*", incident_id):
             raise ValueError("Invalid public incident ID")
@@ -31,15 +33,32 @@ def build_pages(root, out, data):
         write_page(template, target, canonical, row["name"], f"{row['name']} · {row['date']}. {amount} Sources and loss timeline.", row)
         date = html.escape(row["date"])
         name = html.escape(row["name"])
-        archive_rows.append(f'<li><a href="/incidents/{incident_id}/"><time datetime="{date}">{date}</time>'
+        year = date[:4]
+        year_counts[year] += 1
+        archive_rows.append(f'<li data-year="{year}"><a href="/incidents/{incident_id}/"><time datetime="{date}">{date}</time>'
                             f'<strong>{name}</strong><span>{html.escape(amount)}</span></a></li>')
+    years = sorted(year_counts)
+    coverage = f"{years[0]}–{years[-1]}" if len(years) > 1 else (years[0] if years else "Awaiting records")
+    maximum = max(year_counts.values(), default=1)
+    year_controls = "".join(
+        f'<button class="index-year" type="button" data-year="{year}" aria-pressed="false" '
+        f'aria-label="{year}, {year_counts[year]} archived incidents">'
+        f'<span>{year}</span><meter min="0" max="{maximum}" value="{year_counts[year]}" aria-hidden="true"></meter>'
+        f'<strong>{year_counts[year]}</strong></button>'
+        for year in years
+    )
     archive = (
         '<section id="incident-index" aria-label="Archived incidents">'
-        '<p class="muted">Browse source-linked incident reports and loss timelines. '
-        '<a href="/#hacks">See the latest feed</a>.</p>'
-        '<div class="index-search"><label for="index-query">Search incidents</label>'
-        '<input type="search" id="index-query" placeholder="Project, date or loss">'
-        f'<p id="index-count" class="muted" role="status">{len(archive_rows)} incidents</p></div>'
+        '<div class="index-overview">'
+        f'<div class="index-span"><span class="label">Archive coverage</span><strong>{coverage}</strong>'
+        f'<p class="muted">{len(archive_rows)} source-linked incident reports</p><a href="/#hacks">See the latest feed</a></div>'
+        '<div class="index-years" id="index-years" hidden><span class="label">Archived incidents by year</span>'
+        f'<div class="index-year-list" role="group" aria-label="Filter by incident year">{year_controls}</div>'
+        '<button type="button" id="index-all" aria-pressed="true">Show all years</button></div></div>'
+        '<div class="index-search" id="index-search" hidden><label for="index-query">Search incidents</label>'
+        '<input type="search" id="index-query" placeholder="Project, date or loss"></div>'
+        f'<p id="index-count" class="muted" role="status">{len(archive_rows)} incidents</p>'
+        '<p id="index-empty" class="muted" hidden>No incidents match this search and year.</p>'
         f'<ul class="index-list">{"".join(archive_rows)}</ul></section>'
     )
     write_page(template, directory, BASE_URL + "/incidents/", "Incident archive",

@@ -33,6 +33,18 @@ button:hover{border-color:var(--ice)}
 .timeline li:last-child{border:0;padding-bottom:0}
 .timeline time,.timeline small,.timeline a{display:block;overflow-wrap:anywhere}
 .timeline strong{color:var(--gold)}
+.index-overview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:22px;padding:20px;background:linear-gradient(120deg,#1c101b,#111a28 65%);border:1px solid var(--line);border-radius:8px}
+.index-span{align-content:center}
+.index-span strong{display:block;margin:6px 0;font:700 clamp(29px,5vw,49px) ui-monospace,monospace;letter-spacing:-.06em;color:#f4f8ff}
+.index-years .label{display:block;margin-bottom:9px}
+.index-year-list{display:grid;gap:4px;margin-bottom:8px}
+.index-year{display:grid;align-items:center;grid-template-columns:4ch minmax(0,1fr) 3ch;gap:9px;width:100%;padding:6px 8px;border-color:transparent;text-align:left;font:600 13px ui-monospace,monospace}
+.index-year strong{text-align:right}
+.index-year meter{inline-size:100%;block-size:11px;accent-color:var(--ice)}
+.index-year meter::-webkit-meter-bar{background:#263348;border:0;border-radius:3px}
+.index-year meter::-webkit-meter-optimum-value{background:linear-gradient(90deg,#ff5b58,#ffad77);border-radius:3px}
+.index-year[aria-pressed=true],#index-all[aria-pressed=true]{border-color:var(--ice)}
+#index-all{padding:6px 9px;font-size:12px}
 .index-search{margin:20px 0 14px}
 .index-search label{display:block;margin-bottom:6px}
 .index-search input{width:min(100%,24rem);padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:#111a28;color:inherit;font:inherit}
@@ -42,4 +54,4 @@ button:hover{border-color:var(--ice)}
 .index-list time{color:var(--muted);font:12px ui-monospace,monospace}
 .index-list strong{font-size:18px;overflow-wrap:anywhere}
 .index-list span{color:var(--gold);font-size:13px}
-@media(max-width:600px){main{padding-top:28px}.details,.timeline li{grid-template-columns:1fr}.panel{padding:16px}}
+@media(max-width:600px){main{padding-top:28px}.details,.timeline li,.index-overview{grid-template-columns:1fr}.panel,.index-overview{padding:16px}}

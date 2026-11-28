@@ -173,8 +173,11 @@ h2{font:700 22px/1.1 var(--f-display);letter-spacing:.04em;text-transform:upperc
 .vlist .meta{font:11px/1.2 var(--f-mono);color:var(--dim);text-align:right;white-space:nowrap}
 .vlist .d{grid-column:1/-1;font-size:13px;color:var(--muted);line-height:1.45;min-width:0;overflow-wrap:anywhere}
 .vlist .d b{color:var(--fg);font-weight:500}
-.hack-list .meta{align-self:center}
-.hack-list .d{display:flex;flex-wrap:wrap;gap:4px 12px}
+.hack-list li{align-items:start;gap:6px 12px}
+.hack-list .meta{display:block;margin-top:4px;text-align:left}
+.hack-loss{text-align:right}
+.hack-loss b{display:block;color:var(--amber);font:600 clamp(16px,2.1vw,24px)/1.1 var(--f-mono);white-space:nowrap}
+.hack-loss span{display:block;margin-top:4px;color:var(--muted);font-size:11px}
 .hack-list .d a,.hack-note a{color:var(--ice)}
 .hack-note{line-height:1.5}
 #hacks h3{margin:0}
@@ -527,6 +530,9 @@ safe('crypto hacks', () => {
   const money = new Intl.NumberFormat('en-US', {
     style:'currency', currency:'USD', notation:'compact', maximumFractionDigits:2
   });
+  const dollars = new Intl.NumberFormat('en-US', {
+    style:'currency', currency:'USD', maximumFractionDigits:0
+  });
   const dates = new Intl.DateTimeFormat('en-GB', {
     day:'numeric', month:'short', year:'numeric', timeZone:'UTC'
   });
@@ -535,8 +541,10 @@ safe('crypto hacks', () => {
     const link = source.protocol === 'https:'
       ? `<a href="${esc(source.href)}" target="_blank" rel="noopener">${esc(incident.publisher || 'Incident reference')}</a>`
       : '';
-    const amount = incident.amount == null ? 'Loss undisclosed' : `Reported loss ~${money.format(incident.amount)}`;
-    return `<li><b>${esc(incident.name)}</b><time class="meta" datetime="${esc(incident.date)}">${esc(dates.format(new Date(incident.date)))}</time><div class="d"><span>${esc(amount)}</span>${link}</div></li>`;
+    const loss = Number.isFinite(incident.amount) && incident.amount > 0
+      ? `<div class="hack-loss"><b title="${esc(dollars.format(incident.amount))} USD">~${esc(money.format(incident.amount))}</b><span>Reported loss · USD</span></div>`
+      : '<div class="hack-loss"><span>Loss undisclosed</span></div>';
+    return `<li><div><b>${esc(incident.name)}</b><time class="meta" datetime="${esc(incident.date)}">${esc(dates.format(new Date(incident.date)))}</time></div>${loss}<div class="d">${link}</div></li>`;
   };
   const render = () => {
     const list = $('hackList');

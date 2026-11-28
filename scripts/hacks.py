@@ -9,7 +9,7 @@ from urllib.parse import urlsplit
 
 DEFILLAMA = "https://api.llama.fi/hacks"
 SLOWMIST = "https://hacked.slowmist.io/"
-SNAPSHOT_URL = "https://raw.githubusercontent.com/Jesuslikex/cygon-site/hacks-feed/hacks.json"
+SNAPSHOT_URL = "https://raw.githubusercontent.com/Jesuslikex/cygon-site/refs/heads/hacks-feed/hacks.json"
 
 NOTABLE = (
     {

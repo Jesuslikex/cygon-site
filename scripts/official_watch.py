@@ -16,6 +16,8 @@ TELEGRAM_CHANNELS = (
     ("Gate.io", "Gate.io", "GateOfficialNews"),
     ("Bitget", "Bitget", "Bitget_Announcements"),
     ("MEXC", "MEXC", "MEXC_OfficialAnnouncements"),
+    ("Upbit", "Upbit", "upbit_news"),
+    ("HTX", "HTX", "HTXGlobalAnnouncementChannel"),
 )
 BYBIT_ANNOUNCEMENTS = "https://api.bybit.com/v5/announcements/index?locale=en-US&limit=50"
 BYBIT_ARTICLE = re.compile(r"https://announcements\.bybit\.com/(?:en-US|en)/article/[a-z0-9-]+/?")
@@ -23,6 +25,22 @@ KUCOIN_ANNOUNCEMENTS = (
     "https://api.kucoin.com/api/ua/v1/market/announcement?language=en_US&pageNumber=1&pageSize=50"
 )
 KUCOIN_ARTICLE = re.compile(r"https://www\.kucoin\.com/announcement/en-[a-z0-9-]+/?(?:\?lang=en_US)?")
+BITHUMB_NOTICES = "https://feed-api.bithumb.com/v1/notices?count=20"
+BITHUMB_ARTICLE = re.compile(r"https://feed\.bithumb\.com/notice/[0-9]+")
+KOREAN_PUBLISHERS = {"Upbit": "업비트", "Bithumb": "빗썸"}
+UPBIT_ARTICLE = re.compile(
+    r'href="https://www\.upbit\.com/service_center/notice\?id=([0-9]+|[0-9a-f-]{36})(?=["&])'
+)
+UPBIT_SECURITY_HEADLINE = re.compile(r"긴급\s*(?:보안\s*)?점검|비정상\s*출금|보안\s*사고|해킹|무단\s*출금|자산\s*유출")
+KOREAN_UNCERTAIN = re.compile(
+    r"의심|가능성|추정|예방|주의|가정|훈련|모의|과거|지난해|사칭|피싱|타사|외부\s*업체|"
+    r"없었|없습|않았|아닙|아닌|확인되지"
+)
+KOREAN_INCIDENT = re.compile(
+    r"(?:해킹\s*피해|보안\s*사고|무단\s*출금|자산\s*탈취)(?:이|가|을|를|는|은)?\s*(?:발생|확인)"
+    r"|(?:핫월렛|핫\s*월렛|지갑)에서[^.!?\n]{0,100}비정상\s*(?:적인\s*)?출금(?:이|을|은)?\s*(?:발생|확인)"
+    r"|지정하?지\s*않은\s*(?:지갑\s*주소|외부\s*지갑)[^.!?\n]{0,90}전송된\s*(?:정황|사실)을?\s*확인"
+)
 STATUS_PAGES = {
     "Coinbase": "status.coinbase.com",
     "Kraken": "status.kraken.com",
@@ -56,6 +74,12 @@ def text_only(markup):
 
 
 def confirms(text, publisher):
+    if publisher in KOREAN_PUBLISHERS:
+        brand = re.escape(KOREAN_PUBLISHERS[publisher])
+        first_party = re.compile(r"(?<!\w)(?:" + brand + r"|당사|저희)(?:에서는|에서|는|은|가|이|의)?\s")
+        for sentence in re.split(r"[.!?\n]+", text):
+            if first_party.search(sentence) and KOREAN_INCIDENT.search(sentence) and not KOREAN_UNCERTAIN.search(sentence):
+                return True
     publisher_pattern = r"Gate(?:\.io|\.com)?" if publisher == "Gate.io" else re.escape(publisher)
     owner = re.compile(r"\b(?:we|our team|" + publisher_pattern + r")\s+", re.I)
     for sentence in re.split(r"[!?\n]+|\.(?=\s|$)", text):
@@ -74,13 +98,46 @@ def telegram_posts(get, channel):
     posts = re.split(r'\bdata-post="' + re.escape(channel) + r'/(\d+)"', page, flags=re.I)
     if len(posts) < 3:
         raise ValueError("Telegram channel messages missing")
-    for number, markup in zip(posts[1::2], posts[2::2]):
+    detail_reads = 0
+    for number, markup in reversed(list(zip(posts[1::2], posts[2::2]))):
         if "tgme_widget_message_forwarded_from" in markup:
             continue
         stamp = re.search(r'<time datetime="([^"]+)"', markup)
         body = re.search(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', markup, re.S)
-        if stamp and body:
-            yield stamp[1], f"https://t.me/{channel}/{number}", text_only(body[1])
+        if not stamp or not body:
+            continue
+        text = text_only(body[1])
+        link = f"https://t.me/{channel}/{number}"
+        if channel == "upbit_news" and detail_reads < 3 and UPBIT_SECURITY_HEADLINE.search(text):
+            article = UPBIT_ARTICLE.search(body[1])
+            if article:
+                detail_reads += 1
+                title, article_body = upbit_article(get, article[1])
+                link = f"https://www.upbit.com/service_center/notice?id={article[1]}"
+                text = "\n".join((text, title, article_body))
+        yield stamp[1], link, text
+
+
+def upbit_article(get, notice_id):
+    payload = json.loads(get(f"https://api-manager.upbit.com/api/v1/announcements/{notice_id}", 8))
+    if payload["success"] is not True or str(payload["data"]["uuid"]) != notice_id:
+        raise ValueError("Unexpected Upbit announcement")
+    notice = payload["data"]
+    return text_only(notice["title"]), text_only(notice["body"])
+
+
+def bithumb_posts(get):
+    notices = json.loads(get(BITHUMB_NOTICES, 8))
+    if not isinstance(notices, list):
+        raise ValueError("Invalid Bithumb announcements list")
+    for notice in notices:
+        link = notice["pc_url"]
+        if not BITHUMB_ARTICLE.fullmatch(link):
+            continue
+        published = dt.datetime.fromisoformat(notice["published_at"]).replace(
+            tzinfo=dt.timezone(dt.timedelta(hours=9))
+        )
+        yield published.isoformat(), link, text_only(notice["title"])
 
 
 def statuspage_posts(get, host):
@@ -134,6 +191,7 @@ def discover(get, today, known):
     sources.extend([
         ("Bybit", "Bybit", lambda: bybit_posts(get)),
         ("KuCoin", "KuCoin", lambda: kucoin_posts(get)),
+        ("Bithumb", "Bithumb", lambda: bithumb_posts(get)),
     ])
     sources.extend(
         (publisher, publisher, lambda host=host: statuspage_posts(get, host))

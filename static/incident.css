@@ -33,4 +33,13 @@ button:hover{border-color:var(--ice)}
 .timeline li:last-child{border:0;padding-bottom:0}
 .timeline time,.timeline small,.timeline a{display:block;overflow-wrap:anywhere}
 .timeline strong{color:var(--gold)}
+.index-search{margin:20px 0 14px}
+.index-search label{display:block;margin-bottom:6px}
+.index-search input{width:min(100%,24rem);padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:#111a28;color:inherit;font:inherit}
+.index-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));list-style:none;padding:0;margin:0;gap:12px}
+.index-list a{height:100%;display:grid;gap:7px;padding:16px;background:#111a28;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:inherit}
+.index-list a:hover,.index-list a:focus-visible{border-color:var(--ice)}
+.index-list time{color:var(--muted);font:12px ui-monospace,monospace}
+.index-list strong{font-size:18px;overflow-wrap:anywhere}
+.index-list span{color:var(--gold);font-size:13px}
 @media(max-width:600px){main{padding-top:28px}.details,.timeline li{grid-template-columns:1fr}.panel{padding:16px}}

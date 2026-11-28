@@ -98,10 +98,26 @@ function show(row) {
 async function load() {
   if (seed) show(seed);
   if (seed?.publisher) return;
+  const index = el("incident-index");
   if (!id) {
+    if (index) {
+      el("status").hidden = true;
+      const rows = [...index.querySelectorAll(".index-list li")];
+      el("index-query").addEventListener("input", event => {
+        const query = event.target.value.trim().toLowerCase();
+        let visible = 0;
+        for (const row of rows) {
+          row.hidden = !row.textContent.toLowerCase().includes(query);
+          if (!row.hidden) visible++;
+        }
+        el("index-count").textContent = visible + " of " + rows.length + " incidents";
+      });
+      return;
+    }
     el("status").textContent = "Choose an incident from the Cygon hacks feed.";
     return;
   }
+  if (index) index.hidden = true;
   try {
     const response = await fetch(feedUrl, {cache: "no-store", signal: AbortSignal.timeout(10000)});
     if (!response.ok) throw new Error("Feed unavailable");

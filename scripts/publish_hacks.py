@@ -1,0 +1,34 @@
+"""Refresh the public incident archive in a checkout of the hacks-feed branch."""
+
+import datetime as dt
+import json
+import os
+import sys
+from pathlib import Path
+from urllib.request import Request, urlopen
+
+import hacks
+
+
+def get(url, timeout):
+    request = Request(url, headers={"User-Agent": "cygon-hacks-feed"})
+    with urlopen(request, timeout=timeout) as response:
+        return response.read()
+
+
+path = Path(sys.argv[1])
+previous = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+incidents = hacks.collect(get, dt.datetime.now(dt.timezone.utc).date())
+checked = dt.datetime.now(dt.timezone.utc).replace(second=0, microsecond=0)
+snapshot = {
+    "checked": checked.strftime("%Y-%m-%dT%H:%MZ"),
+    "incidents": incidents,
+    "archive": hacks.merge_archive(previous.get("archive", previous.get("incidents", [])), incidents),
+    "trigger": os.environ.get("CYGON_TRIGGER", "github-actions"),
+}
+if previous.get("checked"):
+    gap = checked - dt.datetime.fromisoformat(previous["checked"].replace("Z", "+00:00"))
+    snapshot["gapMinutes"] = int(gap.total_seconds() // 60)
+
+path.write_text(json.dumps(snapshot, separators=(",", ":")), encoding="utf-8")
+print(f"Matched {len(incidents)} incidents at {snapshot['checked']}. Gap: {snapshot.get('gapMinutes', 'first run')} minutes.")

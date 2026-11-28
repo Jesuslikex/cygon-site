@@ -2,8 +2,6 @@ name: Crypto hacks feed
 run-name: Crypto hacks feed (${{ inputs.source || github.event_name }})
 
 on:
-  schedule:
-    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       source:
@@ -27,22 +25,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check both incident catalogs
-        run: |
-          PYTHONPATH=scripts python - <<'PY'
-          import json
-          import os
-          from pathlib import Path
-          import build
-          import hacks
-
-          incidents = hacks.collect(build.get, build.NOW.date())
-          snapshot = {"checked": build.NOW.strftime("%Y-%m-%dT%H:%MZ"), "incidents": incidents}
-          Path(os.environ["RUNNER_TEMP"], "hacks.json").write_text(
-              json.dumps(snapshot, separators=(",", ":")), encoding="utf-8"
-          )
-          print(f"Matched {len(incidents)} incidents at {snapshot['checked']}")
-          PY
       - name: Publish the successful snapshot
         run: |
           branch=$(git ls-remote --heads origin refs/heads/hacks-feed)
@@ -54,22 +36,7 @@ jobs:
             git -C feed checkout --orphan hacks-feed
             git -C feed rm -rf --quiet .
           fi
-          PYTHONPATH=scripts python - <<'PY'
-          import json, os
-          from datetime import datetime
-          from pathlib import Path
-          import hacks
-
-          path = Path("feed/hacks.json")
-          previous = json.loads(path.read_text()) if path.exists() else {}
-          fresh = json.loads(Path(os.environ["RUNNER_TEMP"], "hacks.json").read_text())
-          fresh["archive"] = hacks.merge_archive(previous.get("archive", previous.get("incidents", [])), fresh["incidents"])
-          if previous.get("checked"):
-              gap = datetime.fromisoformat(fresh["checked"]) - datetime.fromisoformat(previous["checked"])
-              fresh["gapMinutes"] = int(gap.total_seconds() // 60)
-              print(f"Minutes since previous successful check: {fresh['gapMinutes']}")
-          path.write_text(json.dumps(fresh, separators=(",", ":")))
-          PY
+          python scripts/publish_hacks.py feed/hacks.json
           git -C feed add hacks.json
           if git -C feed diff --cached --quiet; then exit 0; fi
           git -C feed -c user.name="cygon-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \

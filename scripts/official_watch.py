@@ -18,9 +18,10 @@ STATUS_PAGES = {
 }
 
 FACT = (
-    r"(?:a |an |the )?(?:cybersecurity incident|security breach|cyberattack|"
+    r"(?:a |an |the )?(?:cybersecurity incident|security incident|security breach|cyberattack|"
     r"external attack|unauthori[sz]ed (?:transfers?|withdrawals?|access)|"
-    r"(?:our|an) (?:internal |hot |cold )?(?:wallet|bridge|signing key) (?:was|has been) compromised)"
+    r"(?:our|an) (?:internal |hot |cold )?(?:wallet|bridge|signing key|smart contract) "
+    r"(?:was|has been) (?:compromised|exploited))"
 )
 CONFIRMATION = re.compile(
     r"\b(?:have |has )?(experienced|suffered|confirmed|identified|detected|discovered)\s+" + FACT + r"\b",
@@ -29,7 +30,8 @@ CONFIRMATION = re.compile(
 HEDGED = re.compile(
     r"\b(?:no|not|never|potential|possible|suspected|alleged|unconfirmed|"
     r"exercise|simulation|drill|hypothetical|false alarm|"
-    r"phishing warning|reports? of|third[- ]party|post[- ]mortem|last year)\b",
+    r"phishing warning|reports? of|third[- ]party|post[- ]mortem|last year|"
+    r"at (?:a |our |the )?(?:vendor|supplier|provider))\b",
     re.I,
 )
 FOOTNOTES = re.compile(r"<[^>]+>")

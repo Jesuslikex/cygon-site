@@ -11,9 +11,15 @@ import hacks
 TELEGRAM_CHANNELS = (
     ("Atoshi Bridge", "Atoshi", "atoshichannel"),
     ("Binance", "Binance", "binance_announcements"),
+    ("OKX", "OKX", "OKXAnnouncements"),
+    ("Crypto.com", "Crypto.com", "CryptoComOfficialAnnouncements"),
 )
 BYBIT_ANNOUNCEMENTS = "https://api.bybit.com/v5/announcements/index?locale=en-US&limit=50"
 BYBIT_ARTICLE = re.compile(r"https://announcements\.bybit\.com/(?:en-US|en)/article/[a-z0-9-]+/?")
+KUCOIN_ANNOUNCEMENTS = (
+    "https://api.kucoin.com/api/ua/v1/market/announcement?language=en_US&pageNumber=1&pageSize=50"
+)
+KUCOIN_ARTICLE = re.compile(r"https://www\.kucoin\.com/announcement/en-[a-z0-9-]+/?(?:\?lang=en_US)?")
 STATUS_PAGES = {
     "Coinbase": "status.coinbase.com",
     "Kraken": "status.kraken.com",
@@ -48,7 +54,7 @@ def text_only(markup):
 
 def confirms(text, publisher):
     owner = re.compile(r"\b(?:we|our team|" + re.escape(publisher) + r")\s+", re.I)
-    for sentence in re.split(r"[.!?\n]+", text):
+    for sentence in re.split(r"[!?\n]+|\.(?=\s|$)", text):
         subject = owner.search(sentence)
         if not subject or HEDGED.search(sentence):
             continue
@@ -99,13 +105,32 @@ def bybit_posts(get):
         yield published.isoformat(), link, text
 
 
+def kucoin_posts(get):
+    payload = json.loads(get(KUCOIN_ANNOUNCEMENTS, 8))
+    if payload["code"] != "200000":
+        raise ValueError("KuCoin announcements API error")
+    articles = payload["data"]["list"]
+    if not isinstance(articles, list):
+        raise ValueError("Invalid KuCoin announcements list")
+    for article in articles:
+        link = article["url"]
+        if not KUCOIN_ARTICLE.fullmatch(link):
+            continue
+        published = dt.datetime.fromtimestamp(article["releaseTime"] / 1000, dt.timezone.utc)
+        text = "\n".join(text_only(article[key]) for key in ("title", "description"))
+        yield published.isoformat(), link.split("?", 1)[0], text
+
+
 def discover(get, today, known):
     """Return recent announcements, with an audit of source availability."""
     sources = [
         (name, publisher, lambda channel=channel: telegram_posts(get, channel))
         for name, publisher, channel in TELEGRAM_CHANNELS
     ]
-    sources.append(("Bybit", "Bybit", lambda: bybit_posts(get)))
+    sources.extend([
+        ("Bybit", "Bybit", lambda: bybit_posts(get)),
+        ("KuCoin", "KuCoin", lambda: kucoin_posts(get)),
+    ])
     sources.extend(
         (publisher, publisher, lambda host=host: statuspage_posts(get, host))
         for publisher, host in STATUS_PAGES.items()

@@ -7,7 +7,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' /*CSP_SCRIPT*/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self'; connect-src 'self' /*CSP_CONNECT*/; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>$CYGON Threat Monitor · Live cyber attack tracker</title>
-<meta name="description" content="$CYGON Threat Monitor: live cyber threat tracker built on public feeds. Flagged malicious IPs, exploited vulnerabilities (CISA KEV), new CVEs and service outages, refreshed every 3 hours.">
+<meta name="description" content="Track confirmed crypto hacks, reported USD losses, exploited vulnerabilities and service outages with Cygon.">
 <link rel="canonical" href="https://cygon.xyz/">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#070b10">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="$CYGON">
 <meta property="og:title" content="$CYGON Threat Monitor">
-<meta property="og:description" content="Live cyber threat tracker: flagged IPs, exploited vulns, new CVEs and service outages.">
+<meta property="og:description" content="Track confirmed crypto hacks, reported USD losses, exploited vulnerabilities and service outages with Cygon.">
 <meta property="og:url" content="https://cygon.xyz/">
 <meta property="og:image" content="https://cygon.xyz/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -25,10 +25,10 @@
 <meta property="og:image:alt" content="$CYGON Threat Monitor logo and live threat globe">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="$CYGON Threat Monitor">
-<meta name="twitter:description" content="Live cyber threat tracker: flagged IPs, exploited vulns, new CVEs and service outages.">
+<meta name="twitter:description" content="Track confirmed crypto hacks, reported USD losses, exploited vulnerabilities and service outages with Cygon.">
 <meta name="twitter:image" content="https://cygon.xyz/og.jpg">
 <meta name="twitter:image:alt" content="$CYGON Threat Monitor logo and live threat globe">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"$CYGON Threat Monitor","url":"https://cygon.xyz/","description":"Live cyber threat tracker built on public feeds (IPsum, CISA KEV, CVE Program)."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"$CYGON Threat Monitor","url":"https://cygon.xyz/","description":"Track confirmed crypto hacks, reported USD losses, exploited vulnerabilities and service outages with Cygon."}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -180,6 +180,7 @@ h2{font:700 22px/1.1 var(--f-display);letter-spacing:.04em;text-transform:upperc
 .hack-loss span{display:block;margin-top:4px;color:var(--muted);font-size:11px}
 .hack-list .d a,.hack-note a{color:var(--ice)}
 .hack-note{line-height:1.5}
+.status-checked{display:block;font-size:10px;color:var(--muted)}.hack-archive{margin-top:12px}.hack-archive summary{cursor:pointer;color:var(--ice)}.hack-archive label{display:block;margin:14px 0 5px}.hack-archive input{width:min(100%,32em);padding:8px}.hack-archive small{color:var(--muted)}
 #hacks h3{margin:0}
 
 /* timeline */
@@ -300,7 +301,7 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
       <span><b class="wordmark">$CY<span>GON</span></b><small>Global Threat Monitor</small></span>
     </a>
     <nav aria-label="Sections">
-      <a href="#globe">Globe</a><a href="#today">Today</a><a href="#feed">Feed</a><a href="#hacks">Hacks</a><a href="#vulns">Exploits</a><a href="#timeline">Timeline</a><a href="#outages">Outages</a><a href="#token">Token</a>
+      <a href="#globe">Globe</a><a href="#today">Today</a><a href="#hacks">Hacks</a><a href="#feed">IP activity</a><a href="#vulns">Exploits</a><a href="#timeline">Timeline</a><a href="#outages">Outages</a><a href="#token">Token</a>
     </nav>
     <span class="live" id="live" title="Data refreshes every 3 hours"><i aria-hidden="true"></i><span id="liveTxt">LIVE</span></span>
   </div>
@@ -317,7 +318,7 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
       </div>
       <div class="hero-copy">
         <div class="label">Cyber Polygon Watch · Solana</div>
-        <h1>The internet is under attack.<br><em>We watch it live.</em></h1>
+        <h1>Crypto hacks and<br><em>internet threats.</em></h1>
         <p>$CYGON tracks the real internet under fire: malicious IPs flagged across dozens of blocklists, vulnerabilities being exploited in the wild, and the outages that keep taking the world offline.</p>
       </div>
       <div class="severity" role="group" aria-label="Global threat level">
@@ -341,6 +342,7 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
       <aside class="cpanel" id="cpanel" aria-live="polite" hidden></aside>
       <div class="zoom" id="zoomBox" hidden><button type="button" id="zoomIn" aria-label="Zoom in">+</button><button type="button" id="zoomOut" aria-label="Zoom out">−</button></div>
     </div>
+    <p class="note">Globe replay of flagged IP locations. Arc destinations and timing are illustrative.</p>
     <div class="map-tools">
       <label for="ccSel">Inspect a country</label>
       <select id="ccSel"><option value="">Choose…</option></select>
@@ -372,26 +374,6 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
     </div>
   </section>
 
-  <section class="wrap" id="feed">
-    <div class="sec-head"><h2>Live attack feed</h2><p id="feedSub"></p></div>
-    <div class="grid3">
-      <div class="panel">
-        <div class="panel-h"><span class="label">Malicious hosts</span><span class="rate" id="rate">0/s</span></div>
-        <ul class="feed" id="feedList" aria-live="off" aria-label="Replay of flagged malicious hosts"></ul>
-      </div>
-      <div class="panel">
-        <div class="panel-h"><span class="label">Top attacking countries</span></div>
-        <div class="bars" id="topC"></div>
-        <p class="note">Count of flagged IPs geolocated to each country.</p>
-      </div>
-      <div class="panel">
-        <div class="panel-h"><span class="label">Threat breakdown</span></div>
-        <div class="bars" id="levels"></div>
-        <p class="note">How many blocklists flag each IP. More lists means a more confirmed attacker.</p>
-      </div>
-    </div>
-  </section>
-
   <section class="wrap" id="hacks" aria-labelledby="hacksTitle">
     <div class="sec-head"><h2 id="hacksTitle">Confirmed crypto hacks</h2><p id="hacksSub"></p></div>
     <div class="grid2">
@@ -404,6 +386,34 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
         <h3 class="label">Notable exchange breaches</h3>
         <ul class="vlist hack-list" id="notableHackList"></ul>
         <p class="note hack-note">Official reports from the affected exchange or an investigating authority.</p>
+      </div>
+    </div>
+    <div class="panel hack-archive">
+      <strong id="monthLoss"></strong><small id="monthCoverage"></small>
+      <details id="archivePanel"><summary>Search incident archive</summary>
+        <label for="archiveQuery">Project, date or source</label>
+        <input id="archiveQuery" type="search" placeholder="e.g. Bybit or 2026-11">
+        <ul class="vlist hack-list" id="archiveRows"></ul>
+      </details>
+    </div>
+  </section>
+
+  <section class="wrap" id="feed">
+    <div class="sec-head"><h2>Flagged IP activity</h2><p id="feedSub"></p></div>
+    <div class="grid3">
+      <div class="panel">
+        <div class="panel-h"><span class="label">Malicious hosts</span><span class="rate" id="rate">0/s</span></div>
+        <ul class="feed" id="feedList" aria-live="off" aria-label="Replay of flagged malicious hosts"></ul>
+      </div>
+      <div class="panel">
+        <div class="panel-h"><span class="label">Countries with the most flagged IPs</span></div>
+        <div class="bars" id="topC"></div>
+        <p class="note">Count of flagged IPs geolocated to each country.</p>
+      </div>
+      <div class="panel">
+        <div class="panel-h"><span class="label">Threat breakdown</span></div>
+        <div class="bars" id="levels"></div>
+        <p class="note">How many blocklists flag each IP. The count measures agreement across lists.</p>
       </div>
     </div>
   </section>
@@ -432,7 +442,7 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
   <section class="wrap" id="outages">
     <div class="sec-head"><h2>Outage tracker</h2><p>The days the centralized internet went dark.</p></div>
     <div class="panel st-panel">
-      <div class="panel-h"><span class="label">Live service status</span><span class="rate" id="stAt"></span></div>
+      <div class="panel-h"><span class="label">Service status</span><span class="rate" id="stAt"></span></div>
       <ul class="stgrid" id="st"></ul>
       <p class="st-note">Polled from each provider's public status page every 60 seconds while this tab is open.</p>
     </div>
@@ -546,7 +556,27 @@ safe('crypto hacks', () => {
       : '<div class="hack-loss"><span>Loss undisclosed</span></div>';
     return `<li><div><b>${esc(incident.name)}</b><time class="meta" datetime="${esc(incident.date)}">${esc(dates.format(new Date(incident.date)))}</time></div>${loss}<div class="d">${link}</div></li>`;
   };
+  const archive = () => {
+    const rows = [...(D.hackArchive || D.hacks || []), ...(D.notableHacks || [])];
+    const unique = new Map(rows.map(x => [x.date + '|' + x.name.toLowerCase(), x]));
+    return [...unique.values()].sort((a,b) => b.date.localeCompare(a.date));
+  };
+  const renderArchive = () => {
+    const rows = archive();
+    const month = new Date().toISOString().slice(0,7);
+    const tracked = rows.filter(x => x.date.startsWith(month));
+    const amounts = tracked.filter(x => Number.isFinite(x.amount));
+    const label = new Date(month + '-01T00:00:00Z').toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
+    $('monthLoss').textContent = label + ' tracked losses · ' + (amounts.length ? '~' + money.format(amounts.reduce((sum,x) => sum+x.amount,0)) : 'Undisclosed');
+    $('monthCoverage').textContent = amounts.length + ' of ' + tracked.length + ' archived incidents have a reported USD loss.';
+    if (!$('archivePanel').open) return;
+    const query = $('archiveQuery').value.trim().toLowerCase();
+    $('archiveRows').innerHTML = rows.filter(x => [x.name,x.date,x.source,x.publisher].join(' ').toLowerCase().includes(query)).map(row).join('') || emptyLi('No matching incidents.');
+  };
+  $('archivePanel').addEventListener('toggle',renderArchive);
+  $('archiveQuery').addEventListener('input',renderArchive);
   const render = () => {
+    renderArchive();
     const list = $('hackList');
     const markup = (D.hacks || []).slice(0, 8).map(row).join('')
       || emptyLi('The automatic incident feed is temporarily unavailable.');
@@ -564,11 +594,12 @@ safe('crypto hacks', () => {
     try {
       const response = await fetch(D.hacksFeedUrl, {cache:'no-store', signal:AbortSignal.timeout(10000)});
       if (!response.ok) return;
-      const {checked, incidents} = await response.json();
+      const {checked, incidents, archive} = await response.json();
       const stamp = parseT(checked);
       const current = parseT(D.fresh?.hacks);
       if (!stamp || (current && stamp <= current) || !Array.isArray(incidents) || !incidents.length) return;
       D.hacks = incidents;
+      D.hackArchive = archive || incidents;
       (D.fresh ||= {}).hacks = checked;
       checkStale();
     } catch {
@@ -608,7 +639,7 @@ safe('severity', ()=>{
 
 safe('mapTag', ()=>{
   const up = String(D.ipsumUpdated || '').replace(/^\w+, /,'').replace(/ \+\d+$/,'');
-  $('mapTag').innerHTML = (up ? 'IPSUM FEED · ' + esc(up) + '<br>' : '') + fmt((D.feed||[]).length) + ' LIVE THREAT SOURCES<br>REPLAYED ON THE GLOBE · ARC ENDPOINTS FOR DISPLAY';
+  $('mapTag').innerHTML = (up ? 'IPSUM FEED · ' + esc(up) + '<br>' : '') + fmt((D.feed||[]).length) + ' FLAGGED HOSTS<br>REPLAYED ON THE GLOBE · ARC ENDPOINTS FOR DISPLAY';
 });
 
 /* globe: loaded after the data panels, paused when off screen, scaled down on weak devices */
@@ -843,7 +874,7 @@ safe('feed', ()=>{
   }
   for (let i=0;i<10;i++) pushFeed();
   (function loop(){ if (!document.hidden) pushFeed(); setTimeout(loop, reduce ? 2500 : 220 + Math.random()*520); })();
-  setInterval(()=>{ if (!document.hidden) $('rate').textContent = perSec + '/s'; perSec = 0; }, 1000);
+  setInterval(()=>{ if (!document.hidden) $('rate').textContent = perSec + '/s replay'; perSec = 0; }, 1000);
   $('feedSub').textContent = 'Today\'s flagged IPs from the IPsum blocklists, streamed on a loop. Sources are real; timing and arc targets are for display. Last two octets masked.';
 });
 
@@ -858,7 +889,8 @@ safe('today', ()=>{
   const T = D.tod; if (!T || !T.text) return;
   const sec = $('today'); sec.hidden = false;
   const day = new Date(T.date + 'T12:00:00Z');
-  $('todSub').textContent = day.toLocaleDateString(undefined, {weekday:'long', day:'numeric', month:'long', timeZone:'UTC'}) + ' · refreshed daily';
+  if (T.date !== new Date().toISOString().slice(0,10)) sec.querySelector('h2').textContent = 'Latest briefing';
+  $('todSub').textContent = day.toLocaleDateString(undefined, {weekday:'long', day:'numeric', month:'long', timeZone:'UTC'});
   $('todImg').src = T.img; $('todImg').alt = T.text.split('\n').filter(Boolean).slice(1).join(' ');
   $('todDl').href = T.img; $('todDl').setAttribute('download', 'cygon-threat-' + T.date + '.png');
   $('todText').value = T.text; $('todLen').textContent = (T.xLength || T.text.length) + '/280';
@@ -954,19 +986,19 @@ safe('status', ()=>{
   ];
   const ORDER = {critical:0,major:1,minor:2,maintenance:3,none:4,unknown:5};
   const stState = {}; let stLive = false;
-  (D.status||[]).forEach(x=>{ stState[x.host] = x; });
+  (D.status||[]).forEach(x=>{ stState[x.host] = {...x, checked:D.fresh?.status}; });
   function stRender(){
     const rows = SVC.map(([n,h])=>{
       const x = stState[h] || {indicator:'unknown', description: stLive ? 'Status page unreachable' : 'Checking…'};
       const ind = x.indicator in ORDER ? x.indicator : 'unknown';
-      return {ind, html: `<li class="${ind}"><i aria-hidden="true"></i><b><a href="https://${h}" target="_blank" rel="noopener">${esc(n)}</a></b><span title="${esc(x.incident || x.description)}">${esc(x.incident || x.description)}</span></li>`};
+      return {ind, html: `<li class="${ind}"><i aria-hidden="true"></i><b><a href="https://${h}" target="_blank" rel="noopener">${esc(n)}</a></b><span title="${esc(x.incident || x.description)}">${esc(x.incident || x.description)}<small class="status-checked">${x.checked ? 'Checked ' + esc(x.checked.slice(0,16).replace('T',' ')) + ' UTC' : 'Awaiting check'}</small></span></li>`};
     });
     rows.sort((a,b)=>ORDER[a.ind] - ORDER[b.ind]);
     $('st').innerHTML = rows.map(r=>r.html).join('');
     const vals = Object.values(stState).filter(x=>x.indicator !== 'unknown');
     const down = vals.filter(x=>x.indicator!=='none').length;
     const head = !vals.length ? 'No data yet · ' : down ? down + ' with issues · ' : 'All clear · ';
-    $('stAt').textContent = head + (stLive ? 'live' : vals.length ? 'snapshot ' + snapStr : 'connecting');
+    $('stAt').textContent = head + vals.length + '/' + SVC.length + ' services reporting';
   }
   async function stPoll(){
     if (document.hidden) return;
@@ -979,7 +1011,7 @@ safe('status', ()=>{
         if(!r.ok) return;
         const j = await r.json();
         const inc = (j.incidents||[]).find(i=>i.status!=='resolved');
-        stState[h] = {host:h, indicator:j.status.indicator, description:j.status.description, incident: inc ? inc.name : ''};
+        stState[h] = {host:h, checked:new Date().toISOString(), indicator:j.status.indicator, description:j.status.description, incident: inc ? inc.name : ''};
         live = true;
       }catch(e){}
     }));

@@ -48,7 +48,22 @@ jobs:
             git -C feed checkout --orphan hacks-feed
             git -C feed rm -rf --quiet .
           fi
-          cp "$RUNNER_TEMP/hacks.json" feed/hacks.json
+          PYTHONPATH=scripts python - <<'PY'
+          import json, os
+          from datetime import datetime
+          from pathlib import Path
+          import hacks
+
+          path = Path("feed/hacks.json")
+          previous = json.loads(path.read_text()) if path.exists() else {}
+          fresh = json.loads(Path(os.environ["RUNNER_TEMP"], "hacks.json").read_text())
+          fresh["archive"] = hacks.merge_archive(previous.get("archive", previous.get("incidents", [])), fresh["incidents"])
+          if previous.get("checked"):
+              gap = datetime.fromisoformat(fresh["checked"]) - datetime.fromisoformat(previous["checked"])
+              fresh["gapMinutes"] = int(gap.total_seconds() // 60)
+              print(f"Minutes since previous successful check: {fresh['gapMinutes']}")
+          path.write_text(json.dumps(fresh, separators=(",", ":")))
+          PY
           git -C feed add hacks.json
           if git -C feed diff --cached --quiet; then exit 0; fi
           git -C feed -c user.name="cygon-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \

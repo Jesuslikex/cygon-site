@@ -279,6 +279,7 @@ def hacks_part(D, fresh):
     stamp = checked.strftime("%Y-%m-%dT%H:%MZ")
     if not D.get("hacks") or stamp >= fresh.get("hacks", ""):
         D["hacks"] = snapshot["incidents"]
+        D["hackArchive"] = snapshot.get("archive", D["hacks"])
         fresh["hacks"] = stamp
 
 

@@ -16,9 +16,9 @@ for name, t in h["fresh"].items():
     except ValueError:
         age = float("inf")
     print(f"{name}: last good {t or 'never'} ({age:.1f} h ago)")
-    if age > MAX_AGE_H:
+    if age > (0.75 if name == "hacks" else MAX_AGE_H):
         bad.append(f"{name} (last good {t or 'never'})")
-msg = "Stale for more than %g h: %s" % (MAX_AGE_H, ", ".join(bad)) if bad else "All feeds fresh"
+msg = "Overdue feeds: " + ", ".join(bad) if bad else "All feeds fresh"
 out = os.environ.get("GITHUB_OUTPUT")
 if out:
     with open(out, "a") as f:

@@ -38,6 +38,22 @@ def name_key(name):
     return ALIASES.get(key, key)
 
 
+def merge_archive(previous, latest):
+    """Replace revised reports while keeping incidents that leave the catalogs."""
+    rows = {}
+    by_source = {}
+    for row in [*previous, *latest]:
+        name = name_key(row["name"])
+        key = (name, row["date"])
+        ref = (name, row["source"])
+        old = by_source.get(ref)
+        if old and old != key:
+            rows.pop(old, None)
+        rows[key] = row
+        by_source[ref] = key
+    return sorted(rows.values(), key=lambda row: (row["date"], row["name"]), reverse=True)
+
+
 def reference_url(value):
     url = urlsplit(html.unescape(value))
     if url.scheme == "https" and url.hostname and not url.username and not url.password:

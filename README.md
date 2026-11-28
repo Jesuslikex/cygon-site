@@ -6,6 +6,7 @@ Static site on GitHub Pages. A scheduled GitHub Action (every 3 hours, plus on e
 - CISA Known Exploited Vulnerabilities
 - CVE Program cvelistV5 delta log
 - DB-IP country lite (via sapics/ip-location-db), CC BY 4.0
+- Confirmed crypto hacks. The latest list requires a matching incident in DefiLlama and SlowMist and a SlowMist reference link. Dates and estimated losses come from DefiLlama. Notable exchange breaches link to official reports.
 
 If a feed fails, the build keeps its last good data (read back from the live `data.json`) and the page shows a "Delayed" notice once data is more than 6 hours old (or one source is more than 12 hours old). `scripts/health.py` fails the run when any feed has had no good refresh for 12 hours, and the workflow then opens a "Site data refresh is failing" issue, which closes itself on the next good run.
 

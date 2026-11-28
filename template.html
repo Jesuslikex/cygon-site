@@ -173,6 +173,11 @@ h2{font:700 22px/1.1 var(--f-display);letter-spacing:.04em;text-transform:upperc
 .vlist .meta{font:11px/1.2 var(--f-mono);color:var(--dim);text-align:right;white-space:nowrap}
 .vlist .d{grid-column:1/-1;font-size:13px;color:var(--muted);line-height:1.45;min-width:0;overflow-wrap:anywhere}
 .vlist .d b{color:var(--fg);font-weight:500}
+.hack-list .meta{align-self:center}
+.hack-list .d{display:flex;flex-wrap:wrap;gap:4px 12px}
+.hack-list .d a,.hack-note a{color:var(--ice)}
+.hack-note{line-height:1.5}
+#hacks h3{margin:0}
 
 /* timeline */
 .tl{list-style:none;margin:0;padding:0;position:relative;display:grid;gap:0}
@@ -292,7 +297,7 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
       <span><b class="wordmark">$CY<span>GON</span></b><small>Global Threat Monitor</small></span>
     </a>
     <nav aria-label="Sections">
-      <a href="#globe">Globe</a><a href="#today">Today</a><a href="#feed">Feed</a><a href="#vulns">Exploits</a><a href="#timeline">Timeline</a><a href="#outages">Outages</a><a href="#token">Token</a>
+      <a href="#globe">Globe</a><a href="#today">Today</a><a href="#feed">Feed</a><a href="#hacks">Hacks</a><a href="#vulns">Exploits</a><a href="#timeline">Timeline</a><a href="#outages">Outages</a><a href="#token">Token</a>
     </nav>
     <span class="live" id="live" title="Data refreshes every 3 hours"><i aria-hidden="true"></i><span id="liveTxt">LIVE</span></span>
   </div>
@@ -380,6 +385,22 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
         <div class="panel-h"><span class="label">Threat breakdown</span></div>
         <div class="bars" id="levels"></div>
         <p class="note">How many blocklists flag each IP. More lists means a more confirmed attacker.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="hacks" aria-labelledby="hacksTitle">
+    <div class="sec-head"><h2 id="hacksTitle">Confirmed crypto hacks</h2><p id="hacksSub"></p></div>
+    <div class="grid2">
+      <div class="panel">
+        <h3 class="label">Latest corroborated incidents</h3>
+        <ul class="vlist hack-list" id="hackList"></ul>
+        <p class="note hack-note">Recent incidents listed by both <a href="https://defillama.com/hacks" target="_blank" rel="noopener">DefiLlama</a> and <a href="https://hacked.slowmist.io/" target="_blank" rel="noopener">SlowMist</a>. Loss figures are reported estimates.</p>
+      </div>
+      <div class="panel">
+        <h3 class="label">Notable exchange breaches</h3>
+        <ul class="vlist hack-list" id="notableHackList"></ul>
+        <p class="note hack-note">Official reports from the affected exchange or an investigating authority.</p>
       </div>
     </div>
   </section>
@@ -482,7 +503,7 @@ const emptyLi = msg => `<li class="empty">${esc(msg)}</li>`;
 const ago = ms => { const h = ms/36e5; return h < 1 ? Math.max(1, Math.round(ms/6e4)) + ' min' : h < 48 ? Math.round(h) + ' h' : Math.round(h/24) + ' days'; };
 
 /* freshness: whole-site and per-feed stale notice */
-const FEEDS = {ipsum:'IPsum threat feed', kev:'CISA exploited list', cve:'CVE list', status:'service status snapshot', history:'status history'};
+const FEEDS = {ipsum:'IPsum threat feed', kev:'CISA exploited list', cve:'CVE list', status:'service status snapshot', history:'status history', hacks:'crypto hacks'};
 function checkStale(){
   const now = Date.now(), msgs = [];
   const siteAge = snap ? now - snap : Infinity;
@@ -501,6 +522,30 @@ function checkStale(){
   $('live').title = 'Last refresh ' + snapStr + '. Data refreshes every 3 hours.';
 }
 safe('stale', checkStale); setInterval(()=>safe('stale', checkStale), 5*60e3);
+
+safe('crypto hacks', () => {
+  const money = new Intl.NumberFormat('en-US', {
+    style:'currency', currency:'USD', notation:'compact', maximumFractionDigits:2
+  });
+  const dates = new Intl.DateTimeFormat('en-GB', {
+    day:'numeric', month:'short', year:'numeric', timeZone:'UTC'
+  });
+  const row = incident => {
+    const source = new URL(incident.source);
+    const link = source.protocol === 'https:'
+      ? `<a href="${esc(source.href)}" target="_blank" rel="noopener">${esc(incident.publisher || 'Incident reference')}</a>`
+      : '';
+    const amount = incident.amount == null ? 'Loss undisclosed' : `Reported loss ~${money.format(incident.amount)}`;
+    return `<li><b>${esc(incident.name)}</b><time class="meta" datetime="${esc(incident.date)}">${esc(dates.format(new Date(incident.date)))}</time><div class="d"><span>${esc(amount)}</span>${link}</div></li>`;
+  };
+  $('hackList').innerHTML = (D.hacks || []).slice(0, 8).map(row).join('')
+    || emptyLi('The automatic incident feed is temporarily unavailable.');
+  $('notableHackList').innerHTML = (D.notableHacks || []).map(row).join('');
+  const refreshed = parseT(D.fresh?.hacks);
+  $('hacksSub').textContent = refreshed
+    ? 'Last checked ' + refreshed.toISOString().slice(0,16).replace('T',' ') + ' UTC'
+    : 'Scheduled refresh every 3 hours';
+});
 
 /* counters */
 function countUp(el, to){

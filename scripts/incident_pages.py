@@ -24,7 +24,8 @@ def build_pages(root, out, data):
         target = directory / incident_id
         target.mkdir(exist_ok=True)
         canonical = f"{BASE_URL}/incidents/{incident_id}/"
-        amount = f"Reported loss: approximately ${row['amount']:,.0f} USD." if row.get("amount") else "Loss undisclosed."
+        label = row.get("amountLabel", "Reported loss")
+        amount = f"{label} · approximately ${row['amount']:,.0f} USD." if row.get("amount") else "Loss undisclosed."
         write_page(template, target, canonical, row["name"], f"{row['name']} · {row['date']}. {amount} Sources and loss timeline.", row)
     write_page(template, directory, BASE_URL + "/incidents/", "Incident details",
                "Source-linked crypto incident reports and loss timelines.", None)

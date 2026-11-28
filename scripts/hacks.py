@@ -15,6 +15,7 @@ DEFILLAMA_CATALOG = "https://defillama.com/hacks"
 BINANCE_UPDATE = "https://www.binance.com/en-AE/support/announcement/detail/d3306d9dca5243548c813b605e1d1751"
 BINANCE_FINDINGS = "https://www.binance.com/en/blog/community/3229153443759566763"
 BYBIT_FBI = "https://www.fbi.gov/investigate/cyber/alerts/2025/north-korea-responsible-for-1-5-billion-bybit-hack"
+BYBIT_TIMELINE = "https://www.bybit.com/en/learn/this-week-in-bybit/bybit-security-incident-timeline"
 NOTABLE = (
     {
         "name": "Binance",
@@ -22,22 +23,36 @@ NOTABLE = (
         "amount": 6_340_000_000,
         "source": BINANCE_FINDINGS,
         "publisher": "Binance",
+        "summary": "Binance reported unauthorized transfers from exchange hot wallets across several networks.",
+        "amountLabel": "Assets reported affected",
+        "fundStatus": [
+            {"label": "Frozen or intercepted", "amount": 2_850_000_000, "date": "2026-11-03",
+             "source": BINANCE_FINDINGS, "publisher": "Binance"},
+        ],
         "lossHistory": [
             {"date": "2026-10-30", "amount": 6_300_000_000, "source": BINANCE_UPDATE,
-             "label": "Binance security update", "kind": "Published estimate"},
+             "label": "Binance security update", "kind": "Published estimate", "series": "Binance"},
             {"date": "2026-11-03", "amount": 6_340_000_000, "source": BINANCE_FINDINGS,
-             "label": "Binance initial findings", "kind": "Published estimate"},
+             "label": "Binance initial findings", "kind": "Published estimate", "series": "Binance"},
         ],
     },
     {
         "name": "Bybit",
         "date": "2025-02-21",
-        "amount": 1_500_000_000,
-        "source": BYBIT_FBI,
-        "publisher": "FBI",
+        "amount": 1_460_000_000,
+        "source": BYBIT_TIMELINE,
+        "publisher": "Bybit",
+        "summary": "Bybit reported that a single Ethereum cold wallet was compromised. The FBI attributed the theft to North Korea.",
+        "amountLabel": "Assets reported stolen",
+        "fundStatus": [
+            {"label": "Reported frozen", "amount": 42_890_000, "date": "2025-02-23",
+             "source": BYBIT_TIMELINE, "publisher": "Bybit"},
+        ],
         "lossHistory": [
             {"date": "2025-02-26", "amount": 1_500_000_000, "source": BYBIT_FBI,
-             "label": "FBI public advisory", "kind": "Published estimate"},
+             "label": "FBI public advisory", "kind": "Published estimate", "series": "FBI"},
+            {"date": "2025-03-03", "amount": 1_460_000_000, "source": BYBIT_TIMELINE,
+             "label": "Bybit incident chronology", "kind": "Published estimate", "series": "Bybit"},
         ],
     },
 )

@@ -181,7 +181,14 @@ h2{font:700 22px/1.1 var(--f-display);letter-spacing:.04em;text-transform:upperc
 .hack-loss span{display:block;margin-top:4px;color:var(--muted);font-size:11px}
 .hack-list .d a,.hack-note a{color:var(--ice)}
 .hack-note{line-height:1.5}
-.status-checked{display:block;font-size:10px;color:var(--muted)}.hack-archive{margin-top:12px}.hack-archive summary{cursor:pointer;color:var(--ice)}.hack-archive label{display:block;margin:14px 0 5px}.hack-archive input{width:min(100%,32em);padding:8px}.hack-archive small{color:var(--muted)}
+.status-checked{display:block;font-size:10px;color:var(--muted)}
+.hack-archive{margin-top:12px}
+.hack-archive summary{cursor:pointer;color:var(--ice)}
+.hack-archive small{color:var(--muted)}
+.archive-tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(165px,auto);gap:10px 14px;margin:15px 0 8px}
+.archive-tools label{display:block;margin-bottom:5px}
+.archive-tools input,.archive-tools select{width:100%;padding:9px;background:var(--ink);color:var(--fg);border:1px solid var(--line-2);border-radius:4px;font:inherit}
+@media(max-width:530px){.archive-tools{grid-template-columns:1fr}}
 #hacks h3{margin:0}
 
 /* timeline */
@@ -387,9 +394,14 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
     </div>
     <div class="panel hack-archive">
       <strong id="monthLoss"></strong><small id="monthCoverage"></small>
-      <details id="archivePanel"><summary>Search incident archive</summary>
-        <label for="archiveQuery">Project, date or source</label>
-        <input id="archiveQuery" type="search" placeholder="e.g. Bybit or 2026-11">
+      <details id="archivePanel"><summary id="archiveSummary">Search incident archive</summary>
+        <div class="archive-tools">
+          <div><label for="archiveQuery">Project, date or source</label>
+            <input id="archiveQuery" type="search" placeholder="e.g. Bybit or 2026-11"></div>
+          <div><label for="archiveOrder">Sort by</label>
+            <select id="archiveOrder"><option value="date">Newest</option><option value="loss">Largest reported loss</option></select></div>
+        </div>
+        <p class="note" id="archiveCount" role="status"></p>
         <ul class="vlist hack-list" id="archiveRows"></ul>
       </details>
     </div>
@@ -564,6 +576,7 @@ safe('crypto hacks', () => {
   };
   const renderArchive = () => {
     const rows = archive();
+    $('archiveSummary').textContent = 'Search ' + rows.length + ' archived incidents';
     const month = new Date().toISOString().slice(0,7);
     const tracked = rows.filter(x => x.date.startsWith(month));
     const amounts = tracked.filter(x => Number.isFinite(x.amount));
@@ -572,10 +585,14 @@ safe('crypto hacks', () => {
     $('monthCoverage').textContent = amounts.length + ' of ' + tracked.length + ' archived incidents have a reported USD loss.';
     if (!$('archivePanel').open) return;
     const query = $('archiveQuery').value.trim().toLowerCase();
-    $('archiveRows').innerHTML = rows.filter(x => [x.name,x.date,x.source,x.publisher].join(' ').toLowerCase().includes(query)).map(row).join('') || emptyLi('No matching incidents.');
+    const results = rows.filter(x => [x.name,x.date,x.source,x.publisher,...(x.lossHistory || []).map(entry => entry.label)].join(' ').toLowerCase().includes(query));
+    if ($('archiveOrder').value === 'loss') results.sort((a,b) => (b.amount ?? -1) - (a.amount ?? -1));
+    $('archiveCount').textContent = results.length + ' of ' + rows.length + ' incidents';
+    $('archiveRows').innerHTML = results.map(row).join('') || emptyLi('No matching incidents.');
   };
   $('archivePanel').addEventListener('toggle',renderArchive);
   $('archiveQuery').addEventListener('input',renderArchive);
+  $('archiveOrder').addEventListener('change',renderArchive);
   const render = () => {
     renderArchive();
     const featured = D.hacks?.find(incident => incident.id) || D.notableHacks?.[0];

@@ -7,6 +7,7 @@ a{color:var(--ice)}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.13em;text-decoration:none;color:inherit}
 main{padding:42px 0}
 .incident-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:25px;padding:24px 0 26px;border-bottom:1px solid var(--line)}
+.incident-summary{max-width:58ch;color:#c5d4e5;line-height:1.5}
 .label{color:var(--ice);text-transform:uppercase;letter-spacing:.12em;font:700 12px ui-monospace,monospace}
 h1{margin:0;font-size:clamp(36px,8vw,68px);line-height:1.08;overflow-wrap:anywhere}
 h2{margin:0 0 12px;font-size:18px}
@@ -20,6 +21,12 @@ button:hover{border-color:var(--ice)}
 .amount{font:700 clamp(20px,5vw,35px) ui-monospace,monospace;color:var(--gold);overflow-wrap:anywhere}
 .sources,.timeline{padding:0;margin:0;list-style:none}
 .sources li{margin-top:8px;overflow-wrap:anywhere}
+.status-panel{margin-bottom:14px}
+.fund-figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));padding:0;margin:0;list-style:none}
+.fund-figures li{display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:baseline;padding:10px 0}
+.fund-figures strong{font:700 clamp(15px,3vw,24px) ui-monospace,monospace;color:var(--ice);text-align:right}
+.fund-figures time{color:var(--muted);font-size:13px}
+.fund-figures a{text-align:right;font-size:13px}
 .timeline{margin-top:17px}
 .timeline li{position:relative;display:grid;gap:7px;grid-template-columns:minmax(120px,1fr) minmax(0,2fr);padding:13px 0 15px 19px;border-left:1px solid var(--line)}
 .timeline li::before{content:"";position:absolute;left:-4px;top:19px;width:7px;height:7px;border-radius:50%;background:var(--ice)}

@@ -34,6 +34,9 @@ function sourceLink(url, label) {
 function show(row) {
   el("incident-name").textContent = row.name;
   el("incident-date").textContent = "Incident date · " + fullDate.format(new Date(row.date));
+  el("incident-summary").textContent = row.summary || "";
+  el("incident-summary").hidden = !row.summary;
+  el("loss-heading").textContent = row.amountLabel || "Latest reported loss";
   el("current-loss").textContent = amount(row.amount);
   document.title = row.name + " | Cygon";
 
@@ -50,6 +53,19 @@ function show(row) {
     el("sources").append(item);
   }
 
+  const fundStatus = row.fundStatus || [];
+  el("fund-status").hidden = !fundStatus.length;
+  el("fund-figures").replaceChildren();
+  for (const figure of fundStatus) {
+    const item = document.createElement("li");
+    const date = element("time", fullDate.format(new Date(figure.date)));
+    date.dateTime = figure.date;
+    item.append(element("span", figure.label), element("strong", amount(figure.amount)), date);
+    const source = sourceLink(figure.source, figure.publisher + " report");
+    if (source) item.append(source);
+    el("fund-figures").append(item);
+  }
+
   el("timeline").replaceChildren();
   for (const [index, entry] of history.entries()) {
     const item = document.createElement("li");
@@ -60,8 +76,9 @@ function show(row) {
     stamp.dateTime = entry.date;
     const detail = document.createElement("div");
     detail.append(element("strong", amount(entry.amount)), element("small", entry.kind));
-    const previousAmount = history[index + 1]?.amount;
-    if (Number.isFinite(entry.amount) && Number.isFinite(previousAmount) && entry.amount !== previousAmount) {
+    const prior = history[index + 1];
+    const previousAmount = prior?.amount;
+    if (entry.series === prior?.series && Number.isFinite(entry.amount) && Number.isFinite(previousAmount) && entry.amount !== previousAmount) {
       const change = entry.amount - previousAmount;
       detail.append(element("small", (change > 0 ? "+" : "−") + currency.format(Math.abs(change)) + " vs. previous estimate"));
     }

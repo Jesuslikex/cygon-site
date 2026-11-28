@@ -28,6 +28,7 @@
         <p class="label">Crypto incident</p>
         <h1 id="incident-name">/*TITLE*/</h1>
         <p id="incident-date" class="muted"></p>
+        <p id="incident-summary" class="incident-summary" hidden></p>
       </div>
       <button id="share" type="button" hidden>Copy incident link</button>
     </header>
@@ -35,7 +36,7 @@
     <div id="record" hidden>
       <div class="details">
         <section class="panel">
-          <h2>Latest reported loss</h2>
+          <h2 id="loss-heading">Latest reported loss</h2>
           <p id="current-loss" class="amount"></p>
           <p class="muted">USD estimate</p>
         </section>
@@ -44,9 +45,14 @@
           <ul id="sources" class="sources"></ul>
         </section>
       </div>
+      <section id="fund-status" class="panel status-panel" hidden>
+        <h2>Reported fund status</h2>
+        <ul id="fund-figures" class="fund-figures"></ul>
+        <p class="muted">Each figure reflects the status reported on its date. Frozen funds may still be awaiting return.</p>
+      </section>
       <section class="panel">
         <h2>Loss estimate timeline</h2>
-        <p class="muted">Publication dates come from disclosures. Catalog entries show when Cygon recorded the estimate.</p>
+        <p class="muted">Publication dates come from disclosures. Catalog entries show when Cygon recorded the estimate. Figures from different publishers can vary.</p>
         <ol id="timeline" class="timeline"></ol>
       </section>
     </div>

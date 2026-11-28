@@ -39,6 +39,8 @@ def build_pages(root, out, data):
             f"{'>' if row.get('lowerBound') else '≈'} ${row['amount']:,.0f} USD"
             if row.get("amount") is not None else "Loss undisclosed"
         )
+        if row.get("amount") and row.get("amountLabel"):
+            share_amount = f"{label} {share_amount}"
         share = {
             "title": f"{row['name']} · {share_amount}",
             "image": f"{canonical}share.png?v={version}",

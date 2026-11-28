@@ -557,7 +557,7 @@ safe('crypto hacks', () => {
       ? `<a href="${esc(source.href)}" target="_blank" rel="noopener">${esc(incident.verification === 'official' ? incident.publisher + ' disclosure' : incident.publisher ? incident.publisher + ' report' : 'Incident reference')}</a>`
       : '';
     const loss = Number.isFinite(incident.amount) && incident.amount > 0
-      ? `<div class="hack-loss"><b title="${esc(dollars.format(incident.amount))} USD">${incident.lowerBound ? '&gt;' : '~'}${esc(money.format(incident.amount))}</b><span>Reported loss · USD</span></div>`
+      ? `<div class="hack-loss"><b title="${esc(dollars.format(incident.amount))} USD">${incident.lowerBound ? '&gt;' : '~'}${esc(money.format(incident.amount))}</b><span>${esc(incident.amountLabel || "Reported loss")} · USD</span></div>`
       : '<div class="hack-loss"><span>Loss undisclosed</span></div>';
     return `<li><div>${name}<time class="meta" datetime="${esc(incident.date)}">${esc(dates.format(new Date(incident.date)))}</time></div>${loss}<div class="d">${link}</div></li>`;
   };

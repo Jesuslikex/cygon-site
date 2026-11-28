@@ -36,9 +36,43 @@
   {
     "name": "Bullpen",
     "date": "2026-11-24",
-    "amount": null,
+    "amount": 2570000,
     "source": "https://x.com/BullpenFi/status/2125267130870272331",
     "publisher": "Bullpen",
-    "summary": "Bullpen reported unauthorized transfers involving 18–19 early-beta accounts, including Ansem’s. The project’s disclosure did not give a total loss."
+    "summary": "Bullpen initially reported 18–19 affected early-beta accounts. Its follow-up identified Ansem’s account and 18 other early-beta accounts. Bitquery traced approximately $2.57 million out of Ansem’s Solana wallet alone. Bullpen has not disclosed the combined loss.",
+    "amountLabel": "Ansem's wallet loss",
+    "amountContext": "USD estimate from Bitquery. Total losses across all affected accounts are undisclosed.",
+    "lossHistory": [
+      {
+        "date": "2026-11-24",
+        "amount": null,
+        "source": "https://x.com/BullpenFi/status/2125267130870272331",
+        "label": "Bullpen disclosure",
+        "kind": "Project disclosure"
+      },
+      {
+        "date": "2026-11-24",
+        "amount": 2150000,
+        "source": "https://x.com/lookonchain/status/2125166373362102312",
+        "label": "Lookonchain early estimate",
+        "kind": "Early estimate for Ansem’s wallet",
+        "series": "Ansem wallet"
+      },
+      {
+        "date": "2026-11-25",
+        "amount": 2570000,
+        "source": "https://www.bitquery.io/investigations/ansem-solana-wallet-drain",
+        "label": "Bitquery on-chain investigation",
+        "kind": "Revised estimate for Ansem’s wallet",
+        "series": "Ansem wallet"
+      },
+      {
+        "date": "2026-11-25T13:40Z",
+        "amount": null,
+        "source": "https://x.com/BullpenFi/status/2125585437687181318",
+        "label": "Bullpen follow-up",
+        "kind": "19 accounts identified. Combined loss undisclosed."
+      }
+    ]
   }
 ]

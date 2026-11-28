@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Atoshi Bridge",
+    "date": "2026-11-27",
+    "amount": null,
+    "source": "https://t.me/atoshichannel/724",
+    "publisher": "Atoshi",
+    "summary": "Atoshi disclosed the theft of approximately 201.05 million ATOS from its Ethereum bridge. The project was still assessing the full impact when it published the notice.",
+    "fundStatus": [
+      {
+        "label": "Tracked sale proceeds",
+        "amount": 60300,
+        "date": "2026-11-27",
+        "source": "https://defillama.com/hacks",
+        "publisher": "DefiLlama"
+      }
+    ]
+  },
+  {
+    "name": "Cryptio",
+    "date": "2026-11-26",
+    "amount": null,
+    "source": "https://www.linkedin.com/posts/security-incident-this-is-an-urgent-message-share-7530211484895928320-5HBL/",
+    "publisher": "Cryptio",
+    "summary": "Cryptio confirmed an external attack involving connected exchange and custody credentials. In its November 26 update, the company said the transfer attempts it had identified had failed and no asset loss had been identified.",
+    "lossHistory": [
+      {
+        "date": "2026-11-26",
+        "amount": null,
+        "source": "https://crypto.news/cryptio-ai-attack-attempted-crypto-transfers/",
+        "label": "Cryptio spokesperson statement",
+        "kind": "No asset loss identified"
+      }
+    ]
+  },
+  {
+    "name": "Bullpen",
+    "date": "2026-11-24",
+    "amount": null,
+    "source": "https://x.com/BullpenFi/status/2125267130870272331",
+    "publisher": "Bullpen",
+    "summary": "Bullpen reported unauthorized transfers involving 18–19 early-beta accounts, including Ansem’s. The project’s disclosure did not give a total loss."
+  }
+]

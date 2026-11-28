@@ -97,7 +97,7 @@ function show(row) {
 
 async function load() {
   if (seed) show(seed);
-  if (seed?.publisher) return;
+  if (seed?.publisher && seed.verification !== "official") return;
   const index = el("incident-index");
   if (!id) {
     if (index) {

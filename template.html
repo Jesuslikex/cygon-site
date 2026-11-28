@@ -369,9 +369,9 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
     <div class="sec-head"><h2 id="hacksTitle">Confirmed crypto hacks</h2><p id="hacksSub"></p></div>
     <div class="grid2">
       <div class="panel">
-        <h3 class="label">Latest corroborated incidents</h3>
+        <h3 class="label">Latest confirmed incidents</h3>
         <ul class="vlist hack-list" id="hackList"></ul>
-        <p class="note hack-note">Checks every 15 minutes for incidents listed by both <a href="https://defillama.com/hacks" target="_blank" rel="noopener">DefiLlama</a> and <a href="https://hacked.slowmist.io/" target="_blank" rel="noopener">SlowMist</a>. Loss figures are reported estimates.</p>
+        <p class="note hack-note">Checks every 15 minutes. Incidents qualify through a reviewed project disclosure or matching entries in <a href="https://defillama.com/hacks" target="_blank" rel="noopener">DefiLlama</a> and <a href="https://hacked.slowmist.io/" target="_blank" rel="noopener">SlowMist</a>. Loss figures are reported estimates.</p>
       </div>
       <div class="panel">
         <h3 class="label">Notable crypto incidents</h3>
@@ -550,7 +550,7 @@ safe('crypto hacks', () => {
     const name = incident.id ? `<a class="id" href="${esc(incidentUrl(incident.id))}">${esc(incident.name)}</a>` : `<b>${esc(incident.name)}</b>`;
     const source = new URL(incident.source);
     const link = source.protocol === 'https:'
-      ? `<a href="${esc(source.href)}" target="_blank" rel="noopener">${esc(incident.publisher ? incident.publisher + ' report' : 'Incident reference')}</a>`
+      ? `<a href="${esc(source.href)}" target="_blank" rel="noopener">${esc(incident.verification === 'official' ? incident.publisher + ' disclosure' : incident.publisher ? incident.publisher + ' report' : 'Incident reference')}</a>`
       : '';
     const loss = Number.isFinite(incident.amount) && incident.amount > 0
       ? `<div class="hack-loss"><b title="${esc(dollars.format(incident.amount))} USD">${incident.lowerBound ? '&gt;' : '~'}${esc(money.format(incident.amount))}</b><span>Reported loss · USD</span></div>`

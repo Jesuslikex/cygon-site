@@ -11,6 +11,7 @@ DEFILLAMA = "https://api.llama.fi/hacks"
 SLOWMIST = "https://hacked.slowmist.io/"
 SNAPSHOT_URL = "https://raw.githubusercontent.com/Jesuslikex/cygon-site/refs/heads/hacks-feed/hacks.json"
 DEFILLAMA_CATALOG = "https://defillama.com/hacks"
+OFFICIAL_REGISTRY = "https://raw.githubusercontent.com/Jesuslikex/cygon-site/refs/heads/main/scripts/official_incidents.json"
 
 BINANCE_UPDATE = "https://www.binance.com/en-AE/support/announcement/detail/d3306d9dca5243548c813b605e1d1751"
 BINANCE_FINDINGS = "https://www.binance.com/en/blog/community/3229153443759566763"
@@ -154,7 +155,7 @@ def incident_id(row):
 def with_observation(row, checked):
     history = list(row.get("lossHistory", ()))
     amount = row.get("amount")
-    if checked and (not history or history[-1]["amount"] != amount):
+    if checked and not row.get("publisher") and (not history or history[-1]["amount"] != amount):
         history.append({"date": checked, "amount": amount, "source": DEFILLAMA_CATALOG,
                         "label": "DefiLlama catalog", "kind": "Recorded by Cygon"})
     return {**row, "id": incident_id(row), "lossHistory": history}
@@ -174,7 +175,13 @@ def merge_archive(previous, latest, previous_checked=None, checked=None):
         if old and old != key:
             rows.pop(old, None)
         if prior:
-            row = {**row, "id": incident_id(prior), "lossHistory": prior.get("lossHistory", [])}
+            history = prior.get("lossHistory", [])
+            if row.get("verification") == "official":
+                history = sorted(
+                    history + [entry for entry in row["lossHistory"] if entry not in history],
+                    key=lambda entry: entry["date"],
+                )
+            row = {**row, "id": incident_id(prior), "lossHistory": history}
         rows[key] = with_observation(row, checked)
         by_source[ref] = key
     return sorted(rows.values(), key=lambda row: (row["date"], row["name"]), reverse=True)
@@ -200,7 +207,28 @@ def slowmist_records(page):
             yield name_key(name), dt.date.fromisoformat(date[1]), source
 
 
-def collect(get, today):
+def official_incidents(payload):
+    records = json.loads(payload)
+    if not isinstance(records, list):
+        raise ValueError("Official disclosures must be a list")
+    result = []
+    for row in records:
+        # Admission comes from the reviewed registry, even when a notice uses social media.
+        day = dt.date.fromisoformat(row["date"])
+        source = reference_url(row["source"])
+        if not source or not all(row.get(key, "").strip() for key in ("name", "publisher", "summary")):
+            raise ValueError("Official disclosure needs an incident, publisher and HTTPS source")
+        history = row.get("lossHistory") or [
+            {"date": day.isoformat(), "amount": row.get("amount"), "source": source,
+             "label": row["publisher"] + " disclosure", "kind": "Project disclosure"},
+        ]
+        result.append({**row, "source": source, "verification": "official", "lossHistory": history})
+    if len({incident_id(row) for row in result}) != len(result):
+        raise ValueError("Duplicate official incident")
+    return result
+
+
+def collect(get, today, confirmed=()):
     records = json.loads(get(DEFILLAMA, 30))
     if not isinstance(records, list) or not records:
         raise ValueError("DefiLlama returned no hack records")
@@ -211,7 +239,14 @@ def collect(get, today):
         raise ValueError("SlowMist returned no linked hack records")
 
     notable = {(name_key(row["name"]), row["date"]) for row in NOTABLE}
-    recent = {}
+    recent = {
+        (name_key(row["name"]), row["date"]): row
+        for row in confirmed
+        if dt.timedelta(0) <= today - dt.date.fromisoformat(row["date"]) <= dt.timedelta(days=90)
+    }
+    disclosed_dates = {}
+    for key, day in recent:
+        disclosed_dates.setdefault(key, []).append(dt.date.fromisoformat(day))
     for row in sorted(records, key=lambda row: row["date"], reverse=True):
         name = row["name"].strip()
         key = name_key(name)
@@ -220,6 +255,8 @@ def collect(get, today):
             continue
         identifier = (key, day.isoformat())
         if identifier in notable or identifier in recent:
+            continue
+        if any(abs(disclosed - day) <= dt.timedelta(days=2) for disclosed in disclosed_dates.get(key, ())):
             continue
         matches = [(abs(posted - day), url) for posted, url in references.get(key, ())
                    if abs(posted - day) <= dt.timedelta(days=2)]
@@ -233,5 +270,5 @@ def collect(get, today):
             "source": min(matches)[1],
         }
     if not recent:
-        raise ValueError("No recent incidents matched across both catalogs")
-    return list(recent.values())
+        raise ValueError("No recent incidents met the verification criteria")
+    return sorted(recent.values(), key=lambda row: row["date"], reverse=True)

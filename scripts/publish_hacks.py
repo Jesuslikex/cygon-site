@@ -18,7 +18,9 @@ def get(url, timeout):
 
 path = Path(sys.argv[1])
 previous = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
-incidents = hacks.collect(get, dt.datetime.now(dt.timezone.utc).date())
+registry = Path(__file__).with_name("official_incidents.json")
+confirmed = hacks.official_incidents(registry.read_bytes() if registry.exists() else get(hacks.OFFICIAL_REGISTRY, 15))
+incidents = hacks.collect(get, dt.datetime.now(dt.timezone.utc).date(), confirmed)
 checked = dt.datetime.now(dt.timezone.utc).replace(second=0, microsecond=0)
 stamp = checked.strftime("%Y-%m-%dT%H:%MZ")
 archive = hacks.merge_archive(previous.get("archive", previous.get("incidents", [])),

@@ -60,4 +60,7 @@ button:hover{border-color:var(--brand)}
 .index-list time{color:var(--muted);font:12px var(--f-mono)}
 .index-list strong{font:700 20px/1.2 var(--f-display);overflow-wrap:anywhere}
 .index-list span{color:var(--amber);font-size:13px}
+.not-found{max-width:600px;margin:clamp(12px,9vh,92px) auto 0;padding:clamp(20px,5vw,44px);background:linear-gradient(140deg,#190f13,var(--panel) 62%);border-color:#63272c}
+.not-found .return-link{display:inline-block;margin-top:12px;padding:10px 14px;border:1px solid #79292e;border-radius:4px;background:#1b0d10;color:var(--fg);font:600 12px/1.4 var(--f-mono);text-decoration:none}
+.not-found .return-link:hover{border-color:var(--brand)}
 @media(max-width:600px){main{padding-top:28px}.details,.timeline li,.index-overview{grid-template-columns:1fr}.panel,.index-overview{padding:16px}}

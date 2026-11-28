@@ -271,6 +271,17 @@ def tod_part(D):
     D["tod"] = {"date": meta["date"], "text": meta["text"], "xLength": meta.get("xLength"), "img": img}
 
 
+def hacks_part(D, fresh):
+    snapshot = json.loads(get(hacks.SNAPSHOT_URL, 15))
+    checked = dt.datetime.strptime(snapshot["checked"], "%Y-%m-%dT%H:%MZ")
+    if not isinstance(snapshot["incidents"], list) or not snapshot["incidents"]:
+        raise ValueError("published hacks snapshot is empty")
+    stamp = checked.strftime("%Y-%m-%dT%H:%MZ")
+    if not D.get("hacks") or stamp >= fresh.get("hacks", ""):
+        D["hacks"] = snapshot["incidents"]
+        fresh["hacks"] = stamp
+
+
 def fill_csp(html):
     """Put the hashes of the page's executable inline scripts and the status hosts into the meta CSP."""
     import base64, hashlib, re
@@ -281,7 +292,8 @@ def fill_csp(html):
         digest = base64.b64encode(hashlib.sha256(body.encode()).digest()).decode()
         hashes.append(f"'sha256-{digest}'")
     html = html.replace("/*CSP_SCRIPT*/", " ".join(hashes))
-    return html.replace("/*CSP_CONNECT*/", " ".join(f"https://{h}" for h in STATUS_HOSTS))
+    connect = [f"https://{h}" for h in STATUS_HOSTS] + [hacks.SNAPSHOT_URL]
+    return html.replace("/*CSP_CONNECT*/", " ".join(connect))
 
 
 def main():
@@ -291,19 +303,21 @@ def main():
     prev_snap = D.get("snapshot")
     ok, failed = 0, []
     D["notableHacks"] = hacks.NOTABLE
+    D["hacksFeedUrl"] = hacks.SNAPSHOT_URL
     feeds = (
         ("ipsum", lambda: ipsum_part(D, centroids)),
         ("kev", lambda: kev_part(D)),
         ("cve", lambda: cve_part(D)),
         ("status", lambda: status_part(D)),
         ("history", lambda: history_part(D)),
-        ("hacks", lambda: D.update(hacks=hacks.collect(get, NOW.date()))),
+        ("hacks", lambda: hacks_part(D, fresh)),
     )
     for name, fn in feeds:
         try:
             fn()
             ok += 1
-            fresh[name] = NOW.strftime("%Y-%m-%dT%H:%MZ")
+            if name != "hacks":
+                fresh[name] = NOW.strftime("%Y-%m-%dT%H:%MZ")
             print("ok", name)
         except Exception as ex:
             failed.append(name)

@@ -1,0 +1,56 @@
+name: Crypto hacks feed
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hacks-feed
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check both incident catalogs
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          import build
+          import hacks
+
+          incidents = hacks.collect(build.get, build.NOW.date())
+          snapshot = {"checked": build.NOW.strftime("%Y-%m-%dT%H:%MZ"), "incidents": incidents}
+          Path(os.environ["RUNNER_TEMP"], "hacks.json").write_text(
+              json.dumps(snapshot, separators=(",", ":")), encoding="utf-8"
+          )
+          print(f"Matched {len(incidents)} incidents at {snapshot['checked']}")
+          PY
+      - name: Publish the successful snapshot
+        run: |
+          branch=$(git ls-remote --heads origin refs/heads/hacks-feed)
+          if [ -n "$branch" ]; then
+            git fetch -q --depth 1 origin refs/heads/hacks-feed
+            git worktree add --detach feed FETCH_HEAD
+          else
+            git worktree add --detach feed HEAD
+            git -C feed checkout --orphan hacks-feed
+            git -C feed rm -rf --quiet .
+          fi
+          cp "$RUNNER_TEMP/hacks.json" feed/hacks.json
+          git -C feed add hacks.json
+          if git -C feed diff --cached --quiet; then exit 0; fi
+          git -C feed -c user.name="cygon-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Refresh crypto hacks $(date -u +%FT%TZ)"
+          git -C feed push origin HEAD:refs/heads/hacks-feed

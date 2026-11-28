@@ -395,7 +395,7 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
       <div class="panel">
         <h3 class="label">Latest corroborated incidents</h3>
         <ul class="vlist hack-list" id="hackList"></ul>
-        <p class="note hack-note">Recent incidents listed by both <a href="https://defillama.com/hacks" target="_blank" rel="noopener">DefiLlama</a> and <a href="https://hacked.slowmist.io/" target="_blank" rel="noopener">SlowMist</a>. Loss figures are reported estimates.</p>
+        <p class="note hack-note">Checks every 15 minutes for incidents listed by both <a href="https://defillama.com/hacks" target="_blank" rel="noopener">DefiLlama</a> and <a href="https://hacked.slowmist.io/" target="_blank" rel="noopener">SlowMist</a>. Loss figures are reported estimates.</p>
       </div>
       <div class="panel">
         <h3 class="label">Notable exchange breaches</h3>
@@ -538,13 +538,39 @@ safe('crypto hacks', () => {
     const amount = incident.amount == null ? 'Loss undisclosed' : `Reported loss ~${money.format(incident.amount)}`;
     return `<li><b>${esc(incident.name)}</b><time class="meta" datetime="${esc(incident.date)}">${esc(dates.format(new Date(incident.date)))}</time><div class="d"><span>${esc(amount)}</span>${link}</div></li>`;
   };
-  $('hackList').innerHTML = (D.hacks || []).slice(0, 8).map(row).join('')
-    || emptyLi('The automatic incident feed is temporarily unavailable.');
+  const render = () => {
+    const list = $('hackList');
+    const markup = (D.hacks || []).slice(0, 8).map(row).join('')
+      || emptyLi('The automatic incident feed is temporarily unavailable.');
+    if (list.innerHTML !== markup) list.innerHTML = markup;
+    const refreshed = parseT(D.fresh?.hacks);
+    $('hacksSub').textContent = refreshed
+      ? (Date.now() - refreshed > 45 * 60e3 ? 'Refresh delayed · Last checked ' : 'Last checked ')
+        + refreshed.toISOString().slice(0,16).replace('T',' ') + ' UTC'
+      : 'Scheduled refresh every 15 minutes';
+  };
   $('notableHackList').innerHTML = (D.notableHacks || []).map(row).join('');
-  const refreshed = parseT(D.fresh?.hacks);
-  $('hacksSub').textContent = refreshed
-    ? 'Last checked ' + refreshed.toISOString().slice(0,16).replace('T',' ') + ' UTC'
-    : 'Scheduled refresh every 3 hours';
+  render();
+  const refresh = async () => {
+    if (!D.hacksFeedUrl || document.hidden) return;
+    try {
+      const response = await fetch(D.hacksFeedUrl, {cache:'no-store', signal:AbortSignal.timeout(10000)});
+      if (!response.ok) return;
+      const {checked, incidents} = await response.json();
+      const stamp = parseT(checked);
+      const current = parseT(D.fresh?.hacks);
+      if (!stamp || (current && stamp <= current) || !Array.isArray(incidents) || !incidents.length) return;
+      D.hacks = incidents;
+      (D.fresh ||= {}).hacks = checked;
+      checkStale();
+    } catch {
+      // Keep displaying the last good snapshot during a network failure.
+    } finally {
+      safe('crypto hacks render', render);
+    }
+  };
+  refresh();
+  setInterval(refresh, 5 * 60e3);
 });
 
 /* counters */

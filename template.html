@@ -371,7 +371,8 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
       <div class="panel">
         <h3 class="label">Latest confirmed incidents</h3>
         <ul class="vlist hack-list" id="hackList"></ul>
-        <p class="note hack-note">Checks every 15 minutes. Incidents qualify through a reviewed project disclosure or matching entries in <a href="https://defillama.com/hacks" target="_blank" rel="noopener">DefiLlama</a> and <a href="https://hacked.slowmist.io/" target="_blank" rel="noopener">SlowMist</a>. Loss figures are reported estimates.</p>
+        <p class="note hack-note">Checks every 15 minutes. Incidents qualify through an official project disclosure or matching entries in <a href="https://defillama.com/hacks" target="_blank" rel="noopener">DefiLlama</a> and <a href="https://hacked.slowmist.io/" target="_blank" rel="noopener">SlowMist</a>. Loss figures are reported estimates.</p>
+        <p class="note" id="officialScan" hidden></p>
       </div>
       <div class="panel">
         <h3 class="label">Notable crypto incidents</h3>
@@ -583,6 +584,11 @@ safe('crypto hacks', () => {
   $('archiveOrder').addEventListener('change',renderArchive);
   const render = () => {
     renderArchive();
+    const sources = D.officialScan || [];
+    $('officialScan').hidden = !sources.length;
+    $('officialScan').textContent = sources.length
+      ? 'Official sources reached this check · ' + sources.filter(source => source.checked).length + ' of ' + sources.length
+      : '';
     const featured = D.hacks?.find(incident => incident.id) || D.notableHacks?.[0];
     if (featured?.id) {
       $('heroIncidentDate').textContent = 'Latest tracked hack · ' + dates.format(new Date(featured.date));
@@ -608,12 +614,13 @@ safe('crypto hacks', () => {
     try {
       const response = await fetch(D.hacksFeedUrl, {cache:'no-store', signal:AbortSignal.timeout(10000)});
       if (!response.ok) return;
-      const {checked, incidents, archive} = await response.json();
+      const {checked, incidents, archive, officialScan} = await response.json();
       const stamp = parseT(checked);
       const current = parseT(D.fresh?.hacks);
       if (!stamp || (current && stamp <= current) || !Array.isArray(incidents) || !incidents.length) return;
       D.hacks = incidents;
       D.hackArchive = archive || incidents;
+      D.officialScan = officialScan || [];
       (D.fresh ||= {}).hacks = checked;
       checkStale();
     } catch {

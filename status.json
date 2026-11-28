@@ -3153,7 +3153,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
+   "incident": "Elevated error rates on subset of R2 requests",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -3826,6 +3826,14 @@
      "name": "Network Error Log Processing Unavailable",
      "start": "2026-10-22T16:30:31Z",
      "status": "resolved"
+    },
+    "l6xx47tc04v3": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3",
+     "name": "Elevated error rates on subset of R2 requests",
+     "start": "2026-11-28T22:23:57Z",
+     "status": "monitoring"
     },
     "lhdg2tq46faq": {
      "end": "2026-10-22T16:15:52Z",

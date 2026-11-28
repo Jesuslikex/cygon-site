@@ -51,7 +51,7 @@ function show(row) {
   }
 
   el("timeline").replaceChildren();
-  for (const entry of history) {
+  for (const [index, entry] of history.entries()) {
     const item = document.createElement("li");
     const displayDate = entry.date.includes("T")
       ? dateAndTime.format(new Date(entry.date)) + " UTC"
@@ -60,6 +60,11 @@ function show(row) {
     stamp.dateTime = entry.date;
     const detail = document.createElement("div");
     detail.append(element("strong", amount(entry.amount)), element("small", entry.kind));
+    const previousAmount = history[index + 1]?.amount;
+    if (Number.isFinite(entry.amount) && Number.isFinite(previousAmount) && entry.amount !== previousAmount) {
+      const change = entry.amount - previousAmount;
+      detail.append(element("small", (change > 0 ? "+" : "−") + currency.format(Math.abs(change)) + " vs. previous estimate"));
+    }
     const link = sourceLink(entry.source, entry.label);
     if (link) detail.append(link);
     item.append(stamp, detail);

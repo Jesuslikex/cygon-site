@@ -1,12 +1,12 @@
 :root{color-scheme:dark;font-family:system-ui,sans-serif;background:#0a0e15;color:#e9f1fc;--muted:#a0b0c4;--line:#25354b;--ice:#8bd9ff;--gold:#ffc05c}
 *{box-sizing:border-box}
-body{margin:0}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 78% -15%,#172c45 0%,transparent 53%)}
 a{color:var(--ice)}
 .shell{width:min(880px,calc(100% - 32px));margin:auto}
 .mast{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.13em;text-decoration:none;color:inherit}
 main{padding:42px 0}
-.incident-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:25px}
+.incident-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:25px;padding:24px 0 26px;border-bottom:1px solid var(--line)}
 .label{color:var(--ice);text-transform:uppercase;letter-spacing:.12em;font:700 12px ui-monospace,monospace}
 h1{margin:0;font-size:clamp(36px,8vw,68px);line-height:1.08;overflow-wrap:anywhere}
 h2{margin:0 0 12px;font-size:18px}
@@ -20,7 +20,9 @@ button:hover{border-color:var(--ice)}
 .amount{font:700 clamp(20px,5vw,35px) ui-monospace,monospace;color:var(--gold);overflow-wrap:anywhere}
 .sources,.timeline{padding:0;margin:0;list-style:none}
 .sources li{margin-top:8px;overflow-wrap:anywhere}
-.timeline li{display:grid;gap:7px;grid-template-columns:minmax(120px,1fr) minmax(0,2fr);padding:14px 0;border-bottom:1px solid var(--line)}
+.timeline{margin-top:17px}
+.timeline li{position:relative;display:grid;gap:7px;grid-template-columns:minmax(120px,1fr) minmax(0,2fr);padding:13px 0 15px 19px;border-left:1px solid var(--line)}
+.timeline li::before{content:"";position:absolute;left:-4px;top:19px;width:7px;height:7px;border-radius:50%;background:var(--ice)}
 .timeline li:last-child{border:0;padding-bottom:0}
 .timeline time,.timeline small,.timeline a{display:block;overflow-wrap:anywhere}
 .timeline strong{color:var(--gold)}

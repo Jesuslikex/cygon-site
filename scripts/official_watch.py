@@ -44,6 +44,9 @@ KOREAN_INCIDENT = re.compile(
 STATUS_PAGES = {
     "Coinbase": "status.coinbase.com",
     "Kraken": "status.kraken.com",
+    "Bitfinex": "bitfinex.statuspage.io",
+    "Bitstamp": "status.bitstamp.net",
+    "Gemini": "status.gemini.com",
     "Solana": "status.solana.com",
     "Circle": "status.circle.com",
     "Fireblocks": "status.fireblocks.com",

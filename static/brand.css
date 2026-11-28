@@ -1,0 +1,25 @@
+:root {
+  color-scheme: dark;
+  --ink: #050506;
+  --panel: #0e0f12;
+  --panel-2: #15161a;
+  --line: #23252b;
+  --line-2: #33363e;
+  --fg: #e9ecef;
+  --muted: #9aa0a8;
+  --dim: #80868f;
+  --brand: #ff2b2b;
+  --silver: #cfd5dd;
+  --ice: #cfd5dd;
+  --amber: #ffb547;
+  --crit: #ff3d3d;
+  --ok: #5fd3a6;
+  --f-display: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg)}
+.brand b{font:700 20px/1 var(--f-display);letter-spacing:.04em}
+.brand small{display:block;font:500 10px/1.2 var(--f-mono);letter-spacing:.16em;color:var(--muted);text-transform:uppercase;margin-top:3px}
+.wordmark{font-style:italic;background:linear-gradient(180deg,#fff 0%,#c3c8cf 55%,#8c9199 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wordmark span{background:linear-gradient(180deg,#ff6a6a 0%,var(--brand) 60%,#b30f14 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}

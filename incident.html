@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://raw.githubusercontent.com/Jesuslikex/cygon-site/refs/heads/hacks-feed/hacks.json; object-src 'none'; base-uri 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://raw.githubusercontent.com/Jesuslikex/cygon-site/refs/heads/hacks-feed/hacks.json; object-src 'none'; base-uri 'none'">
   <title>/*TITLE*/ | Cygon</title>
   <meta name="description" content="/*DESCRIPTION*/">
   <link rel="canonical" href="/*CANONICAL*/">
@@ -14,13 +14,22 @@
   <meta property="og:image" content="https://cygon.xyz/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico">
-  <link rel="stylesheet" href="/incident.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="/brand.css">
+  <link rel="stylesheet" href="/incident.css?v=brand">
   <script src="/incident.js" defer></script>
 </head>
 <body>
-  <header class="shell mast">
-    <a class="brand" href="/"><img src="/logo-mark.png" alt="" width="34" height="34">CYGON</a>
-    <a href="/incidents/">Incident archive</a>
+  <header class="mast">
+    <div class="shell mast-inner">
+      <a class="brand" href="/" aria-label="$CYGON home">
+        <img src="/logo-mark.png" alt="" width="34" height="34">
+        <span><b class="wordmark">$CY<span>GON</span></b><small>Global Threat Monitor</small></span>
+      </a>
+      <nav aria-label="Sections"><a href="/#hacks">Hacks</a><a href="/incidents/">Incident archive</a></nav>
+    </div>
   </header>
   <main class="shell">
     <header class="incident-head">

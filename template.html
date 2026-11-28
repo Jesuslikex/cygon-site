@@ -32,17 +32,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="/brand.css">
 <style>
 /* Layout: an operations console. Sticky status bar, full-bleed dot-matrix map with counters, then dense monitor panels, then the narrative timeline and token. Single committed dark look. */
-:root{
-  --ink:#050506; --panel:#0e0f12; --panel-2:#15161a; --line:#23252b; --line-2:#33363e;
-  --fg:#e9ecef; --muted:#9aa0a8; --dim:#80868f;
-  --brand:#ff2b2b; --silver:#cfd5dd; --ice:#cfd5dd; --amber:#ffb547; --crit:#ff3d3d; --ok:#5fd3a6;
-  --f-display:"Chakra Petch","Segoe UI",system-ui,sans-serif;
-  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  color-scheme:dark;
-}
 *{box-sizing:border-box}
 html{background:var(--ink)}
 body{margin:0;background:var(--ink);color:var(--fg);font:15px/1.55 var(--f-body);-webkit-font-smoothing:antialiased}
@@ -56,9 +48,6 @@ a{color:var(--ice)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ink)}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--ink) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:20px;padding-block:12px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg)}
-.brand b{font:700 20px/1 var(--f-display);letter-spacing:.04em}
-.brand small{display:block;font:500 10px/1.2 var(--f-mono);letter-spacing:.16em;color:var(--muted);text-transform:uppercase;margin-top:3px}
 nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
 nav a{font:600 11px/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:4px}
 nav a:hover{color:var(--fg);background:var(--panel-2)}
@@ -71,8 +60,6 @@ nav a:hover{color:var(--fg);background:var(--panel-2)}
 .hero-top{display:grid;grid-template-columns:minmax(0,226px) minmax(0,1fr) minmax(0,252px);gap:16px 26px;align-items:center;margin-bottom:22px}
 .hero-logo{position:relative;background:radial-gradient(closest-side at 50% 42%,color-mix(in srgb,var(--brand) 16%,transparent),transparent)}
 .logo-vid{display:block;width:100%;height:auto;aspect-ratio:480/376;mix-blend-mode:screen}
-.wordmark{font-style:italic;background:linear-gradient(180deg,#ffffff 0%,#c3c8cf 55%,#8c9199 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.wordmark span{background:linear-gradient(180deg,#ff6a6a 0%,var(--brand) 60%,#b30f14 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
 .hero-copy .label{color:var(--brand)}
 h1{font:700 clamp(30px,5.4vw,58px)/.98 var(--f-display);letter-spacing:.01em;margin:6px 0 0;text-wrap:balance;text-transform:uppercase}
 h1 em{font-style:normal;color:var(--brand);text-shadow:0 0 24px color-mix(in srgb,var(--brand) 45%,transparent)}

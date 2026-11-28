@@ -8,7 +8,12 @@ from concurrent.futures import ThreadPoolExecutor
 
 import hacks
 
-TELEGRAM = ("Atoshi Bridge", "Atoshi", "https://t.me/s/atoshichannel")
+TELEGRAM_CHANNELS = (
+    ("Atoshi Bridge", "Atoshi", "atoshichannel"),
+    ("Binance", "Binance", "binance_announcements"),
+)
+BYBIT_ANNOUNCEMENTS = "https://api.bybit.com/v5/announcements/index?locale=en-US&limit=50"
+BYBIT_ARTICLE = re.compile(r"https://announcements\.bybit\.com/(?:en-US|en)/article/[a-z0-9-]+/?")
 STATUS_PAGES = {
     "Coinbase": "status.coinbase.com",
     "Kraken": "status.kraken.com",
@@ -54,10 +59,9 @@ def confirms(text, publisher):
     return False
 
 
-def telegram_posts(get):
-    _, _, url = TELEGRAM
-    page = get(url, 8).decode("utf-8")
-    posts = re.split(r'\bdata-post="atoshichannel/(\d+)"', page)
+def telegram_posts(get, channel):
+    page = get(f"https://t.me/s/{channel}", 8).decode("utf-8")
+    posts = re.split(r'\bdata-post="' + re.escape(channel) + r'/(\d+)"', page, flags=re.I)
     if len(posts) < 3:
         raise ValueError("Telegram channel messages missing")
     for number, markup in zip(posts[1::2], posts[2::2]):
@@ -66,7 +70,7 @@ def telegram_posts(get):
         stamp = re.search(r'<time datetime="([^"]+)"', markup)
         body = re.search(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', markup, re.S)
         if stamp and body:
-            yield stamp[1], f"https://t.me/atoshichannel/{number}", text_only(body[1])
+            yield stamp[1], f"https://t.me/{channel}/{number}", text_only(body[1])
 
 
 def statuspage_posts(get, host):
@@ -79,9 +83,29 @@ def statuspage_posts(get, host):
         yield incident["created_at"], f"https://{host}/incidents/{key}", text
 
 
+def bybit_posts(get):
+    payload = json.loads(get(BYBIT_ANNOUNCEMENTS, 8))
+    if payload["retCode"] != 0:
+        raise ValueError("Bybit announcements API error")
+    articles = payload["result"]["list"]
+    if not isinstance(articles, list):
+        raise ValueError("Invalid Bybit announcements list")
+    for article in articles:
+        link = article["url"]
+        if not BYBIT_ARTICLE.fullmatch(link):
+            continue
+        published = dt.datetime.fromtimestamp(article["publishTime"] / 1000, dt.timezone.utc)
+        text = "\n".join(text_only(article[key]) for key in ("title", "description"))
+        yield published.isoformat(), link, text
+
+
 def discover(get, today, known):
     """Return recent announcements, with an audit of source availability."""
-    sources = [(TELEGRAM[0], TELEGRAM[1], lambda: telegram_posts(get))]
+    sources = [
+        (name, publisher, lambda channel=channel: telegram_posts(get, channel))
+        for name, publisher, channel in TELEGRAM_CHANNELS
+    ]
+    sources.append(("Bybit", "Bybit", lambda: bybit_posts(get)))
     sources.extend(
         (publisher, publisher, lambda host=host: statuspage_posts(get, host))
         for publisher, host in STATUS_PAGES.items()

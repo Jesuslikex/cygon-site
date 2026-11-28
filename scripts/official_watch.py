@@ -13,6 +13,9 @@ TELEGRAM_CHANNELS = (
     ("Binance", "Binance", "binance_announcements"),
     ("OKX", "OKX", "OKXAnnouncements"),
     ("Crypto.com", "Crypto.com", "CryptoComOfficialAnnouncements"),
+    ("Gate.io", "Gate.io", "GateOfficialNews"),
+    ("Bitget", "Bitget", "Bitget_Announcements"),
+    ("MEXC", "MEXC", "MEXC_OfficialAnnouncements"),
 )
 BYBIT_ANNOUNCEMENTS = "https://api.bybit.com/v5/announcements/index?locale=en-US&limit=50"
 BYBIT_ARTICLE = re.compile(r"https://announcements\.bybit\.com/(?:en-US|en)/article/[a-z0-9-]+/?")
@@ -53,13 +56,14 @@ def text_only(markup):
 
 
 def confirms(text, publisher):
-    owner = re.compile(r"\b(?:we|our team|" + re.escape(publisher) + r")\s+", re.I)
+    publisher_pattern = r"Gate(?:\.io|\.com)?" if publisher == "Gate.io" else re.escape(publisher)
+    owner = re.compile(r"\b(?:we|our team|" + publisher_pattern + r")\s+", re.I)
     for sentence in re.split(r"[!?\n]+|\.(?=\s|$)", text):
         subject = owner.search(sentence)
         if not subject or HEDGED.search(sentence):
             continue
         confirmation = CONFIRMATION.match(sentence[subject.end():])
-        own_scope = re.search(r"\b(?:our|us)\b|\b" + re.escape(publisher) + r"\b", sentence[subject.end():], re.I)
+        own_scope = re.search(r"\b(?:our|us)\b|\b" + publisher_pattern + r"(?![\w.])", sentence[subject.end():], re.I)
         if confirmation and (confirmation[1].lower() in ("experienced", "suffered") or own_scope):
             return True
     return False

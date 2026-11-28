@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: hacks-feed
@@ -26,6 +27,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Publish the successful snapshot
+        id: publish
         run: |
           branch=$(git ls-remote --heads origin refs/heads/hacks-feed)
           if [ -n "$branch" ]; then
@@ -37,8 +39,16 @@ jobs:
             git -C feed rm -rf --quiet .
           fi
           python scripts/publish_hacks.py feed/hacks.json
-          git -C feed add hacks.json
+          git -C feed add hacks.json incident-preview-index.json
           if git -C feed diff --cached --quiet; then exit 0; fi
+          if ! git -C feed diff --cached --quiet -- incident-preview-index.json; then
+            echo "preview_changed=true" >> "$GITHUB_OUTPUT"
+          fi
           git -C feed -c user.name="cygon-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -m "Refresh crypto hacks $(date -u +%FT%TZ)"
           git -C feed push origin HEAD:refs/heads/hacks-feed
+      - name: Refresh incident previews
+        if: steps.publish.outputs.preview_changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main -R "$GITHUB_REPOSITORY"

@@ -11,6 +11,6 @@ checkout="$(mktemp -d "$root/run.XXXXXXXX")"
 trap 'rm -rf -- "$checkout"' EXIT
 git clone --quiet --depth 1 --single-branch --branch hacks-feed git@github.com:Jesuslikex/cygon-site.git "$checkout"
 python3 -B scripts/publish_hacks.py "$checkout/hacks.json"
-git -C "$checkout" add hacks.json
+git -C "$checkout" add hacks.json incident-preview-index.json
 git -C "$checkout" -c user.name="Cygon VPS" -c user.email="cygon-vps@users.noreply.github.com" commit --quiet -m "Refresh crypto hacks $(date -u +%FT%TZ) [$CYGON_TRIGGER]"
 git -C "$checkout" push --quiet origin HEAD:refs/heads/hacks-feed

@@ -1,12 +1,14 @@
 """Render public incident pages and a route for newly published incidents."""
 
 import html
+import hashlib
 import json
 import re
 from collections import Counter
 from pathlib import Path
 
 import hacks
+from incident_card import render_card
 
 BASE_URL = "https://cygon.xyz"
 
@@ -30,7 +32,19 @@ def build_pages(root, out, data):
         label = row.get("amountLabel", "Reported loss")
         qualifier = "more than" if row.get("lowerBound") else "approximately"
         amount = f"{label} · {qualifier} ${row['amount']:,.0f} USD." if row.get("amount") else "Loss undisclosed."
-        write_page(template, target, canonical, row["name"], f"{row['name']} · {row['date']}. {amount} Sources and loss timeline.", row)
+        card = target / "share.png"
+        render_card(root, card, row)
+        version = hashlib.sha256(card.read_bytes()).hexdigest()[:12]
+        share_amount = (
+            f"{'>' if row.get('lowerBound') else '≈'} ${row['amount']:,.0f} USD"
+            if row.get("amount") is not None else "Loss undisclosed"
+        )
+        share = {
+            "title": f"{row['name']} · {share_amount}",
+            "image": f"{canonical}share.png?v={version}",
+            "alt": f"Cygon incident report for {row['name']}. {amount}",
+        }
+        write_page(template, target, canonical, row["name"], f"{row['name']} · {row['date']}. {amount} Sources and loss timeline.", row, share=share)
         date = html.escape(row["date"])
         name = html.escape(row["name"])
         year = date[:4]
@@ -66,7 +80,8 @@ def build_pages(root, out, data):
     return list(incidents)
 
 
-def write_page(template, target, canonical, title, description, row, archive=""):
+def write_page(template, target, canonical, title, description, row, archive="", share=None):
+    share = share or {"title": title, "image": BASE_URL + "/og.jpg", "alt": "Cygon Global Threat Monitor"}
     replacements = {
         "/*TITLE*/": html.escape(title, quote=True),
         "/*DESCRIPTION*/": html.escape(description, quote=True),
@@ -74,7 +89,9 @@ def write_page(template, target, canonical, title, description, row, archive="")
         "/*EYEBROW*/": "Crypto incidents" if archive else "Crypto incident",
         "/*RECORD*/": json.dumps(row).replace("<", "\\u003c"),
         "/*ARCHIVE*/": archive,
+        "/*SHARE_TITLE*/": html.escape(share["title"], quote=True),
+        "/*SHARE_IMAGE*/": html.escape(share["image"], quote=True),
+        "/*SHARE_ALT*/": html.escape(share["alt"], quote=True),
     }
-    markup = re.sub(r"/\*(?:TITLE|DESCRIPTION|CANONICAL|EYEBROW|RECORD|ARCHIVE)\*/",
-                    lambda match: replacements[match[0]], template)
+    markup = re.sub(r"/\*[A-Z_]+\*/", lambda match: replacements[match[0]], template)
     (target / "index.html").write_text(markup, encoding="utf-8")

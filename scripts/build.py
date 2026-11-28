@@ -275,7 +275,12 @@ def tod_part(D):
 
 
 def hacks_part(D, fresh):
-    snapshot = json.loads(get(hacks.SNAPSHOT_URL, 15))
+    snapshot_path = os.environ.get("HACKS_SNAPSHOT_FILE")
+    if snapshot_path:
+        with open(snapshot_path, encoding="utf-8") as file:
+            snapshot = json.load(file)
+    else:
+        snapshot = json.loads(get(hacks.SNAPSHOT_URL, 15))
     checked = dt.datetime.strptime(snapshot["checked"], "%Y-%m-%dT%H:%MZ")
     if not isinstance(snapshot["incidents"], list) or not snapshot["incidents"]:
         raise ValueError("published hacks snapshot is empty")

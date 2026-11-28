@@ -156,8 +156,19 @@ async function load() {
 }
 
 el("share").addEventListener("click", async () => {
+  let shareUrl = location.href;
+  if (seed) shareUrl = document.querySelector('link[rel="canonical"]').href;
+  else if (/^\d{4}-\d{2}-\d{2}-[a-z0-9]+$/.test(id || "")) {
+    const canonical = new URL(`/incidents/${id}/`, location.origin);
+    try {
+      const response = await fetch(canonical, {method: "HEAD", signal: AbortSignal.timeout(2000)});
+      if (response.ok) shareUrl = canonical.href;
+    } catch {
+      // The live incident URL is available while its canonical page is publishing.
+    }
+  }
   try {
-    await navigator.clipboard.writeText(location.href);
+    await navigator.clipboard.writeText(shareUrl);
     el("share").textContent = "Link copied";
   } catch {
     el("share").textContent = "Copy the URL from your address bar";

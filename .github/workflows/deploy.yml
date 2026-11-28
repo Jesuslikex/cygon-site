@@ -31,6 +31,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install card renderer
+        run: pip install --quiet pillow==11.3.0
       - name: Read status history
         run: |
           # straight from git, so a redeploy right after a state change never reads a cached copy
@@ -42,6 +44,11 @@ jobs:
           if git fetch -q --depth 1 origin threat-of-day; then
             mkdir -p "$RUNNER_TEMP/tod"
             git show FETCH_HEAD:latest.json > "$RUNNER_TEMP/tod/latest.json" && git show FETCH_HEAD:latest.png > "$RUNNER_TEMP/tod/latest.png" && echo "TOD_DIR=$RUNNER_TEMP/tod" >> "$GITHUB_ENV"
+          fi
+      - name: Read current hacks snapshot
+        run: |
+          if git fetch -q --depth 1 origin hacks-feed; then
+            git show FETCH_HEAD:hacks.json > "$RUNNER_TEMP/hacks.json" && echo "HACKS_SNAPSHOT_FILE=$RUNNER_TEMP/hacks.json" >> "$GITHUB_ENV"
           fi
       - name: Pull feeds and render
         run: python scripts/build.py

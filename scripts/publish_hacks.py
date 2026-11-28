@@ -35,4 +35,11 @@ if previous.get("checked"):
     snapshot["gapMinutes"] = int(gap.total_seconds() // 60)
 
 path.write_text(json.dumps(snapshot, separators=(",", ":")), encoding="utf-8")
+preview_index = [
+    {key: row.get(key) for key in ("id", "name", "date", "amount", "amountLabel", "lowerBound")}
+    for row in archive
+]
+path.with_name("incident-preview-index.json").write_text(
+    json.dumps(preview_index, separators=(",", ":")), encoding="utf-8"
+)
 print(f"Matched {len(incidents)} incidents at {snapshot['checked']}. Gap: {snapshot.get('gapMinutes', 'first run')} minutes.")

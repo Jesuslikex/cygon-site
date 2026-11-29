@@ -499,6 +499,16 @@
    "name": "OpenAI",
    "t": "2026-11-26T16:22:13Z",
    "to": "none"
+  },
+  {
+   "desc": "Partially Degraded Service",
+   "from": "none",
+   "host": "www.githubstatus.com",
+   "incident": "Incident with Actions",
+   "link": "https://www.githubstatus.com",
+   "name": "GitHub",
+   "t": "2026-11-29T03:26:47Z",
+   "to": "minor"
   }
  ],
  "hosts": {
@@ -1844,6 +1854,14 @@
      "start": "2026-11-12T11:08:02Z",
      "status": "resolved"
     },
+    "j3t063p434yl": {
+     "end": "2026-11-29T01:09:22Z",
+     "impact": "minor",
+     "link": "https://stspg.io/5l7n922qbbgs",
+     "name": "Connectivity Issues - Kraken Prop",
+     "start": "2026-11-29T00:22:30Z",
+     "status": "resolved"
+    },
     "j7sd1r3xvmx2": {
      "end": "2026-11-27T02:06:56Z",
      "impact": "minor",
@@ -3153,7 +3171,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Elevated error rates on subset of R2 requests",
+   "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -3827,13 +3845,21 @@
      "start": "2026-10-22T16:30:31Z",
      "status": "resolved"
     },
+    "l5uf6ck9jgpb": {
+     "end": "2026-11-29T03:24:47Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb",
+     "name": "Availability issues affecting Workers AI Deepgram models",
+     "start": "2026-11-29T02:54:01Z",
+     "status": "resolved"
+    },
     "l6xx47tc04v3": {
-     "end": null,
+     "end": "2026-11-28T23:08:07Z",
      "impact": "minor",
      "link": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3",
      "name": "Elevated error rates on subset of R2 requests",
      "start": "2026-11-28T22:23:57Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "lhdg2tq46faq": {
      "end": "2026-10-22T16:15:52Z",
@@ -4266,9 +4292,17 @@
   },
   "www.githubstatus.com": {
    "coverage_from": "2026-08-21T14:00:00Z",
-   "description": "All Systems Operational",
-   "incident": "",
+   "description": "Partially Degraded Service",
+   "incident": "Incident with Actions",
    "incidents": {
+    "0fj57jwq889s": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/16fzv2z31r0q",
+     "name": "Incident with Actions",
+     "start": "2026-11-29T03:22:08Z",
+     "status": "investigating"
+    },
     "0rn90wk115q9": {
      "end": "2026-09-13T10:44:55Z",
      "impact": "critical",
@@ -4894,9 +4928,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "none",
+   "indicator": "minor",
    "name": "GitHub",
-   "since": "2026-11-16T22:51:46Z"
+   "since": "2026-11-29T03:26:47Z"
   },
   "www.redditstatus.com": {
    "coverage_from": "2024-06-28T02:17:49Z",

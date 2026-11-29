@@ -1,43 +1,43 @@
 {
- "date": "2026-11-28",
- "headline": "kev",
- "headlineId": "CVE-2026-136716",
- "text": "CYGON Threat of the Day · Nov 28\n\n🔴 Exploited in the wild: Drupal Core CVE-2026-136716 (CISA KEV)\n\n🌍 Most flagged IPs today: United States (40,419)\n🧨 Fresh CVE: caronc apprise CVE-2026-138256, CVSS 8.3\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 267,
+ "date": "2026-11-29",
+ "headline": "cve",
+ "headlineId": "CVE-2026-138280",
+ "text": "CYGON Threat of the Day · Nov 29\n\n🧨 Fresh CVE: Tenda FH1201 CVE-2026-138280, CVSS 10\n\n🌍 Most flagged IPs today: United States (39,312)\n🔴 Exploited in the wild: Drupal Core CVE-2026-136716 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 264,
  "facts": {
   "kev": {
    "id": "CVE-2026-136716",
    "what": "Drupal Core",
    "flaw": "Improper Check for Unusual or Exceptional Conditions",
    "added": "2026-11-27",
-   "age": 1,
+   "age": 2,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-138256",
-   "what": "caronc apprise",
-   "score": 8.3,
-   "sev": "HIGH",
-   "desc": "Apprise before 1.12.0 contains an improper certificate validation vulnerability in NotifyEmail.send that ignores verify_certificate for SMTPS and STARTTLS connections. Network-posi"
+   "id": "CVE-2026-138280",
+   "what": "Tenda FH1201",
+   "score": 10,
+   "sev": "CRITICAL",
+   "desc": "A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is the function authSecurityHandler of the file /login.asp. The manipulation results in impr"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 40419,
-   "total": 146370,
-   "pct": 28
+   "n": 39312,
+   "total": 144993,
+   "pct": 27
   },
   "outage": {
-   "svc": "Cloudflare",
-   "name": "Email Delivery Delays",
-   "impact": "critical",
-   "ongoing": false
+   "svc": "Kraken",
+   "name": "Hivemapper (HONEY) Funding Delays",
+   "impact": "minor",
+   "ongoing": true
   }
  },
- "snapshot": "2026-11-28T16:07Z",
+ "snapshot": "2026-11-29T16:10Z",
  "prev": {
-  "date": "2026-11-27",
-  "headline": "country",
-  "headlineId": "US"
+  "date": "2026-11-28",
+  "headline": "kev",
+  "headlineId": "CVE-2026-136716"
  }
 }

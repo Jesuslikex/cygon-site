@@ -509,6 +509,16 @@
    "name": "GitHub",
    "t": "2026-11-29T03:26:47Z",
    "to": "minor"
+  },
+  {
+   "desc": "All Systems Operational",
+   "from": "minor",
+   "host": "www.githubstatus.com",
+   "incident": "",
+   "link": "https://www.githubstatus.com",
+   "name": "GitHub",
+   "t": "2026-11-29T12:20:03Z",
+   "to": "none"
   }
  ],
  "hosts": {
@@ -4292,16 +4302,16 @@
   },
   "www.githubstatus.com": {
    "coverage_from": "2026-08-21T14:00:00Z",
-   "description": "Partially Degraded Service",
-   "incident": "Incident with Actions",
+   "description": "All Systems Operational",
+   "incident": "",
    "incidents": {
     "0fj57jwq889s": {
-     "end": null,
+     "end": "2026-11-29T03:48:17Z",
      "impact": "minor",
      "link": "https://stspg.io/16fzv2z31r0q",
      "name": "Incident with Actions",
      "start": "2026-11-29T03:22:08Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "0rn90wk115q9": {
      "end": "2026-09-13T10:44:55Z",
@@ -4928,9 +4938,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "minor",
+   "indicator": "none",
    "name": "GitHub",
-   "since": "2026-11-29T03:26:47Z"
+   "since": "2026-11-29T12:20:03Z"
   },
   "www.redditstatus.com": {
    "coverage_from": "2024-06-28T02:17:49Z",

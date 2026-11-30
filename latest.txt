@@ -1,9 +1,8 @@
-CYGON Threat of the Day · Nov 29
+CYGON Threat of the Day · Nov 30
 
-🧨 Fresh CVE: Tenda FH1201 CVE-2026-138280, CVSS 10
+🔴 CISA confirms Drupal Core CVE-2026-136716 is being exploited in the wild. Patch now.
 
-🌍 Most flagged IPs today: United States (39,312)
-🔴 Exploited in the wild: Drupal Core CVE-2026-136716 (CISA KEV)
+🌍 Most flagged IPs today: United States (39,659)
 
 Live tracker 👉 https://cygon.xyz
 $CYGON #cybersecurity

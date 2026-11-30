@@ -1,0 +1,8 @@
+CYGON Threat of the Day · Nov 30
+
+🔴 CISA confirms Drupal Core CVE-2026-136716 is being exploited in the wild. Patch now.
+
+🌍 Most flagged IPs today: United States (39,659)
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

@@ -1,0 +1,39 @@
+{
+ "date": "2026-11-30",
+ "headline": "kev",
+ "headlineId": "CVE-2026-136716",
+ "text": "CYGON Threat of the Day · Nov 30\n\n🔴 CISA confirms Drupal Core CVE-2026-136716 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (39,659)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 235,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-136716",
+   "what": "Drupal Core",
+   "flaw": "Improper Check for Unusual or Exceptional Conditions",
+   "added": "2026-11-27",
+   "age": 3,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-116770",
+   "what": "Absolute Software Host Group Updater Tool",
+   "score": 9,
+   "sev": "CRITICAL",
+   "desc": "The Host Group Updater, a standalone tool available with Secure Access prior to 14.10, has a security vulnerability that discloses protected information. An adversary in a privileg"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 39659,
+   "total": 179755,
+   "pct": 22
+  },
+  "outage": {
+   "svc": "Coinbase",
+   "name": "CDP Degraded Performance",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-11-30T20:09Z",
+ "prev": null
+}

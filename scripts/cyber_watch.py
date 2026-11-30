@@ -34,6 +34,9 @@ SOURCES = {
     SOUTH_KOREA_CERT: "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133",
     INDIA_CERT: "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year={year}",
     ISRAEL_INCD: "https://t.me/s/Israel_Cyber",
+    "Taiwan TWCERT/CC": "https://www.twcert.org.tw/tw/rss-104-1.xml",
+    "Ukraine CERT-UA": "https://cert.gov.ua/api/articles/rss",
+    "Spain INCIBE-CERT": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
 }
 ARTICLE_HOSTS = {
     "Brazil CERT.br": {"cursos.cert.br", "cartilha.cert.br"},
@@ -50,10 +53,14 @@ INCIDENT = re.compile(
     r"AI[- ](?:driven|assisted) attacks?|cyberattaques?|attaques? informatiques?|"
     r"violations? de données|rançongiciels?|datalek(?:ken)?|gijzelsoftware|"
     r"ciberataques?|ataques? cibernéticos?|vazamento de dados|dataintrång|cyberattacker?|"
-    r"IT-Sicherheitsvorf(?:all|älle)|Daten(?:leck|lecks|diebstahl))\b"
+    r"IT-Sicherheitsvorf(?:all|älle)|Daten(?:leck|lecks|diebstahl)|"
+    r"ciberincidentes?|filtraci[oó]n de datos|acceso no autorizado|ataques? informáticos?|"
+    r"кібер\s*(?:атак\w*|інцидент\w*)|витік\w* даних|несанкціонован\w* доступ\w*|"
+    r"скомпрометован\w* вебсайт\w*)\b"
     r"|サイバー攻撃|ランサムウェア|不正アクセス|情報漏えい|情報漏洩"
     r"|사이버\s*공격|침해\s*사고|랜섬웨어|해킹|(?:개인)?정보\s*유출"
-    r"|(?:מתקפ(?:ת|ות)|תקיפ(?:ת|ות)|אירוע(?:י)?)\s+סייבר|כופרה|דליפ(?:ת|ות)\s+מידע",
+    r"|(?:מתקפ(?:ת|ות)|תקיפ(?:ת|ות)|אירוע(?:י)?)\s+סייבר|כופרה|דליפ(?:ת|ות)\s+מידע"
+    r"|網路攻擊|資安事件|遭駭|駭客攻擊|勒索軟體|資料外洩|資料洩漏|未經授權存取",
     re.I,
 )
 IMPACT = re.compile(
@@ -61,9 +68,12 @@ IMPACT = re.compile(
     r"perturbations?|victimes?|volées?|interruption\w*|slachtoffers?|getroffen|gestolen|"
     r"storingen?|verstoringen?|afetad\w*|vítimas?|roubad\w*|indisponibilidade|"
     r"driftstör\w*|drabbad\w*|drabbats|stul\w*|Ausf(?:all|älle|ällen)|"
-    r"betr[oa]ff\w*|gestohlen|entwendet|lahmgelegt|kompromittiert|fraudulent transfers?)\b"
+    r"betr[oa]ff\w*|gestohlen|entwendet|lahmgelegt|kompromittiert|fraudulent transfers?|"
+    r"afectad\w*|víctimas?|robados?|interrupci[oó]n|filtraci[oó]n de datos|"
+    r"постраждал\w*|викраден\w*|збо[їюй]\w*|скомпрометован\w*|витік\w* даних)\b"
     r"|被害|障害|停止|流出|漏えい|漏洩|피해|장애|중단|탈취|유출|확인"
-    r"|שיבוש|השבתה|נפגע|נפגעו|גניב(?:ה|ת)|נחש(?:ף|פו)|דליפ(?:ת|ות)\s+מידע",
+    r"|שיבוש|השבתה|נפגע|נפגעו|גניב(?:ה|ת)|נחש(?:ף|פו)|דליפ(?:ת|ות)\s+מידע"
+    r"|受影響|受害|中斷|停擺|停機|竊取|遭竊|外洩|洩漏|遭駭",
     re.I,
 )
 COORDINATOR_NOTICE = re.compile(

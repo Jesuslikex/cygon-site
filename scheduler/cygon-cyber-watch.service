@@ -1,0 +1,18 @@
+[Unit]
+Description=Check official sources for major Cygon cyber incidents
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+DynamicUser=yes
+ExecStart=/usr/bin/python3 -Bu /opt/cygon-cyber-watch/cyber_watch.py
+TimeoutStartSec=65s
+Nice=15
+IOSchedulingClass=idle
+CPUQuota=10%
+MemoryMax=96M
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes

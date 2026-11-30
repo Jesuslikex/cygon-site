@@ -9,7 +9,6 @@ when it gets old, and scripts/health.py fails the workflow so GitHub raises an a
 """
 import bisect, collections, datetime as dt, ipaddress, json, os, random, sys, urllib.request
 import hacks
-from cyber_watch import scan as scan_cyber_incidents
 from incident_pages import build_pages
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -318,9 +317,6 @@ def main():
     D["statusApiHosts"] = STATUS_API_HOSTS
     with open(os.path.join(ROOT, "scripts", "cyber_incidents.json"), encoding="utf-8") as f:
         D["cyberIncidents"] = sorted(json.load(f), key=lambda entry: entry["disclosed"], reverse=True)
-    scan_cyber_incidents(get, NOW, {
-        source["url"].rstrip("/") for entry in D["cyberIncidents"] for source in entry["sources"]
-    })
     feeds = (
         ("ipsum", lambda: ipsum_part(D, centroids)),
         ("kev", lambda: kev_part(D)),

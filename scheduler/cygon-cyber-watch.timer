@@ -1,0 +1,10 @@
+[Unit]
+Description=Check for major cyber incidents every 15 minutes
+
+[Timer]
+OnCalendar=*-*-* *:10,25,40,55:00 UTC
+AccuracySec=1s
+Persistent=true
+
+[Install]
+WantedBy=timers.target

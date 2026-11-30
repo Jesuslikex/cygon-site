@@ -168,6 +168,19 @@ h2{font:700 22px/1.1 var(--f-display);letter-spacing:.04em;text-transform:upperc
 .hack-loss span{display:block;margin-top:4px;color:var(--muted);font-size:11px}
 .hack-list .d a,.hack-note a{color:var(--ice)}
 .hack-note{line-height:1.5}
+.loss-filter{display:grid;gap:6px;margin:12px 0 2px;padding:10px 0 12px;border-bottom:1px solid var(--line)}
+.loss-filter[hidden]{display:none}
+.loss-filter-head,.loss-filter-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 14px}
+.loss-filter-head label{font:600 12px/1.4 var(--f-mono);color:var(--fg)}
+.loss-filter output{font:600 12px/1.4 var(--f-mono);color:var(--amber)}
+.loss-filter input[type=range]{width:100%;margin:0;height:28px;accent-color:var(--amber);cursor:pointer}
+.loss-filter-steps{display:flex;justify-content:space-between;color:var(--muted);font:11px/1.3 var(--f-mono);padding:0 4px}
+.loss-filter-steps .selected{color:var(--amber)}
+.loss-filter-footer{margin-top:4px}
+.loss-filter-footer label{display:inline-flex;align-items:center;gap:7px;min-height:24px;font-size:12px;color:var(--fg);cursor:pointer}
+.loss-filter-footer input{accent-color:var(--amber);margin:0}
+.loss-filter input:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+.loss-filter-status{min-height:16px}
 .status-checked{display:block;font-size:10px;color:var(--muted)}
 .hack-archive{margin-top:12px}
 .hack-archive summary{cursor:pointer;color:var(--ice)}
@@ -370,6 +383,21 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
     <div class="grid2">
       <div class="panel">
         <h3 class="label">Latest confirmed incidents</h3>
+        <div class="loss-filter" id="lossFilter" hidden>
+          <div class="loss-filter-head">
+            <label for="minimumLoss">Minimum reported loss</label>
+            <output id="minimumLossValue" for="minimumLoss" aria-hidden="true">All</output>
+          </div>
+          <input id="minimumLoss" type="range" min="0" max="3" step="1" value="0" aria-valuetext="All amounts"
+                 aria-controls="hackList">
+          <div class="loss-filter-steps" id="minimumLossSteps" aria-hidden="true">
+            <span class="selected">All</span><span>$100K</span><span>$1M</span><span>$10M</span>
+          </div>
+          <div class="loss-filter-footer">
+            <label><input type="checkbox" id="showUnknownLoss" checked> Show undisclosed losses</label>
+            <p class="note loss-filter-status" id="lossFilterStatus" role="status"></p>
+          </div>
+        </div>
         <ul class="vlist hack-list" id="hackList"></ul>
         <p class="note hack-note">Checks every 15 minutes. Incidents qualify through an official project disclosure or matching entries in <a href="https://defillama.com/hacks" target="_blank" rel="noopener">DefiLlama</a> and <a href="https://hacked.slowmist.io/" target="_blank" rel="noopener">SlowMist</a>. Loss figures are reported estimates.</p>
         <details class="note hack-note" id="officialScan" hidden>
@@ -585,8 +613,38 @@ safe('crypto hacks', () => {
   $('archivePanel').addEventListener('toggle',renderArchive);
   $('archiveQuery').addEventListener('input',renderArchive);
   $('archiveOrder').addEventListener('change',renderArchive);
+  const lossThresholds = [0, 100_000, 1_000_000, 10_000_000];
+  const minimumLoss = $('minimumLoss');
+  const showUnknownLoss = $('showUnknownLoss');
+  const lossSteps = [...$('minimumLossSteps').children];
+  const renderLatest = () => {
+    const incidents = D.hacks || [];
+    const step = Number(minimumLoss.value);
+    const threshold = lossThresholds[step];
+    $('minimumLossValue').textContent = lossSteps[step].textContent;
+    minimumLoss.setAttribute('aria-valuetext', threshold ? dollars.format(threshold) + ' or more' : 'All amounts');
+    lossSteps.forEach((label, index) => label.classList.toggle('selected', index === step));
+    const matches = incidents.filter(incident => Number.isFinite(incident.amount)
+      ? incident.amount >= threshold
+      : showUnknownLoss.checked);
+    const shown = matches.slice(0, 8);
+    $('lossFilter').hidden = !incidents.length;
+    const count = shown.length === matches.length
+      ? matches.length + (matches.length === 1 ? ' match' : ' matches')
+      : 'Showing ' + shown.length + ' of ' + matches.length + ' matches';
+    const status = $('lossFilterStatus');
+    if (status.textContent !== count) status.textContent = count;
+    const list = $('hackList');
+    const markup = shown.map(row).join('') || emptyLi(incidents.length
+      ? 'No recent incidents match these filters.'
+      : 'The automatic incident feed is temporarily unavailable.');
+    if (list.innerHTML !== markup) list.innerHTML = markup;
+  };
+  minimumLoss.addEventListener('input', renderLatest);
+  showUnknownLoss.addEventListener('change', renderLatest);
   const render = () => {
     renderArchive();
+    renderLatest();
     const sources = D.officialScan || [];
     $('officialScan').hidden = !sources.length;
     $('officialScanSummary').textContent = sources.length
@@ -603,10 +661,6 @@ safe('crypto hacks', () => {
       $('heroIncident').href = incidentUrl(featured.id);
       $('heroIncident').hidden = false;
     }
-    const list = $('hackList');
-    const markup = (D.hacks || []).slice(0, 8).map(row).join('')
-      || emptyLi('The automatic incident feed is temporarily unavailable.');
-    if (list.innerHTML !== markup) list.innerHTML = markup;
     const refreshed = parseT(D.fresh?.hacks);
     $('hacksSub').textContent = refreshed
       ? (Date.now() - refreshed > 45 * 60e3 ? 'Refresh delayed · Last checked ' : 'Last checked ')

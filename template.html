@@ -372,6 +372,10 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
     <div class="sec-head"><h2>Threat briefing</h2><p id="todSub"></p></div>
     <div class="tod" id="todLayout">
       <div class="panel">
+        <div id="cyberIncidents" hidden>
+          <h3 class="label">Major cyber incidents</h3>
+          <ul class="vlist" id="cyberIncidentList"></ul>
+        </div>
         <ul class="vlist" id="briefingList"></ul>
       </div>
       <div class="tod-art" id="todArt" hidden>
@@ -955,6 +959,18 @@ function bars(el, rows, cls){
 }
 safe('today', ()=>{
   const items = [];
+  const incidents = D.cyberIncidents || [];
+  if (incidents.length) {
+    const formatDate = new Intl.DateTimeFormat('en-GB', {
+      day:'numeric', month:'short', year:'numeric', timeZone:'UTC'
+    });
+    $('cyberIncidentList').innerHTML = incidents.map(incident => {
+      const sources = incident.sources.filter(source => source.url.startsWith('https://'))
+        .map(source => `<a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.name)}</a>`);
+      return `<li><b>${esc(incident.title)}</b><time class="meta" datetime="${esc(incident.disclosed)}">Disclosed ${formatDate.format(new Date(incident.disclosed))}</time><div class="d">${esc(incident.summary)}</div><div class="d">${sources.join(' · ')}</div></li>`;
+    }).join('');
+    $('cyberIncidents').hidden = false;
+  }
   const kev = D.kev?.[0];
   if (kev) {
     items.push(`<li><a class="id" href="#vulns">Latest addition to CISA’s exploited list</a><span class="meta">${esc(kev.added)}</span><div class="d">${esc(kev.vendor)} ${esc(kev.product)} · ${esc(kev.id)}</div></li>`);
@@ -964,7 +980,7 @@ safe('today', ()=>{
     const country = D_countries[top[0]]?.[2] || top[0];
     items.push(`<li><a class="id" href="#feed">Most flagged IPs in the latest IPsum snapshot</a><div class="d">${esc(country)} · ${fmt(top[1])} flagged IPs</div></li>`);
   }
-  if (!items.length) return;
+  if (!items.length && !incidents.length) return;
   $('today').hidden = false;
   $('todSub').textContent = 'Feed snapshot · ' + snapStr;
   $('briefingList').innerHTML = items.join('');

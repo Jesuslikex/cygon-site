@@ -5,13 +5,15 @@ import json
 import re
 from concurrent.futures import ThreadPoolExecutor
 from email.utils import parsedate_to_datetime
+from html import unescape
 from http.client import HTTPException
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import parse_qs, urljoin, urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
 
+AUSTRALIA_COORDINATOR = "Australia National Cyber Security Coordinator"
 SOURCES = {
     "Bank of Ghana": "https://www.bog.gov.gh/news/feed/",
     "UK NCSC": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
@@ -23,6 +25,9 @@ SOURCES = {
     "Netherlands NCSC": "https://feeds.ncsc.nl/nieuws.rss",
     "Poland CERT Polska": "https://cert.pl/en/rss.xml",
     "Sweden CERT-SE": "https://www.cert.se/feed.rss",
+    AUSTRALIA_COORDINATOR: "https://www.homeaffairs.gov.au/about-us/our-portfolios/cyber-security/cyber-coordinator/news-and-media",
+    "Germany BSI": "https://www.bsi.bund.de/SiteGlobals/Functions/RSSFeed/RSSNewsfeed/RSSNewsfeed_Presse_Veranstaltungen.xml",
+    "Singapore CSA": "https://www.csa.gov.sg/alerts-and-advisories/advisories/rss.xml",
 }
 ARTICLE_HOSTS = {
     "Brazil CERT.br": {"cursos.cert.br", "cartilha.cert.br"},
@@ -34,10 +39,11 @@ RSS1 = "{http://purl.org/rss/1.0/}"
 RDF = "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}"
 DC = "{http://purl.org/dc/elements/1.1/}"
 INCIDENT = re.compile(
-    r"\b(?:cyber[ -]?(?:attacks?|incidents?|aanval(?:len)?|incidenten|angrepp(?:en)?)|"
+    r"\b(?:cyber[ -]?(?:attacks?|(?:security[ -])?incidents?|aanval(?:len)?|incidenten|angrepp(?:en)?|angriff(?:e|en)?)|"
     r"ransomware|data breach|unauthori[sz]ed access|cyberattaques?|attaques? informatiques?|"
     r"violations? de données|rançongiciels?|datalek(?:ken)?|gijzelsoftware|"
-    r"ciberataques?|ataques? cibernéticos?|vazamento de dados|dataintrång|cyberattacker?)\b"
+    r"ciberataques?|ataques? cibernéticos?|vazamento de dados|dataintrång|cyberattacker?|"
+    r"IT-Sicherheitsvorf(?:all|älle)|Daten(?:leck|lecks|diebstahl))\b"
     r"|サイバー攻撃|ランサムウェア|不正アクセス|情報漏えい|情報漏洩",
     re.I,
 )
@@ -45,9 +51,16 @@ IMPACT = re.compile(
     r"\b(?:disrupt\w*|outages?|victims?|breached|stolen|compromis\w*|affected|targeted|incident response|"
     r"perturbations?|victimes?|volées?|interruption\w*|slachtoffers?|getroffen|gestolen|"
     r"storingen?|verstoringen?|afetad\w*|vítimas?|roubad\w*|indisponibilidade|"
-    r"driftstör\w*|drabbad\w*|drabbats|stul\w*)\b|被害|障害|停止|流出|漏えい|漏洩",
+    r"driftstör\w*|drabbad\w*|drabbats|stul\w*|Ausf(?:all|älle|ällen)|"
+    r"betr[oa]ff\w*|gestohlen|entwendet|lahmgelegt|kompromittiert)\b|被害|障害|停止|流出|漏えい|漏洩",
     re.I,
 )
+COORDINATOR_NOTICE = re.compile(
+    r'<li>[^<]*<a\b[^>]*\bhref="(/news-media/(?:archive/article\?itemId=\d+|on-the-record/[^"]+))"[^>]*>'
+    r'(.*?)</a>([^<]*)',
+    re.S | re.I,
+)
+DATE_IN_NOTICE = re.compile(r"\b\d{1,2}\s+[A-Za-z]+\s+\d{4}\b")
 
 
 def feed_items(body):
@@ -79,20 +92,48 @@ def publication_date(value):
     return published if published.tzinfo else published.replace(tzinfo=dt.timezone.utc)
 
 
-def fetch_feed(get, feed):
+def coordinator_items(body):
+    """Read dated notice links from the coordinator's official news listing."""
+    html = body.decode("utf-8")
+    notices = []
+    for link, title, date_text in COORDINATOR_NOTICE.findall(html):
+        date = DATE_IN_NOTICE.search(unescape(date_text).replace("\u200b", ""))
+        if not date:
+            continue
+        try:
+            published = dt.datetime.strptime(" ".join(date[0].split()), "%d %B %Y").date()
+        except ValueError:
+            continue
+        title = unescape(re.sub(r"<[^>]*>", "", title)).replace("\u200b", "")
+        notices.append((title, "", unescape(link), published.isoformat()))
+    if not notices:
+        raise ValueError("No dated notices found in coordinator listing")
+    return notices
+
+
+def article_key(source):
+    host = source.netloc.removeprefix("www.")
+    path = source.path.rstrip("/")
+    item_id = parse_qs(source.query).get("itemId", [""])[0] if path == "/news-media/archive/article" else ""
+    return host, path, item_id
+
+
+def fetch_feed(get, source):
+    name, feed = source
     try:
-        return list(feed_items(get(feed, timeout=10))), None
+        body = get(feed, timeout=10)
+        items = coordinator_items(body) if name == AUSTRALIA_COORDINATOR else list(feed_items(body))
+        return items, None
     except (OSError, HTTPException, ValueError, ElementTree.ParseError) as ex:
         return [], ex
 
 
 def scan(get, now, published_urls):
     cutoff = now - dt.timedelta(days=14)
-    published_paths = {(urlsplit(url).netloc.removeprefix("www."), urlsplit(url).path.rstrip("/"))
-                       for url in published_urls}
+    published_paths = {article_key(urlsplit(url)) for url in published_urls}
     checked = lead_count = 0
     with ThreadPoolExecutor(max_workers=4) as pool:
-        results = list(pool.map(lambda feed: fetch_feed(get, feed), SOURCES.values()))
+        results = list(pool.map(lambda source: fetch_feed(get, source), SOURCES.items()))
     for (name, feed), (items, error) in zip(SOURCES.items(), results):
         if error is not None:
             print(f"{name}: unavailable this run ({error})")
@@ -114,13 +155,14 @@ def scan(get, now, published_urls):
             host = source.netloc.removeprefix("www.")
             if source.scheme != "https" or host not in allowed_hosts:
                 continue
-            if (host, source.path.rstrip("/")) in published_paths:
+            if article_key(source) in published_paths:
                 continue
             if not cutoff <= published <= now:
                 continue
             text = title + " " + re.sub(r"<[^>]*>", " ", description)
             headline = text if name == "France CERT-FR" else title
-            if INCIDENT.search(headline) and IMPACT.search(text):
+            coordinator_statement = name == AUSTRALIA_COORDINATOR and re.search(r"\b(?:statement|update)\b", title, re.I)
+            if INCIDENT.search(headline) and (IMPACT.search(text) or coordinator_statement):
                 leads[link] = title
         lead_count += len(leads)
         print(f"{name}: {len(leads)} leads from {len(items)} entries")

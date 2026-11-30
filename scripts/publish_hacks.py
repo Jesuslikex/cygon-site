@@ -40,6 +40,7 @@ today = dt.datetime.now(dt.timezone.utc).date()
 retained = [row for row in previous_archive if row.get("discovery") == "automatic"]
 discovered, audit = official_watch.discover(get_official, today, [*confirmed, *previous_archive])
 incidents = hacks.collect(get, today, [*retained, *discovered, *confirmed])
+news_scan = official_watch.scan_news(get_official, dt.datetime.now(dt.timezone.utc), previous.get("newsScan", {}))
 checked = dt.datetime.now(dt.timezone.utc).replace(second=0, microsecond=0)
 stamp = checked.strftime("%Y-%m-%dT%H:%MZ")
 archive = hacks.merge_archive(previous_archive, incidents, previous.get("checked"), stamp)
@@ -50,6 +51,7 @@ snapshot = {
     "archive": archive,
     "trigger": os.environ.get("CYGON_TRIGGER", "github-actions"),
     "officialScan": audit,
+    "newsScan": news_scan,
 }
 if previous.get("checked"):
     gap = checked - dt.datetime.fromisoformat(previous["checked"].replace("Z", "+00:00"))

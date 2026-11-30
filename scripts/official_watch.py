@@ -121,6 +121,50 @@ def telegram_posts(get, channel):
         yield stamp[1], link, text
 
 
+CRYPTO_CONTEXT = re.compile(
+    r"\b(?:crypto(?:currency)?|exchange|defi|wallet|bridge|blockchain|protocol|stablecoin|"
+    r"bitcoin|ethereum|solana|usdc|usdt|bybit|binance|coinbase|kraken)\b", re.I,
+)
+BREACH_REPORT = re.compile(
+    r"\b(?:hacked|(?:security|data) breach|security incident|cyberattack|"
+    r"(?:wallet|funds|assets|tokens) (?:were |was )?(?:drained|stolen|compromised)|"
+    r"unauthori[sz]ed (?:withdrawals|transfers)|"
+    r"(?:protocol|bridge|pool) (?:was |has been )?exploited)\b", re.I,
+)
+NON_INCIDENT = re.compile(
+    r"\b(?:account (?:on )?x|x account|twitter account|discord (?:server|account)|"
+    r"telegram account|scam warning|phishing warning|fake news|"
+    r"(?:was |were |has |have )not (?:been )?(?:hacked|compromised)|"
+    r"no (?:security breach|security incident|hack))\b", re.I,
+)
+
+
+def scan_news(get, now, previous):
+    """Log Watcher.Guru leads without making them eligible for publication."""
+    last_post = previous.get("lastPost", 0)
+    leads = []
+    newest = 0
+    try:
+        for stamp, link, text in telegram_posts(get, "WatcherGuru"):
+            post = int(link.rsplit("/", 1)[1])
+            newest = max(newest, post)
+            published = dt.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+            if post <= last_post or not dt.timedelta(0) <= now - published <= dt.timedelta(days=1):
+                continue
+            if CRYPTO_CONTEXT.search(text) and BREACH_REPORT.search(text) and not NON_INCIDENT.search(text):
+                leads.append(link)
+        if not newest:
+            raise ValueError("Watcher.Guru channel contains no readable posts")
+    except (OSError, ValueError, TypeError) as ex:
+        print(f"Watcher.Guru leads unavailable ({type(ex).__name__})")
+        return {"checked": False, "lastPost": last_post, "newLeads": 0}
+
+    for link in reversed(leads):
+        print(f"Watcher.Guru lead for verification: {link}")
+    print(f"Watcher.Guru checked. New leads: {len(leads)}.")
+    return {"checked": True, "lastPost": max(newest, last_post), "newLeads": len(leads)}
+
+
 def upbit_article(get, notice_id):
     payload = json.loads(get(f"https://api-manager.upbit.com/api/v1/announcements/{notice_id}", 8))
     if payload["success"] is not True or str(payload["data"]["uuid"]) != notice_id:

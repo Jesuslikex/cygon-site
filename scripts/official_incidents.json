@@ -2,17 +2,33 @@
   {
     "name": "Atoshi Bridge",
     "date": "2026-11-27",
-    "amount": null,
+    "amount": 60300,
     "source": "https://t.me/atoshichannel/724",
     "publisher": "Atoshi",
     "summary": "Atoshi disclosed the theft of approximately 201.05 million ATOS from its Ethereum bridge. The project was still assessing the full impact when it published the notice.",
-    "fundStatus": [
+    "amountLabel": "Estimated sale proceeds",
+    "amountContext": "DefiLlama and SlowMist report approximately $60,300 in proceeds from sales of stolen ATOS. Atoshi did not publish a total USD loss.",
+    "lossHistory": [
       {
-        "label": "Tracked sale proceeds",
-        "amount": 60300,
         "date": "2026-11-27",
+        "amount": null,
+        "source": "https://t.me/atoshichannel/724",
+        "label": "Atoshi disclosure",
+        "kind": "Project disclosure"
+      },
+      {
+        "date": "2026-11-30",
+        "amount": 60300,
         "source": "https://defillama.com/hacks",
-        "publisher": "DefiLlama"
+        "label": "DefiLlama catalog",
+        "kind": "Sale proceeds estimate recorded by Cygon"
+      },
+      {
+        "date": "2026-11-30",
+        "amount": 60300,
+        "source": "https://hacked.slowmist.io/",
+        "label": "SlowMist catalog",
+        "kind": "Sale proceeds estimate recorded by Cygon"
       }
     ]
   },

@@ -529,6 +529,16 @@
    "name": "Coinbase",
    "t": "2026-11-30T11:58:03Z",
    "to": "minor"
+  },
+  {
+   "desc": "Service Under Maintenance",
+   "from": "none",
+   "host": "status.zoom.us",
+   "incident": "",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-01T01:05:16Z",
+   "to": "maintenance"
   }
  ],
  "hosts": {
@@ -721,8 +731,8 @@
   },
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
-   "description": "Partially Degraded Service",
-   "incident": "CDP Degraded Performance",
+   "description": "Minor Service Outage",
+   "incident": "Paused Sends/Receives - Cosmos (ATOM)",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -858,6 +868,14 @@
      "link": "https://stspg.io/h34x6332srdj",
      "name": "Delayed Sends & Receives - Zcash Network",
      "start": "2026-10-31T03:12:35Z",
+     "status": "resolved"
+    },
+    "917tnq2xdglr": {
+     "end": "2026-11-30T15:49:51Z",
+     "impact": "none",
+     "link": "https://stspg.io/49dww3fgvndz",
+     "name": "Delayed Sends/ Receives - Axelar (AXL)",
+     "start": "2026-11-30T14:37:02Z",
      "status": "resolved"
     },
     "cdv950j6v7vg": {
@@ -996,6 +1014,14 @@
      "start": "2026-10-25T07:23:25Z",
      "status": "resolved"
     },
+    "jmq31z9j8tnq": {
+     "end": null,
+     "impact": "major",
+     "link": "https://stspg.io/r8txyjzhp5cf",
+     "name": "Paused Sends/Receives - Cosmos (ATOM)",
+     "start": "2026-12-01T00:39:04Z",
+     "status": "investigating"
+    },
     "jt1rxcy33c5l": {
      "end": "2026-09-24T22:10:20Z",
      "impact": "none",
@@ -1018,6 +1044,14 @@
      "link": "https://stspg.io/q5x4nwrz83rz",
      "name": "Delayed Sends and Receives - EGLD (MultiversX)",
      "start": "2026-09-19T08:49:33Z",
+     "status": "resolved"
+    },
+    "k6sj9n0fqnj1": {
+     "end": "2026-11-30T15:27:51Z",
+     "impact": "none",
+     "link": "https://stspg.io/hkk0sy495xjg",
+     "name": "Delayed Sends/ Receives - Akash (AKT)",
+     "start": "2026-11-30T14:27:31Z",
      "status": "resolved"
     },
     "kb17f50vp0tb": {
@@ -1125,12 +1159,12 @@
      "status": "resolved"
     },
     "q7sjgtdt3b0t": {
-     "end": null,
+     "end": "2026-11-30T13:16:49Z",
      "impact": "minor",
      "link": "https://stspg.io/69m9jvf76ztm",
      "name": "CDP Degraded Performance",
      "start": "2026-11-30T08:09:33Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "sgsgw21dz2jb": {
      "end": "2026-11-20T22:48:35Z",
@@ -1504,7 +1538,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Hivemapper (HONEY) Funding Delays",
+   "incident": "Cosmos (ATOM) \u2013 Emergency Chain Halt and Upgrade",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -1850,6 +1884,14 @@
      "start": "2026-10-29T22:20:21Z",
      "status": "resolved"
     },
+    "ds8pvmsypltz": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/w1z9rgyfg3m5",
+     "name": "Etherlink Funding Delays",
+     "start": "2026-11-30T13:47:49Z",
+     "status": "identified"
+    },
     "dxrwk2zpgp1w": {
      "end": "2026-10-23T18:54:10Z",
      "impact": "minor",
@@ -2033,6 +2075,14 @@
      "name": "Cosmos and Neutron blockchain Funding Halted",
      "start": "2026-09-22T14:11:47Z",
      "status": "resolved"
+    },
+    "q5nh2xffrc7x": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/5knl1tm0vftc",
+     "name": "Cosmos (ATOM) \u2013 Emergency Chain Halt and Upgrade",
+     "start": "2026-12-01T00:22:29Z",
+     "status": "investigating"
     },
     "q7dyg438dmc6": {
      "end": "2026-11-25T10:25:56Z",
@@ -2595,6 +2645,22 @@
      "name": "Elevated errors with Codex GitHub reviews and pull request merges",
      "start": "2026-11-25T16:27:02Z",
      "status": "resolved"
+    },
+    "01M8PEZ6ST0071XMVZ4067FTR0": {
+     "end": "2026-11-30T14:07:00Z",
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0",
+     "name": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
+     "start": "2026-11-30T14:50:30Z",
+     "status": "resolved"
+    },
+    "01M8Q3A3E2TK4QGQPWT2TBS7YZ": {
+     "end": "2026-11-30T21:37:34Z",
+     "impact": "major",
+     "link": "https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+     "name": "Elevated errors in ChatGPT",
+     "start": "2026-11-30T20:45:58Z",
+     "status": "resolved"
     }
    },
    "indicator": "none",
@@ -2612,7 +2678,7 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "All Systems Operational",
+   "description": "Service Under Maintenance",
    "incident": "",
    "incidents": {
     "0hgqwjz0lzwf": {
@@ -3192,9 +3258,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "none",
+   "indicator": "maintenance",
    "name": "Zoom",
-   "since": "2026-11-23T15:54:28Z"
+   "since": "2026-12-01T01:05:16Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
@@ -3407,6 +3473,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/3z8y23zn7tr2",
      "name": "Cloudflare Secure Web Gateway and DLP enforcement issues for Google Gemini",
      "start": "2026-10-19T20:30:00Z",
+     "status": "resolved"
+    },
+    "41yg9vcjbt2a": {
+     "end": "2026-11-30T13:22:10Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a",
+     "name": "R2 elevated 500 errors",
+     "start": "2026-11-30T12:30:21Z",
      "status": "resolved"
     },
     "4lv21sf5fzhm": {
@@ -4161,6 +4235,14 @@
      "start": "2026-11-15T03:12:13Z",
      "status": "resolved"
     },
+    "sq6rtkl7zldz": {
+     "end": "2026-11-30T10:21:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz",
+     "name": "Network Performance Issues in Paris, France",
+     "start": "2026-11-30T18:04:58Z",
+     "status": "resolved"
+    },
     "sufgcbe8rrwt": {
      "end": "2026-10-23T18:43:19Z",
      "impact": "major",
@@ -4215,6 +4297,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/vk87u9j2g6if",
      "name": "Some customers cannot create monitors",
      "start": "2026-11-25T16:42:03Z",
+     "status": "resolved"
+    },
+    "w4ln07q2sqx0": {
+     "end": "2026-11-30T12:41:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0",
+     "name": "R2 elevated 500 errors",
+     "start": "2026-11-30T14:08:37Z",
      "status": "resolved"
     },
     "wp49bp8bqo6c": {
@@ -4311,6 +4401,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/yu63fhh2peb7",
      "name": "Replicate Model Registry Unavailable",
      "start": "2026-11-11T04:33:19Z",
+     "status": "resolved"
+    },
+    "zjz0mjlrqcm1": {
+     "end": "2026-11-30T23:47:49Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1",
+     "name": "Cloudflare Workers API errors during script uploads",
+     "start": "2026-11-30T23:31:16Z",
      "status": "resolved"
     }
    },

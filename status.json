@@ -539,6 +539,16 @@
    "name": "Zoom",
    "t": "2026-12-01T01:05:16Z",
    "to": "maintenance"
+  },
+  {
+   "desc": "Partially Degraded Service",
+   "from": "maintenance",
+   "host": "status.zoom.us",
+   "incident": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-01T17:20:52Z",
+   "to": "minor"
   }
  ],
  "hosts": {
@@ -2661,6 +2671,22 @@
      "name": "Elevated errors in ChatGPT",
      "start": "2026-11-30T20:45:58Z",
      "status": "resolved"
+    },
+    "01M8R1HB3Z8JBC95KCZCD4DBJA": {
+     "end": "2026-12-01T06:20:11Z",
+     "impact": "none",
+     "link": "https://status.openai.com/incidents/01M8R1HB3Z8JBC95KCZCD4DBJA",
+     "name": "Errors viewing API usage",
+     "start": "2026-12-01T05:34:13Z",
+     "status": "resolved"
+    },
+    "01M8S0Z6V5Y4DN225ZCHTWNE3Z": {
+     "end": "2026-12-01T15:18:04Z",
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+     "name": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+     "start": "2026-12-01T14:43:33Z",
+     "status": "resolved"
     }
    },
    "indicator": "none",
@@ -2678,8 +2704,8 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "Service Under Maintenance",
-   "incident": "",
+   "description": "Partially Degraded Service",
+   "incident": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -2753,6 +2779,14 @@
      "start": "2026-10-07T03:30:23Z",
      "status": "resolved"
     },
+    "2vw9yymhjrq3": {
+     "end": "2026-12-01T08:11:19Z",
+     "impact": "minor",
+     "link": "https://stspg.io/98hq1m8jvmsy",
+     "name": "Service Degradation Affecting Meeting AI Summary in EU Region",
+     "start": "2026-12-01T07:24:57Z",
+     "status": "resolved"
+    },
     "2zvhxwkw7j63": {
      "end": "2026-09-03T14:00:48Z",
      "impact": "none",
@@ -2776,6 +2810,14 @@
      "name": "Service Degradation Affecting Zoom Phone in the EU01 cluster.",
      "start": "2026-09-30T01:07:06Z",
      "status": "resolved"
+    },
+    "61klsh4c16ts": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/bl75vnhj3bjz",
+     "name": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
+     "start": "2026-12-01T12:45:29Z",
+     "status": "identified"
     },
     "61pdlhyvzb1j": {
      "end": "2026-10-05T22:21:57Z",
@@ -2903,6 +2945,14 @@
      "link": "https://stspg.io/zm28f1d8v6dt",
      "name": "Service Degradation Affecting Zoom Virtual Agent and Zoom Contact Center in US region",
      "start": "2026-09-21T15:45:49Z",
+     "status": "resolved"
+    },
+    "c8fj5n3flk5j": {
+     "end": "2026-12-01T04:14:52Z",
+     "impact": "minor",
+     "link": "https://stspg.io/zy0rvr9y53bw",
+     "name": "Service Degradation Affecting Zoom Marketplace App",
+     "start": "2026-12-01T03:37:13Z",
      "status": "resolved"
     },
     "c9jxqdxh9g8q": {
@@ -3258,14 +3308,14 @@
      "status": "resolved"
     }
    },
-   "indicator": "maintenance",
+   "indicator": "minor",
    "name": "Zoom",
-   "since": "2026-12-01T01:05:16Z"
+   "since": "2026-12-01T17:20:52Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
+   "incident": "Network Performance Issues in Eastern North America",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -3305,6 +3355,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/10m2bxjztzwh",
      "name": "Increased Errors for Durable Objects and Downstream Services in Eastern North America (ENAM)",
      "start": "2026-10-29T16:36:48Z",
+     "status": "resolved"
+    },
+    "16xh271yzdvu": {
+     "end": "2026-12-01T02:06:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/16xh271yzdvu",
+     "name": "Network Performance Issues in Seoul, South Korea",
+     "start": "2026-12-01T02:24:51Z",
      "status": "resolved"
     },
     "1h9c85fz6bm3": {
@@ -3651,12 +3709,36 @@
      "start": "2026-10-26T21:48:46Z",
      "status": "resolved"
     },
+    "9dgc2jxsnhbv": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv",
+     "name": "Network Performance Issues in Eastern North America",
+     "start": "2026-12-01T17:03:23Z",
+     "status": "identified"
+    },
     "9g65dxfbcjln": {
      "end": "2026-10-22T15:41:44Z",
      "impact": "minor",
      "link": "https://www.cloudflarestatus.com/incidents/9g65dxfbcjln",
      "name": "Incorrect geo location for some Cloudflare WARP users",
      "start": "2026-08-27T18:46:19Z",
+     "status": "resolved"
+    },
+    "9j0v2pfm08sk": {
+     "end": "2026-12-01T14:03:57Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/9j0v2pfm08sk",
+     "name": "Cloudflare Analytics API Increased Latency",
+     "start": "2026-12-01T13:52:54Z",
+     "status": "resolved"
+    },
+    "9lpxs06u3wc2": {
+     "end": "2026-12-01T14:11:55Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2",
+     "name": "Cloudflare Dashboard and API errors",
+     "start": "2026-12-01T13:46:37Z",
      "status": "resolved"
     },
     "9zpa7own49hb": {
@@ -4891,6 +4973,14 @@
      "link": "https://stspg.io/5yt31mfmyc6p",
      "name": "Increase in timeouts for some unauthenticated users",
      "start": "2026-11-08T10:36:05Z",
+     "status": "resolved"
+    },
+    "q0dkk20h8d4g": {
+     "end": "2026-12-01T16:59:04Z",
+     "impact": "minor",
+     "link": "https://stspg.io/g5s9k33j80fq",
+     "name": "Temporary degradation of Copilot Connectors (Preview)",
+     "start": "2026-12-01T16:18:02Z",
      "status": "resolved"
     },
     "q29p76qtnkyk": {

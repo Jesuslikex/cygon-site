@@ -1,43 +1,43 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-02",
  "headline": "kev",
- "headlineId": "CVE-2026-136716",
- "text": "CYGON Threat of the Day · Nov 30\n\n🔴 CISA confirms Drupal Core CVE-2026-136716 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (39,659)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 235,
+ "headlineId": "CVE-2026-61500",
+ "text": "CYGON Threat of the Day · Dec 2\n\n🔴 CISA confirms Rejetto HTTP File Server (HFS) CVE-2026-61500 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (41,520)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 252,
  "facts": {
   "kev": {
-   "id": "CVE-2026-136716",
-   "what": "Drupal Core",
-   "flaw": "Improper Check for Unusual or Exceptional Conditions",
-   "added": "2026-11-27",
-   "age": 3,
+   "id": "CVE-2026-61500",
+   "what": "Rejetto HTTP File Server (HFS)",
+   "flaw": "Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)",
+   "added": "2026-11-30",
+   "age": 2,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-116770",
-   "what": "Absolute Software Host Group Updater Tool",
-   "score": 9,
-   "sev": "CRITICAL",
-   "desc": "The Host Group Updater, a standalone tool available with Secure Access prior to 14.10, has a security vulnerability that discloses protected information. An adversary in a privileg"
+   "id": "CVE-2026-130319",
+   "what": "Rapid7 Velociraptor",
+   "score": 8.8,
+   "sev": "HIGH",
+   "desc": "Velociraptor users usually need various permissions to call VQL plugins on the server from VQL notebooks. However several VQL plugins were missing these checks allowing users with "
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 39659,
-   "total": 179755,
-   "pct": 22
+   "n": 41520,
+   "total": 183860,
+   "pct": 23
   },
   "outage": {
    "svc": "Coinbase",
-   "name": "CDP Degraded Performance",
-   "impact": "minor",
+   "name": "Paused Sends/Receives - Cosmos (ATOM)",
+   "impact": "major",
    "ongoing": true
   }
  },
- "snapshot": "2026-11-30T20:09Z",
+ "snapshot": "2026-12-02T04:18Z",
  "prev": {
-  "date": "2026-11-29",
-  "headline": "cve",
-  "headlineId": "CVE-2026-138280"
+  "date": "2026-11-30",
+  "headline": "kev",
+  "headlineId": "CVE-2026-136716"
  }
 }

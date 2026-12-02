@@ -1,0 +1,8 @@
+CYGON Threat of the Day · Dec 2
+
+🔴 CISA confirms Rejetto HTTP File Server (HFS) CVE-2026-61500 is being exploited in the wild. Patch now.
+
+🌍 Most flagged IPs today: United States (41,520)
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

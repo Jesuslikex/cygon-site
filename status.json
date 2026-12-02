@@ -549,6 +549,16 @@
    "name": "Zoom",
    "t": "2026-12-01T17:20:52Z",
    "to": "minor"
+  },
+  {
+   "desc": "All Systems Operational",
+   "from": "minor",
+   "host": "status.coinbase.com",
+   "incident": "Bank Payments Unavailable - INR (India)",
+   "link": "https://status.coinbase.com",
+   "name": "Coinbase",
+   "t": "2026-12-02T14:32:45Z",
+   "to": "none"
   }
  ],
  "hosts": {
@@ -741,8 +751,8 @@
   },
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
-   "description": "Minor Service Outage",
-   "incident": "Paused Sends/Receives - Cosmos (ATOM)",
+   "description": "All Systems Operational",
+   "incident": "Bank Payments Unavailable - INR (India)",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -1025,12 +1035,12 @@
      "status": "resolved"
     },
     "jmq31z9j8tnq": {
-     "end": null,
+     "end": "2026-12-01T19:51:18Z",
      "impact": "major",
      "link": "https://stspg.io/r8txyjzhp5cf",
      "name": "Paused Sends/Receives - Cosmos (ATOM)",
      "start": "2026-12-01T00:39:04Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "jt1rxcy33c5l": {
      "end": "2026-09-24T22:10:20Z",
@@ -1313,9 +1323,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "minor",
+   "indicator": "none",
    "name": "Coinbase",
-   "since": "2026-11-30T11:58:03Z"
+   "since": "2026-12-02T14:32:45Z"
   },
   "status.digitalocean.com": {
    "coverage_from": "2026-04-28T13:45:20Z",
@@ -1336,14 +1346,6 @@
      "link": "https://stspg.io/grfh9nf5bp3f",
      "name": "Account Registration, Droplets, and Related Services",
      "start": "2026-08-08T18:57:49Z",
-     "status": "resolved"
-    },
-    "3nt69xj3wkk9": {
-     "end": "2026-08-03T17:59:42Z",
-     "impact": "minor",
-     "link": "https://stspg.io/045lx5xqfdns",
-     "name": "Cloud Control Panel Access",
-     "start": "2026-08-03T13:58:04Z",
      "status": "resolved"
     },
     "4qwm6pzlx1z3": {
@@ -1895,12 +1897,12 @@
      "status": "resolved"
     },
     "ds8pvmsypltz": {
-     "end": null,
+     "end": "2026-12-02T12:19:23Z",
      "impact": "minor",
      "link": "https://stspg.io/w1z9rgyfg3m5",
      "name": "Etherlink Funding Delays",
      "start": "2026-11-30T13:47:49Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "dxrwk2zpgp1w": {
      "end": "2026-10-23T18:54:10Z",
@@ -2092,7 +2094,7 @@
      "link": "https://stspg.io/5knl1tm0vftc",
      "name": "Cosmos (ATOM) \u2013 Emergency Chain Halt and Upgrade",
      "start": "2026-12-01T00:22:29Z",
-     "status": "investigating"
+     "status": "monitoring"
     },
     "q7dyg438dmc6": {
      "end": "2026-11-25T10:25:56Z",
@@ -2687,6 +2689,22 @@
      "name": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
      "start": "2026-12-01T14:43:33Z",
      "status": "resolved"
+    },
+    "01M8SCPQM8AA90GBT7FDYV7M0Q": {
+     "end": "2026-12-01T19:03:57Z",
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q",
+     "name": "Degraded performance with Dots and Chat",
+     "start": "2026-12-01T18:08:38Z",
+     "status": "resolved"
+    },
+    "01M8T24AK7PJH9Z9TBXH58SY6X": {
+     "end": "2026-12-02T01:38:43Z",
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M8T24AK7PJH9Z9TBXH58SY6X",
+     "name": "Elevated errors with ChatGPT conversations",
+     "start": "2026-12-02T00:23:04Z",
+     "status": "resolved"
     }
    },
    "indicator": "none",
@@ -2849,6 +2867,14 @@
      "link": "https://stspg.io/r0nbrmrld0vj",
      "name": "Service Degradation Affecting Zoom MyNotes in the US region.",
      "start": "2026-11-18T19:03:32Z",
+     "status": "resolved"
+    },
+    "6jknm5f1npfv": {
+     "end": "2026-12-01T20:09:41Z",
+     "impact": "minor",
+     "link": "https://stspg.io/g7qn54jqxkn2",
+     "name": "Service Degradation Affecting Zoom Phone Services in the North America Region",
+     "start": "2026-12-01T19:36:36Z",
      "status": "resolved"
     },
     "6kggw3z5ht7k": {
@@ -3315,7 +3341,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Network Performance Issues in Eastern North America",
+   "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -3348,6 +3374,14 @@
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "start": "2026-11-10T01:53:58Z",
      "status": "identified"
+    },
+    "0s1hpgsin7u8": {
+     "end": "2026-12-02T02:14:22Z",
+     "impact": "major",
+     "link": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8",
+     "name": "Elevated errors for R2 uploads in Eastern North America",
+     "start": "2026-12-01T23:54:28Z",
+     "status": "resolved"
     },
     "10m2bxjztzwh": {
      "end": "2026-10-29T16:50:03Z",
@@ -3419,6 +3453,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/21vwp89eiyjx",
      "name": "SSL Certificate Provisioning Issue",
      "start": "2026-11-11T07:45:42Z",
+     "status": "resolved"
+    },
+    "24in41ymi5yy": {
+     "end": "2026-12-01T20:29:18Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/24in41ymi5yy",
+     "name": "Cloudflare Workers API Availabiity",
+     "start": "2026-12-01T20:20:01Z",
      "status": "resolved"
     },
     "27xnfvjy0n6j": {
@@ -3710,12 +3752,12 @@
      "status": "resolved"
     },
     "9dgc2jxsnhbv": {
-     "end": null,
+     "end": "2026-12-01T17:56:15Z",
      "impact": "minor",
      "link": "https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv",
      "name": "Network Performance Issues in Eastern North America",
      "start": "2026-12-01T17:03:23Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "9g65dxfbcjln": {
      "end": "2026-10-22T15:41:44Z",
@@ -4139,6 +4181,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/nbyxn84kvb6o",
      "name": "Cloudflare Workers and Pages build errors ",
      "start": "2026-11-03T14:46:56Z",
+     "status": "resolved"
+    },
+    "nebo0t3d5ylv": {
+     "end": "2026-12-02T09:01:12Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv",
+     "name": "Network Performance Issues in Istanbul, Turkey ",
+     "start": "2026-12-02T06:52:47Z",
      "status": "resolved"
     },
     "njt9j3k2zdfw": {
@@ -4599,6 +4649,14 @@
      "start": "2026-10-05T19:11:58Z",
      "status": "resolved"
     },
+    "4vb3myg6142y": {
+     "end": "2026-12-02T12:53:24Z",
+     "impact": "minor",
+     "link": "https://stspg.io/pf9wn8kj0jh1",
+     "name": "Disruption with some GitHub services",
+     "start": "2026-12-02T12:37:44Z",
+     "status": "resolved"
+    },
     "51drrqvsv66g": {
      "end": "2026-11-13T21:27:59Z",
      "impact": "minor",
@@ -4613,6 +4671,14 @@
      "link": "https://stspg.io/cpgst4hly3mh",
      "name": "Disruption with GitHub Billing",
      "start": "2026-08-26T23:37:20Z",
+     "status": "resolved"
+    },
+    "6j7gctcffjyj": {
+     "end": "2026-12-01T20:27:42Z",
+     "impact": "minor",
+     "link": "https://stspg.io/f3bpwqxlk6tb",
+     "name": "Intermittent Issues with Release Downloads",
+     "start": "2026-12-01T18:47:18Z",
      "status": "resolved"
     },
     "6jm5k16vyhfg": {
@@ -5021,6 +5087,14 @@
      "link": "https://stspg.io/vhmsw2rhdcgv",
      "name": "Degradation in repos contents API",
      "start": "2026-09-04T22:02:15Z",
+     "status": "resolved"
+    },
+    "r2ffm5ty5sfc": {
+     "end": "2026-12-01T23:12:41Z",
+     "impact": "major",
+     "link": "https://stspg.io/y5qt5d0rtsxh",
+     "name": "Increased latency for GitHub notifications",
+     "start": "2026-12-01T21:27:08Z",
      "status": "resolved"
     },
     "rn76zdy367m2": {

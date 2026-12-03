@@ -559,6 +559,26 @@
    "name": "Coinbase",
    "t": "2026-12-02T14:32:45Z",
    "to": "none"
+  },
+  {
+   "desc": "Partially Degraded Service",
+   "from": "none",
+   "host": "status.digitalocean.com",
+   "incident": "Managed Kubernetes Worker Node Connectivity",
+   "link": "https://status.digitalocean.com",
+   "name": "DigitalOcean",
+   "t": "2026-12-03T16:51:45Z",
+   "to": "minor"
+  },
+  {
+   "desc": "All Systems Operational",
+   "from": "minor",
+   "host": "status.zoom.us",
+   "incident": "",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-03T16:51:45Z",
+   "to": "none"
   }
  ],
  "hosts": {
@@ -589,14 +609,6 @@
      "link": "https://stspg.io/pf0pn82rjd7q",
      "name": "Issue / Delay in establishing call connection",
      "start": "2026-09-17T18:18:09Z",
-     "status": "resolved"
-    },
-    "73wgk29dznv4": {
-     "end": "2026-08-04T20:17:15Z",
-     "impact": "critical",
-     "link": "https://stspg.io/wlryy8d8r7wf",
-     "name": "Messaging failures",
-     "start": "2026-08-04T18:49:50Z",
      "status": "resolved"
     },
     "9x7ysmxtswkn": {
@@ -1329,8 +1341,8 @@
   },
   "status.digitalocean.com": {
    "coverage_from": "2026-04-28T13:45:20Z",
-   "description": "All Systems Operational",
-   "incident": "",
+   "description": "Partially Degraded Service",
+   "incident": "Managed Kubernetes Worker Node Connectivity",
    "incidents": {
     "1t16vfgq3zpx": {
      "end": "2026-09-09T12:25:52Z",
@@ -1412,14 +1424,6 @@
      "start": "2026-09-16T09:48:19Z",
      "status": "resolved"
     },
-    "l20hw5cfhksw": {
-     "end": "2026-08-04T21:42:43Z",
-     "impact": "minor",
-     "link": "https://stspg.io/qb6zv0kdjy50",
-     "name": "Spaces Cold Storage Billing",
-     "start": "2026-08-04T16:13:35Z",
-     "status": "resolved"
-    },
     "qd8v4wddyqjr": {
      "end": "2026-08-19T19:34:54Z",
      "impact": "critical",
@@ -1468,6 +1472,14 @@
      "start": "2026-08-06T16:33:14Z",
      "status": "resolved"
     },
+    "xwt4pl9m092s": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/v5c1nmrzf8v3",
+     "name": "Managed Kubernetes Worker Node Connectivity",
+     "start": "2026-12-03T13:03:34Z",
+     "status": "investigating"
+    },
     "y3kn2w2qf5s4": {
      "end": "2026-08-13T14:59:44Z",
      "impact": "none",
@@ -1477,9 +1489,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "none",
+   "indicator": "minor",
    "name": "DigitalOcean",
-   "since": "2026-11-14T03:37:03Z"
+   "since": "2026-12-03T16:51:45Z"
   },
   "status.dropbox.com": {
    "coverage_from": "2024-04-29T03:30:08Z",
@@ -1500,6 +1512,14 @@
      "link": "https://stspg.io/njzlzrzr1yyh",
      "name": "Dropbox is not working as expected for some users",
      "start": "2026-11-20T19:28:42Z",
+     "status": "resolved"
+    },
+    "kt1s6jh7c03p": {
+     "end": "2026-12-03T12:02:50Z",
+     "impact": "critical",
+     "link": "https://stspg.io/k424fs40znsz",
+     "name": "Replay is not working as expected for some users",
+     "start": "2026-12-03T11:08:56Z",
      "status": "resolved"
     },
     "n7nms5rwjl3x": {
@@ -1550,7 +1570,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Cosmos (ATOM) \u2013 Emergency Chain Halt and Upgrade",
+   "incident": "ApeCoin (APE) Deposits Temporarily Disabled",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -1655,6 +1675,22 @@
      "name": "XDC Network (XDC) Funding Delays",
      "start": "2026-10-06T09:31:04Z",
      "status": "resolved"
+    },
+    "373bvd3r2h9c": {
+     "end": "2026-12-02T16:43:56Z",
+     "impact": "minor",
+     "link": "https://stspg.io/tjr4tvl88wtp",
+     "name": "Memecore (M) Deposits Disabled",
+     "start": "2026-08-19T08:20:37Z",
+     "status": "resolved"
+    },
+    "43n8s97kz3bq": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/rsf8t2g2tpfn",
+     "name": "ApeCoin (APE) Deposits Temporarily Disabled",
+     "start": "2026-12-02T19:52:02Z",
+     "status": "identified"
     },
     "4m0rscfswypx": {
      "end": "2026-11-02T14:56:45Z",
@@ -2089,12 +2125,12 @@
      "status": "resolved"
     },
     "q5nh2xffrc7x": {
-     "end": null,
+     "end": "2026-12-02T18:45:13Z",
      "impact": "minor",
      "link": "https://stspg.io/5knl1tm0vftc",
      "name": "Cosmos (ATOM) \u2013 Emergency Chain Halt and Upgrade",
      "start": "2026-12-01T00:22:29Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "q7dyg438dmc6": {
      "end": "2026-11-25T10:25:56Z",
@@ -2206,6 +2242,14 @@
      "link": "https://stspg.io/hl7bphl8pfgq",
      "name": "Deposit and Withdrawal Delays on Multiple Blockchain Networks",
      "start": "2026-11-10T18:15:42Z",
+     "status": "resolved"
+    },
+    "x13pv7rw7tj9": {
+     "end": "2026-12-03T05:06:31Z",
+     "impact": "minor",
+     "link": "https://stspg.io/dsdq7vy9cg90",
+     "name": "Peaq - (PEAQ) Funding Delays",
+     "start": "2026-12-03T00:13:18Z",
      "status": "resolved"
     },
     "xtqfqd49s6gz": {
@@ -2722,8 +2766,8 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "Partially Degraded Service",
-   "incident": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
+   "description": "All Systems Operational",
+   "incident": "",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -2830,12 +2874,12 @@
      "status": "resolved"
     },
     "61klsh4c16ts": {
-     "end": null,
+     "end": "2026-12-03T00:56:02Z",
      "impact": "minor",
      "link": "https://stspg.io/bl75vnhj3bjz",
      "name": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
      "start": "2026-12-01T12:45:29Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "61pdlhyvzb1j": {
      "end": "2026-10-05T22:21:57Z",
@@ -2899,6 +2943,14 @@
      "link": "https://stspg.io/rcc26f8fnwgf",
      "name": "Service Degradation Affecting Zoom Clips",
      "start": "2026-10-14T00:20:29Z",
+     "status": "resolved"
+    },
+    "84spswllgdxr": {
+     "end": "2026-12-03T15:47:34Z",
+     "impact": "minor",
+     "link": "https://stspg.io/1p78yn3v4n4q",
+     "name": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region",
+     "start": "2026-12-03T14:06:39Z",
      "status": "resolved"
     },
     "8htxnr17zkfz": {
@@ -3334,14 +3386,14 @@
      "status": "resolved"
     }
    },
-   "indicator": "minor",
+   "indicator": "none",
    "name": "Zoom",
-   "since": "2026-12-01T17:20:52Z"
+   "since": "2026-12-03T16:51:45Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
+   "incident": "Network Performance Issues in Dallas\u2013Fort Worth",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -3711,6 +3763,14 @@
      "start": "2026-11-09T16:34:35Z",
      "status": "resolved"
     },
+    "8jwcgfoyvpej": {
+     "end": "2026-12-02T02:30:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/8jwcgfoyvpej",
+     "name": "Cloudflare Pages and Workers Builds Outage",
+     "start": "2026-12-02T22:46:05Z",
+     "status": "resolved"
+    },
     "8m9a1fjjwxp5": {
      "end": "2026-10-23T09:42:16Z",
      "impact": "minor",
@@ -3734,6 +3794,14 @@
      "name": "Cache Purging Delays Affecting Requests Routed Through EEUR",
      "start": "2026-10-27T15:10:35Z",
      "status": "resolved"
+    },
+    "90i6uc320kvj": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj",
+     "name": "Network Performance Issues in Dallas\u2013Fort Worth",
+     "start": "2026-12-02T18:57:36Z",
+     "status": "monitoring"
     },
     "955xa7dtx0ca": {
      "end": "2026-11-27T15:05:32Z",
@@ -4439,6 +4507,14 @@
      "start": "2026-11-30T14:08:37Z",
      "status": "resolved"
     },
+    "wmdkamb5j18j": {
+     "end": "2026-12-03T12:28:26Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j",
+     "name": "Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues",
+     "start": "2026-12-03T11:12:01Z",
+     "status": "resolved"
+    },
     "wp49bp8bqo6c": {
      "end": "2026-11-12T16:36:32Z",
      "impact": "minor",
@@ -4569,6 +4645,14 @@
      "start": "2026-09-13T09:16:11Z",
      "status": "resolved"
     },
+    "121bhnw0ptrb": {
+     "end": "2026-12-02T20:51:24Z",
+     "impact": "critical",
+     "link": "https://stspg.io/1vhl5mtky7g3",
+     "name": "Incident with Webhooks and Actions",
+     "start": "2026-12-02T16:26:01Z",
+     "status": "resolved"
+    },
     "13b6lyl8d7bz": {
      "end": "2026-11-03T22:41:03Z",
      "impact": "minor",
@@ -4607,6 +4691,14 @@
      "link": "https://stspg.io/r0jrtx03yvll",
      "name": "Incident with Webhooks",
      "start": "2026-11-11T20:22:20Z",
+     "status": "resolved"
+    },
+    "1hp0szvgfvx1": {
+     "end": "2026-12-03T11:57:58Z",
+     "impact": "critical",
+     "link": "https://stspg.io/44r0zc0cdyxh",
+     "name": "Disruption with some GitHub services",
+     "start": "2026-12-03T11:29:40Z",
      "status": "resolved"
     },
     "1xzmt89vv61l": {
@@ -4839,6 +4931,14 @@
      "link": "https://stspg.io/cx8xcm6k8f9s",
      "name": "Incident with Pull Requests",
      "start": "2026-09-20T22:13:37Z",
+     "status": "resolved"
+    },
+    "fz3np48rbd0h": {
+     "end": "2026-12-02T23:06:36Z",
+     "impact": "minor",
+     "link": "https://stspg.io/y9p49lzj0f3f",
+     "name": "Disruption with some GitHub services",
+     "start": "2026-12-02T22:24:24Z",
      "status": "resolved"
     },
     "gl7yhd7jx00v": {
@@ -5395,6 +5495,14 @@
      "link": "https://stspg.io/sqztsdm8bq4d",
      "name": "Partial disruption of Observability, Analytics, Firewall, Usage, and Login in Dashboard",
      "start": "2026-08-17T14:30:28Z",
+     "status": "resolved"
+    },
+    "qmwv4z7cdkq8": {
+     "end": "2026-12-01T19:00:00Z",
+     "impact": "none",
+     "link": "https://stspg.io/0ml4wy8vyppr",
+     "name": "Elevated errors purchasing .app, .dev and .com domains",
+     "start": "2026-12-01T19:00:00Z",
      "status": "resolved"
     },
     "s6hljjh3n822": {

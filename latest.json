@@ -1,43 +1,43 @@
 {
- "date": "2026-12-02",
- "headline": "kev",
- "headlineId": "CVE-2026-61500",
- "text": "CYGON Threat of the Day · Dec 2\n\n🔴 CISA confirms Rejetto HTTP File Server (HFS) CVE-2026-61500 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (41,520)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 252,
+ "date": "2026-12-03",
+ "headline": "cve",
+ "headlineId": "CVE-2026-88253",
+ "text": "CYGON Threat of the Day · Dec 3\n\n🧨 Fresh CVE: Unisoc (Shanghai) Technologies Co., Ltd… CVE-2026-88253, CVSS 9.8\n\n🌍 Most flagged IPs today: United States (40,939)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 227,
  "facts": {
   "kev": {
    "id": "CVE-2026-61500",
    "what": "Rejetto HTTP File Server (HFS)",
    "flaw": "Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)",
    "added": "2026-11-30",
-   "age": 2,
+   "age": 3,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-130319",
-   "what": "Rapid7 Velociraptor",
-   "score": 8.8,
-   "sev": "HIGH",
-   "desc": "Velociraptor users usually need various permissions to call VQL plugins on the server from VQL notebooks. However several VQL plugins were missing these checks allowing users with "
+   "id": "CVE-2026-88253",
+   "what": "Unisoc (Shanghai) Technologies Co., Ltd. Android",
+   "score": 9.8,
+   "sev": "CRITICAL",
+   "desc": "Memory Corruption when processing a malformed JPEG image due to a missing bounds check."
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 41520,
-   "total": 183860,
-   "pct": 23
+   "n": 40939,
+   "total": 183514,
+   "pct": 22
   },
   "outage": {
-   "svc": "Coinbase",
-   "name": "Paused Sends/Receives - Cosmos (ATOM)",
-   "impact": "major",
+   "svc": "Zoom",
+   "name": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
+   "impact": "minor",
    "ongoing": true
   }
  },
- "snapshot": "2026-12-02T04:18Z",
+ "snapshot": "2026-12-03T08:55Z",
  "prev": {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "headline": "kev",
-  "headlineId": "CVE-2026-136716"
+  "headlineId": "CVE-2026-61500"
  }
 }

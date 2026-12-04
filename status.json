@@ -579,6 +579,26 @@
    "name": "Zoom",
    "t": "2026-12-03T16:51:45Z",
    "to": "none"
+  },
+  {
+   "desc": "Service Under Maintenance",
+   "from": "minor",
+   "host": "status.digitalocean.com",
+   "incident": "Managed Kubernetes Worker Node Connectivity",
+   "link": "https://status.digitalocean.com",
+   "name": "DigitalOcean",
+   "t": "2026-12-04T09:03:46Z",
+   "to": "maintenance"
+  },
+  {
+   "desc": "Partially Degraded Service",
+   "from": "none",
+   "host": "status.zoom.us",
+   "incident": "Service Degradation Affecting Zoom Billing and Payments Web Pages.",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-04T09:03:46Z",
+   "to": "minor"
   }
  ],
  "hosts": {
@@ -1341,7 +1361,7 @@
   },
   "status.digitalocean.com": {
    "coverage_from": "2026-04-28T13:45:20Z",
-   "description": "Partially Degraded Service",
+   "description": "Service Under Maintenance",
    "incident": "Managed Kubernetes Worker Node Connectivity",
    "incidents": {
     "1t16vfgq3zpx": {
@@ -1478,7 +1498,7 @@
      "link": "https://stspg.io/v5c1nmrzf8v3",
      "name": "Managed Kubernetes Worker Node Connectivity",
      "start": "2026-12-03T13:03:34Z",
-     "status": "investigating"
+     "status": "monitoring"
     },
     "y3kn2w2qf5s4": {
      "end": "2026-08-13T14:59:44Z",
@@ -1489,9 +1509,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "minor",
+   "indicator": "maintenance",
    "name": "DigitalOcean",
-   "since": "2026-12-03T16:51:45Z"
+   "since": "2026-12-04T09:03:46Z"
   },
   "status.dropbox.com": {
    "coverage_from": "2024-04-29T03:30:08Z",
@@ -1570,7 +1590,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "ApeCoin (APE) Deposits Temporarily Disabled",
+   "incident": "Hivemapper (HONEY) Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -1685,12 +1705,12 @@
      "status": "resolved"
     },
     "43n8s97kz3bq": {
-     "end": null,
+     "end": "2026-12-03T21:11:50Z",
      "impact": "minor",
      "link": "https://stspg.io/rsf8t2g2tpfn",
      "name": "ApeCoin (APE) Deposits Temporarily Disabled",
      "start": "2026-12-02T19:52:02Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "4m0rscfswypx": {
      "end": "2026-11-02T14:56:45Z",
@@ -2178,6 +2198,14 @@
      "link": "https://stspg.io/gqw9qrbwy6gy",
      "name": "Polygon (POL), TRON (TRX) and Optimism (OP) Funding Delays",
      "start": "2026-10-15T09:39:50Z",
+     "status": "resolved"
+    },
+    "rcyhl2cts1n6": {
+     "end": "2026-12-03T19:01:29Z",
+     "impact": "minor",
+     "link": "https://stspg.io/h3nkgxtz5yl0",
+     "name": "(STX) Withdrawal Delays",
+     "start": "2026-12-03T18:10:21Z",
      "status": "resolved"
     },
     "rgz6cwvh3l59": {
@@ -2766,8 +2794,8 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "All Systems Operational",
-   "incident": "",
+   "description": "Partially Degraded Service",
+   "incident": "Service Degradation Affecting Zoom Billing and Payments Web Pages.",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -3249,6 +3277,14 @@
      "start": "2026-11-03T17:18:52Z",
      "status": "resolved"
     },
+    "sj6cgwyt5p5r": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/9njbq9flk6d0",
+     "name": "Service Degradation Affecting Zoom Billing and Payments Web Pages.",
+     "start": "2026-12-04T09:00:54Z",
+     "status": "identified"
+    },
     "sqkvklmrf6j3": {
      "end": "2026-11-19T12:33:38Z",
      "impact": "none",
@@ -3386,14 +3422,14 @@
      "status": "resolved"
     }
    },
-   "indicator": "none",
+   "indicator": "minor",
    "name": "Zoom",
-   "since": "2026-12-03T16:51:45Z"
+   "since": "2026-12-04T09:03:46Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Network Performance Issues in Dallas\u2013Fort Worth",
+   "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -3537,6 +3573,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/2quqh864hxdi",
      "name": "Elevated R2 errors for buckets in APAC region",
      "start": "2026-11-25T16:50:45Z",
+     "status": "resolved"
+    },
+    "2t8v134lo6g8": {
+     "end": "2026-12-04T22:59:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8",
+     "name": "Network Performance Issues in Helsinki",
+     "start": "2026-12-04T00:18:16Z",
      "status": "resolved"
     },
     "2wjvsj2kqt07": {
@@ -3796,12 +3840,12 @@
      "status": "resolved"
     },
     "90i6uc320kvj": {
-     "end": null,
+     "end": "2026-12-03T19:11:51Z",
      "impact": "minor",
      "link": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj",
      "name": "Network Performance Issues in Dallas\u2013Fort Worth",
      "start": "2026-12-02T18:57:36Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "955xa7dtx0ca": {
      "end": "2026-11-27T15:05:32Z",
@@ -3921,6 +3965,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/d2m4kw94ut4f",
      "name": "Network Performance Issues in Chicago datacenter (ORD)",
      "start": "2026-11-22T00:32:59Z",
+     "status": "resolved"
+    },
+    "d9zakjmbx6h6": {
+     "end": "2026-12-03T20:58:33Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6",
+     "name": "Issues with Sending Email on recent workers paid accounts",
+     "start": "2026-12-03T20:51:38Z",
      "status": "resolved"
     },
     "dk2obcyw2aew": {
@@ -4299,6 +4351,14 @@
      "start": "2026-10-29T06:55:41Z",
      "status": "resolved"
     },
+    "ocom6bohjq7l": {
+     "end": "2026-12-04T01:56:17Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l",
+     "name": "Network Performance Issues in Dallas and Amsterdam",
+     "start": "2026-12-03T18:25:29Z",
+     "status": "resolved"
+    },
     "oy8gxjb38yse": {
      "end": "2026-11-06T09:05:19Z",
      "impact": "minor",
@@ -4353,6 +4413,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/pij2josz3rvz",
      "name": "Increased error rate in Workflow Operations",
      "start": "2026-10-24T13:13:49Z",
+     "status": "resolved"
+    },
+    "pjdo8v7olx8x": {
+     "end": "2026-12-03T19:05:00Z",
+     "impact": "none",
+     "link": "https://www.cloudflarestatus.com/incidents/pjdo8v7olx8x",
+     "name": "Elevated R2 and Stream Error Rates in Tel Aviv",
+     "start": "2026-12-03T19:46:32Z",
      "status": "resolved"
     },
     "pnfv9wfy2q4y": {
@@ -5251,6 +5319,14 @@
      "link": "https://stspg.io/573gc8p4328b",
      "name": "Incident with Copilot AI Model Providers",
      "start": "2026-08-27T10:04:52Z",
+     "status": "resolved"
+    },
+    "v78mpshn6902": {
+     "end": "2026-12-04T02:30:11Z",
+     "impact": "minor",
+     "link": "https://stspg.io/ty2lj8g7ps5q",
+     "name": "Incident with Actions",
+     "start": "2026-12-04T01:00:28Z",
      "status": "resolved"
     },
     "vlxrztp88101": {

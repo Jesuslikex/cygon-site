@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-04",
+ "headline": "kev",
+ "headlineId": "CVE-2026-87887",
+ "text": "CYGON Threat of the Day · Dec 4\n\n🔴 CISA confirms Acronis Acronis Backup CVE-2026-87887 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (42,535)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 244,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-87887",
+   "what": "Acronis Acronis Backup",
+   "flaw": "Incorrect Authorization",
+   "added": "2026-12-03",
+   "age": 1,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-144463",
+   "what": "Graylog2 graylog2-server",
+   "score": 8.6,
+   "sev": "HIGH",
+   "desc": "Graylog before 7.0.13 and 7.1.x before 7.1.9 contains an improper privilege management vulnerability in UsersResource (graylog2-server/src/main/java/org/graylog2/rest/resources/use"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 42535,
+   "total": 184367,
+   "pct": 23
+  },
+  "outage": {
+   "svc": "Zoom",
+   "name": "Service Degradation Affecting Zoom Billing and Payments Web Pages.",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-12-04T15:51Z",
+ "prev": null
+}

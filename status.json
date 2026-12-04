@@ -599,6 +599,26 @@
    "name": "Zoom",
    "t": "2026-12-04T09:03:46Z",
    "to": "minor"
+  },
+  {
+   "desc": "All Systems Operational",
+   "from": "maintenance",
+   "host": "status.digitalocean.com",
+   "incident": "Managed Kubernetes Worker Node Connectivity",
+   "link": "https://status.digitalocean.com",
+   "name": "DigitalOcean",
+   "t": "2026-12-04T17:54:15Z",
+   "to": "none"
+  },
+  {
+   "desc": "Service Under Maintenance",
+   "from": "minor",
+   "host": "status.zoom.us",
+   "incident": "",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-04T17:54:15Z",
+   "to": "maintenance"
   }
  ],
  "hosts": {
@@ -1361,7 +1381,7 @@
   },
   "status.digitalocean.com": {
    "coverage_from": "2026-04-28T13:45:20Z",
-   "description": "Service Under Maintenance",
+   "description": "All Systems Operational",
    "incident": "Managed Kubernetes Worker Node Connectivity",
    "incidents": {
     "1t16vfgq3zpx": {
@@ -1484,14 +1504,6 @@
      "start": "2026-08-21T12:59:42Z",
      "status": "resolved"
     },
-    "vjm8qnbt45tb": {
-     "end": "2026-08-06T16:33:14Z",
-     "impact": "none",
-     "link": "https://stspg.io/zscj6w048lfx",
-     "name": "Multiple Services Availability",
-     "start": "2026-08-06T16:33:14Z",
-     "status": "resolved"
-    },
     "xwt4pl9m092s": {
      "end": null,
      "impact": "minor",
@@ -1509,9 +1521,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "maintenance",
+   "indicator": "none",
    "name": "DigitalOcean",
-   "since": "2026-12-04T09:03:46Z"
+   "since": "2026-12-04T17:54:15Z"
   },
   "status.dropbox.com": {
    "coverage_from": "2024-04-29T03:30:08Z",
@@ -2794,8 +2806,8 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "Partially Degraded Service",
-   "incident": "Service Degradation Affecting Zoom Billing and Payments Web Pages.",
+   "description": "Service Under Maintenance",
+   "incident": "",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -3278,12 +3290,12 @@
      "status": "resolved"
     },
     "sj6cgwyt5p5r": {
-     "end": null,
+     "end": "2026-12-04T09:56:39Z",
      "impact": "minor",
      "link": "https://stspg.io/9njbq9flk6d0",
-     "name": "Service Degradation Affecting Zoom Billing and Payments Web Pages.",
+     "name": "Service Degradation Affecting Zoom Billing and Payments Pages",
      "start": "2026-12-04T09:00:54Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "sqkvklmrf6j3": {
      "end": "2026-11-19T12:33:38Z",
@@ -3422,14 +3434,14 @@
      "status": "resolved"
     }
    },
-   "indicator": "minor",
+   "indicator": "maintenance",
    "name": "Zoom",
-   "since": "2026-12-04T09:03:46Z"
+   "since": "2026-12-04T17:54:15Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
+   "incident": "Elevated R2 latency for North America region",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -3775,6 +3787,14 @@
      "start": "2026-11-18T10:56:57Z",
      "status": "resolved"
     },
+    "7a387ufsxmo3": {
+     "end": "2026-12-04T10:45:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/7a387ufsxmo3",
+     "name": "Network Performance Issues in Western North America",
+     "start": "2026-12-04T12:27:49Z",
+     "status": "resolved"
+    },
     "7gixemnw9oei": {
      "end": "2026-11-03T16:42:01Z",
      "impact": "minor",
@@ -3879,6 +3899,14 @@
      "start": "2026-08-27T18:46:19Z",
      "status": "resolved"
     },
+    "9g6zesv79jq6": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6",
+     "name": "Elevated R2 latency for North America region",
+     "start": "2026-12-04T15:36:29Z",
+     "status": "investigating"
+    },
     "9j0v2pfm08sk": {
      "end": "2026-12-01T14:03:57Z",
      "impact": "minor",
@@ -3965,6 +3993,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/d2m4kw94ut4f",
      "name": "Network Performance Issues in Chicago datacenter (ORD)",
      "start": "2026-11-22T00:32:59Z",
+     "status": "resolved"
+    },
+    "d8gph0w0uzdx": {
+     "end": "2026-12-04T15:29:24Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx",
+     "name": "Cloudflare Observability Dashboard / API",
+     "start": "2026-12-04T12:52:37Z",
      "status": "resolved"
     },
     "d9zakjmbx6h6": {

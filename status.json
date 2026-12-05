@@ -4173,6 +4173,14 @@
      "start": "2026-10-28T21:01:39Z",
      "status": "resolved"
     },
+    "hy3lj647bygg": {
+     "end": "2026-12-05T16:13:01Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg",
+     "name": "Elevated R2 error rates in Dar es Salaam",
+     "start": "2026-12-05T15:58:01Z",
+     "status": "resolved"
+    },
     "idlaxmxz4unz": {
      "end": "2026-11-24T08:26:20Z",
      "impact": "minor",
@@ -4651,6 +4659,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/tawn3zx7wh0z",
      "name": "Cloudflare One Gateway traffic unable to connect to Cloudflare domains that are regionalized",
      "start": "2026-11-17T13:54:19Z",
+     "status": "resolved"
+    },
+    "u03uuo520xhp": {
+     "end": "2026-12-05T16:55:59Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp",
+     "name": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
+     "start": "2026-12-05T14:08:13Z",
      "status": "resolved"
     },
     "v967mz6rrcxw": {

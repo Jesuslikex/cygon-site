@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-05",
+ "headline": "kev",
+ "headlineId": "CVE-2026-80326",
+ "text": "CYGON Threat of the Day · Dec 5\n\n🔴 CISA confirms Ping Identity PingIDM CVE-2026-80326 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (41,591)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 243,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-80326",
+   "what": "Ping Identity PingIDM",
+   "flaw": "Improper Preservation of Permissions",
+   "added": "2026-12-04",
+   "age": 1,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-144990",
+   "what": "TOTOLINK CA1200-PoE",
+   "score": 10,
+   "sev": "CRITICAL",
+   "desc": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the a"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 41591,
+   "total": 182153,
+   "pct": 23
+  },
+  "outage": {
+   "svc": "OpenAI",
+   "name": "Elevated error rates in the Agents API",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-12-05T16:18Z",
+ "prev": null
+}

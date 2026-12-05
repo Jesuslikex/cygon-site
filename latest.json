@@ -1,43 +1,43 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "headline": "kev",
- "headlineId": "CVE-2026-87887",
- "text": "CYGON Threat of the Day · Dec 4\n\n🔴 CISA confirms Acronis Acronis Backup CVE-2026-87887 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (42,535)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 244,
+ "headlineId": "CVE-2026-80326",
+ "text": "CYGON Threat of the Day · Dec 5\n\n🔴 CISA confirms Ping Identity PingIDM CVE-2026-80326 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (41,591)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 243,
  "facts": {
   "kev": {
-   "id": "CVE-2026-87887",
-   "what": "Acronis Acronis Backup",
-   "flaw": "Incorrect Authorization",
-   "added": "2026-12-03",
+   "id": "CVE-2026-80326",
+   "what": "Ping Identity PingIDM",
+   "flaw": "Improper Preservation of Permissions",
+   "added": "2026-12-04",
    "age": 1,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-144463",
-   "what": "Graylog2 graylog2-server",
-   "score": 8.6,
-   "sev": "HIGH",
-   "desc": "Graylog before 7.0.13 and 7.1.x before 7.1.9 contains an improper privilege management vulnerability in UsersResource (graylog2-server/src/main/java/org/graylog2/rest/resources/use"
+   "id": "CVE-2026-144990",
+   "what": "TOTOLINK CA1200-PoE",
+   "score": 10,
+   "sev": "CRITICAL",
+   "desc": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the a"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 42535,
-   "total": 184367,
+   "n": 41591,
+   "total": 182153,
    "pct": 23
   },
   "outage": {
-   "svc": "Zoom",
-   "name": "Service Degradation Affecting Zoom Billing and Payments Web Pages.",
+   "svc": "OpenAI",
+   "name": "Elevated error rates in the Agents API",
    "impact": "minor",
    "ongoing": true
   }
  },
- "snapshot": "2026-12-04T15:51Z",
+ "snapshot": "2026-12-05T16:18Z",
  "prev": {
-  "date": "2026-12-03",
-  "headline": "cve",
-  "headlineId": "CVE-2026-88253"
+  "date": "2026-12-04",
+  "headline": "kev",
+  "headlineId": "CVE-2026-87887"
  }
 }

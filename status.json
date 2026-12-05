@@ -619,6 +619,16 @@
    "name": "Zoom",
    "t": "2026-12-04T17:54:15Z",
    "to": "maintenance"
+  },
+  {
+   "desc": "Partial System Degradation",
+   "from": "none",
+   "host": "status.openai.com",
+   "incident": "Elevated error rates in the Agents API",
+   "link": "https://status.openai.com",
+   "name": "OpenAI",
+   "t": "2026-12-05T00:22:30Z",
+   "to": "minor"
   }
  ],
  "hosts": {
@@ -1432,14 +1442,6 @@
      "start": "2026-11-19T04:37:54Z",
      "status": "resolved"
     },
-    "cg3q7h89dbnq": {
-     "end": "2026-08-06T21:05:05Z",
-     "impact": "minor",
-     "link": "https://stspg.io/7pm9l1jwpkr6",
-     "name": "Functions on App Platform",
-     "start": "2026-08-06T19:01:27Z",
-     "status": "resolved"
-    },
     "ckmpdk5z9xj9": {
      "end": "2026-10-28T01:55:12Z",
      "impact": "major",
@@ -1602,7 +1604,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Hivemapper (HONEY) Funding Delays",
+   "incident": "ETH, USDC and USDT on Ethereum Withdraw Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -1715,6 +1717,14 @@
      "name": "Memecore (M) Deposits Disabled",
      "start": "2026-08-19T08:20:37Z",
      "status": "resolved"
+    },
+    "3hz2hh19b4r6": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/2g5kvf3gwzg1",
+     "name": "ETH, USDC and USDT on Ethereum Withdraw Delays",
+     "start": "2026-12-05T00:03:55Z",
+     "status": "identified"
     },
     "43n8s97kz3bq": {
      "end": "2026-12-03T21:11:50Z",
@@ -2379,8 +2389,8 @@
   },
   "status.openai.com": {
    "coverage_from": "2026-10-09T17:23:18Z",
-   "description": "All Systems Operational",
-   "incident": "",
+   "description": "Partial System Degradation",
+   "incident": "Elevated error rates in the Agents API",
    "incidents": {
     "01M4GV1M2A3K38T73JCVCD9G0R": {
      "end": "2026-10-12T16:02:47Z",
@@ -2789,11 +2799,27 @@
      "name": "Elevated errors with ChatGPT conversations",
      "start": "2026-12-02T00:23:04Z",
      "status": "resolved"
+    },
+    "01M917EE0Y1DMFPWYC5PNV4KP1": {
+     "end": null,
+     "impact": "none",
+     "link": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1",
+     "name": "Intermittent errors starting and resuming Codex Cloud tasks",
+     "start": "2026-12-04T19:10:39Z",
+     "status": "monitoring"
+    },
+    "01M91KSA0G2CSC3N9HSRBXSWJC": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
+     "name": "Elevated error rates in the Agents API",
+     "start": "2026-12-04T22:46:18Z",
+     "status": "investigating"
     }
    },
-   "indicator": "none",
+   "indicator": "minor",
    "name": "OpenAI",
-   "since": "2026-11-26T16:22:13Z"
+   "since": "2026-12-05T00:22:30Z"
   },
   "status.solana.com": {
    "coverage_from": "2022-01-06T16:11:59Z",
@@ -3441,7 +3467,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Elevated R2 latency for North America region",
+   "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -3859,6 +3885,14 @@
      "start": "2026-10-27T15:10:35Z",
      "status": "resolved"
     },
+    "8xps7rlanp4j": {
+     "end": "2026-12-04T23:39:46Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/8xps7rlanp4j",
+     "name": "Workers for Platforms deploy errors in Wrangler",
+     "start": "2026-12-04T22:39:46Z",
+     "status": "resolved"
+    },
     "90i6uc320kvj": {
      "end": "2026-12-03T19:11:51Z",
      "impact": "minor",
@@ -3900,12 +3934,12 @@
      "status": "resolved"
     },
     "9g6zesv79jq6": {
-     "end": null,
+     "end": "2026-12-04T19:54:18Z",
      "impact": "minor",
      "link": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6",
      "name": "Elevated R2 latency for North America region",
      "start": "2026-12-04T15:36:29Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "9j0v2pfm08sk": {
      "end": "2026-12-01T14:03:57Z",
@@ -5639,14 +5673,6 @@
      "link": "https://stspg.io/167k97c1j9d8",
      "name": "Failures delivering Logs to Drains",
      "start": "2026-09-17T05:11:00Z",
-     "status": "resolved"
-    },
-    "vbxl834x9l7q": {
-     "end": "2026-08-06T18:29:45Z",
-     "impact": "minor",
-     "link": "https://stspg.io/jygyd62lmmdx",
-     "name": "Delays delivering log drains",
-     "start": "2026-08-06T16:37:10Z",
      "status": "resolved"
     },
     "w1jqw8bwk6xc": {

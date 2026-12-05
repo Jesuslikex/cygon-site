@@ -629,6 +629,16 @@
    "name": "OpenAI",
    "t": "2026-12-05T00:22:30Z",
    "to": "minor"
+  },
+  {
+   "desc": "Partially Degraded Service",
+   "from": "none",
+   "host": "status.coinbase.com",
+   "incident": "Degraded Performance - EFT Deposits",
+   "link": "https://status.coinbase.com",
+   "name": "Coinbase",
+   "t": "2026-12-05T23:12:40Z",
+   "to": "minor"
   }
  ],
  "hosts": {
@@ -749,14 +759,6 @@
      "start": "2026-09-03T21:31:27Z",
      "status": "resolved"
     },
-    "pcg3nsfq6l2y": {
-     "end": "2026-08-07T23:02:18Z",
-     "impact": "critical",
-     "link": "https://stspg.io/9y6394dfz8kw",
-     "name": "Issues sending messages for bots and users",
-     "start": "2026-08-07T22:21:42Z",
-     "status": "resolved"
-    },
     "t00495fymyd6": {
      "end": "2026-09-24T03:32:10Z",
      "impact": "major",
@@ -813,8 +815,8 @@
   },
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
-   "description": "All Systems Operational",
-   "incident": "Bank Payments Unavailable - INR (India)",
+   "description": "Partially Degraded Service",
+   "incident": "Degraded Performance - EFT Deposits",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -1071,6 +1073,14 @@
      "name": "Card Payment Unavailable (US) - Try Another",
      "start": "2026-10-22T15:02:44Z",
      "status": "resolved"
+    },
+    "h0k232jxtfhh": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/0tshst6p4z70",
+     "name": "Degraded Performance - EFT Deposits",
+     "start": "2026-12-05T17:34:08Z",
+     "status": "investigating"
     },
     "h3hy5pvqp26c": {
      "end": "2026-10-15T16:33:37Z",
@@ -1393,9 +1403,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "none",
+   "indicator": "minor",
    "name": "Coinbase",
-   "since": "2026-12-02T14:32:45Z"
+   "since": "2026-12-05T23:12:40Z"
   },
   "status.digitalocean.com": {
    "coverage_from": "2026-04-28T13:45:20Z",
@@ -1918,6 +1928,14 @@
      "start": "2026-11-18T17:10:11Z",
      "status": "resolved"
     },
+    "bh9wtnzzswsr": {
+     "end": "2026-12-05T19:27:38Z",
+     "impact": "minor",
+     "link": "https://stspg.io/rj7bhb9kzfd3",
+     "name": "Fetch.ai (FET) Funding Delays",
+     "start": "2026-12-05T18:27:50Z",
+     "status": "resolved"
+    },
     "by3j8r6q39ld": {
      "end": "2026-11-02T15:05:35Z",
      "impact": "minor",
@@ -2414,7 +2432,7 @@
   "status.openai.com": {
    "coverage_from": "2026-10-09T17:23:18Z",
    "description": "Partial System Degradation",
-   "incident": "Elevated error rates in the Agents API",
+   "incident": "Elevated errors in ChatGPT conversations",
    "incidents": {
     "01M4GV1M2A3K38T73JCVCD9G0R": {
      "end": "2026-10-12T16:02:47Z",
@@ -2833,11 +2851,19 @@
      "status": "monitoring"
     },
     "01M91KSA0G2CSC3N9HSRBXSWJC": {
-     "end": null,
-     "impact": "minor",
+     "end": "2026-12-05T19:20:24Z",
+     "impact": "major",
      "link": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
      "name": "Elevated error rates in the Agents API",
      "start": "2026-12-04T22:46:18Z",
+     "status": "resolved"
+    },
+    "01M944191D1M1Z7RX5S060K8Y5": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5",
+     "name": "Elevated errors in ChatGPT conversations",
+     "start": "2026-12-05T22:08:45Z",
      "status": "monitoring"
     }
    },
@@ -4427,6 +4453,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/njt9j3k2zdfw",
      "name": "Network disruption across multiple colocations in India",
      "start": "2026-11-18T08:04:29Z",
+     "status": "resolved"
+    },
+    "nkg8k3b47m44": {
+     "end": "2026-12-05T22:13:57Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/nkg8k3b47m44",
+     "name": "Elevated R2 errors for buckets in Western North America",
+     "start": "2026-12-05T21:28:34Z",
      "status": "resolved"
     },
     "no721jcnlrbh": {

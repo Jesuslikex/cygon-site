@@ -826,7 +826,7 @@
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
    "description": "Partially Degraded Service",
-   "incident": "Degraded Performance - EFT Deposits",
+   "incident": "Bank Payment Unavailable - Interac (Canada)",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -923,6 +923,14 @@
      "name": "Delayed Sends and Receives - Injective Network",
      "start": "2026-11-18T13:09:36Z",
      "status": "resolved"
+    },
+    "5mkcx5vmpgky": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/2rvl09c3fs6r",
+     "name": "Bank Payment Unavailable - Interac (Canada)",
+     "start": "2026-12-06T09:24:21Z",
+     "status": "monitoring"
     },
     "5pgqt8s63hkf": {
      "end": "2026-11-13T00:01:48Z",

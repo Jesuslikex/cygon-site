@@ -826,7 +826,7 @@
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
    "description": "Partially Degraded Service",
-   "incident": "Bank Payment Unavailable - Interac (Canada)",
+   "incident": "Degraded Performance - EFT Deposits",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -925,12 +925,12 @@
      "status": "resolved"
     },
     "5mkcx5vmpgky": {
-     "end": null,
+     "end": "2026-12-06T13:57:22Z",
      "impact": "minor",
      "link": "https://stspg.io/2rvl09c3fs6r",
      "name": "Bank Payment Unavailable - Interac (Canada)",
      "start": "2026-12-06T09:24:21Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "5pgqt8s63hkf": {
      "end": "2026-11-13T00:01:48Z",
@@ -4511,6 +4511,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/nwgwgbrn9a71",
      "name": "Network congestion in Portland and Seattle, US",
      "start": "2026-10-22T00:23:17Z",
+     "status": "resolved"
+    },
+    "o8s8o1hjhjmi": {
+     "end": "2026-12-06T19:25:05Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi",
+     "name": "Elevated R2 errors in Tel Aviv region",
+     "start": "2026-12-06T19:09:01Z",
      "status": "resolved"
     },
     "oco7f885d2v4": {

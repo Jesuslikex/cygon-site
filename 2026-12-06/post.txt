@@ -1,0 +1,8 @@
+CYGON Threat of the Day · Dec 6
+
+🧨 Fresh CVE: jeecgboot JeecgBoot CVE-2026-145649, CVSS 9.1
+
+🌍 Most flagged IPs today: United States (41,803)
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

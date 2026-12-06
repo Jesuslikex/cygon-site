@@ -1,8 +1,8 @@
-CYGON Threat of the Day · Dec 5
+CYGON Threat of the Day · Dec 6
 
-🔴 CISA confirms Ping Identity PingIDM CVE-2026-80326 is being exploited in the wild. Patch now.
+🧨 Fresh CVE: jeecgboot JeecgBoot CVE-2026-145649, CVSS 9.1
 
-🌍 Most flagged IPs today: United States (41,591)
+🌍 Most flagged IPs today: United States (41,803)
 
 Live tracker 👉 https://cygon.xyz
 $CYGON #cybersecurity

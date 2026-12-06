@@ -1,43 +1,43 @@
 {
- "date": "2026-12-05",
- "headline": "kev",
- "headlineId": "CVE-2026-80326",
- "text": "CYGON Threat of the Day · Dec 5\n\n🔴 CISA confirms Ping Identity PingIDM CVE-2026-80326 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (41,591)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 243,
+ "date": "2026-12-06",
+ "headline": "cve",
+ "headlineId": "CVE-2026-145649",
+ "text": "CYGON Threat of the Day · Dec 6\n\n🧨 Fresh CVE: jeecgboot JeecgBoot CVE-2026-145649, CVSS 9.1\n\n🌍 Most flagged IPs today: United States (41,803)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 206,
  "facts": {
   "kev": {
    "id": "CVE-2026-80326",
    "what": "Ping Identity PingIDM",
    "flaw": "Improper Preservation of Permissions",
    "added": "2026-12-04",
-   "age": 1,
+   "age": 2,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-144990",
-   "what": "TOTOLINK CA1200-PoE",
-   "score": 10,
+   "id": "CVE-2026-145649",
+   "what": "jeecgboot JeecgBoot",
+   "score": 9.1,
    "sev": "CRITICAL",
-   "desc": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the a"
+   "desc": "JeecgBoot before 3.9.6 fails to limit verification attempts for the 6-digit SMS code in the anonymous password-reset flow, allowing unauthenticated attackers to brute force reset c"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 41591,
-   "total": 182153,
+   "n": 41803,
+   "total": 183648,
    "pct": 23
   },
   "outage": {
    "svc": "OpenAI",
    "name": "Elevated error rates in the Agents API",
-   "impact": "minor",
-   "ongoing": true
+   "impact": "major",
+   "ongoing": false
   }
  },
- "snapshot": "2026-12-05T16:18Z",
+ "snapshot": "2026-12-06T16:18Z",
  "prev": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "headline": "kev",
-  "headlineId": "CVE-2026-87887"
+  "headlineId": "CVE-2026-80326"
  }
 }

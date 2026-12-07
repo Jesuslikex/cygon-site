@@ -1438,14 +1438,6 @@
      "start": "2026-09-09T10:47:40Z",
      "status": "resolved"
     },
-    "2wql4f4sb13r": {
-     "end": "2026-08-09T01:01:02Z",
-     "impact": "minor",
-     "link": "https://stspg.io/grfh9nf5bp3f",
-     "name": "Account Registration, Droplets, and Related Services",
-     "start": "2026-08-08T18:57:49Z",
-     "status": "resolved"
-    },
     "4qwm6pzlx1z3": {
      "end": "2026-08-25T19:04:33Z",
      "impact": "critical",

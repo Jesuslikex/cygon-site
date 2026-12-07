@@ -1,8 +1,9 @@
-CYGON Threat of the Day · Dec 6
+CYGON Threat of the Day · Dec 7
 
-🧨 Fresh CVE: jeecgboot JeecgBoot CVE-2026-145649, CVSS 9.1
+🔴 Exploited in the wild: Ping Identity PingIDM CVE-2026-80326 (CISA KEV)
 
-🌍 Most flagged IPs today: United States (41,803)
+🌍 Most flagged IPs today: United States (41,451)
+🧨 Fresh CVE: gogs gogs CVE-2026-82401, CVSS 9.6
 
 Live tracker 👉 https://cygon.xyz
 $CYGON #cybersecurity

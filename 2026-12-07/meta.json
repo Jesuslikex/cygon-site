@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-07",
+ "headline": "kev",
+ "headlineId": "CVE-2026-80326",
+ "text": "CYGON Threat of the Day · Dec 7\n\n🔴 Exploited in the wild: Ping Identity PingIDM CVE-2026-80326 (CISA KEV)\n\n🌍 Most flagged IPs today: United States (41,451)\n🧨 Fresh CVE: gogs gogs CVE-2026-82401, CVSS 9.6\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 269,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-80326",
+   "what": "Ping Identity PingIDM",
+   "flaw": "Improper Preservation of Permissions",
+   "added": "2026-12-04",
+   "age": 3,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-82401",
+   "what": "gogs gogs",
+   "score": 9.6,
+   "sev": "CRITICAL",
+   "desc": "Gogs is an open source self-hosted Git service. Prior to 0.14.4-rc.1, an authenticated user with repository write access can push a crafted branch and create a pull request through"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 41451,
+   "total": 142769,
+   "pct": 29
+  },
+  "outage": {
+   "svc": "OpenAI",
+   "name": "Elevated errors with ChatGPT conversations",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-12-07T20:42Z",
+ "prev": null
+}

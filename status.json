@@ -2442,7 +2442,7 @@
   "status.openai.com": {
    "coverage_from": "2026-10-09T17:23:18Z",
    "description": "All Systems Operational",
-   "incident": "Intermittent errors starting and resuming Codex Cloud tasks",
+   "incident": "Elevated errors with ChatGPT conversations",
    "incidents": {
     "01M4GV1M2A3K38T73JCVCD9G0R": {
      "end": "2026-10-12T16:02:47Z",
@@ -2883,6 +2883,14 @@
      "name": "Delayed sign-in verification in ChatGPT",
      "start": "2026-12-06T01:34:55Z",
      "status": "resolved"
+    },
+    "01M9771AXPCZWVY3RR7NRE11N6": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
+     "name": "Elevated errors with ChatGPT conversations",
+     "start": "2026-12-07T02:58:56Z",
+     "status": "monitoring"
     }
    },
    "indicator": "none",

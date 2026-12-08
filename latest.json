@@ -1,43 +1,43 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "headline": "kev",
- "headlineId": "CVE-2026-80326",
- "text": "CYGON Threat of the Day · Dec 7\n\n🔴 Exploited in the wild: Ping Identity PingIDM CVE-2026-80326 (CISA KEV)\n\n🌍 Most flagged IPs today: United States (41,451)\n🧨 Fresh CVE: gogs gogs CVE-2026-82401, CVSS 9.6\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 269,
+ "headlineId": "CVE-2026-145693",
+ "text": "CYGON Threat of the Day · Dec 8\n\n🔴 CISA confirms Microsoft Exchange Server CVE-2026-145693 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (40,905)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 248,
  "facts": {
   "kev": {
-   "id": "CVE-2026-80326",
-   "what": "Ping Identity PingIDM",
-   "flaw": "Improper Preservation of Permissions",
-   "added": "2026-12-04",
-   "age": 3,
+   "id": "CVE-2026-145693",
+   "what": "Microsoft Exchange Server",
+   "flaw": "Improper Neutralization of Input During Web Page Generation (Cross-site Scripting)",
+   "added": "2026-12-07",
+   "age": 1,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-82401",
-   "what": "gogs gogs",
-   "score": 9.6,
+   "id": "CVE-2026-141501",
+   "what": "Adobe Adobe Experience Manager as a Cloud Service",
+   "score": 9.9,
    "sev": "CRITICAL",
-   "desc": "Gogs is an open source self-hosted Git service. Prior to 0.14.4-rc.1, an authenticated user with repository write access can push a crafted branch and create a pull request through"
+   "desc": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of t"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 41451,
-   "total": 142769,
-   "pct": 29
+   "n": 40905,
+   "total": 151422,
+   "pct": 27
   },
   "outage": {
-   "svc": "OpenAI",
-   "name": "Elevated errors with ChatGPT conversations",
-   "impact": "minor",
-   "ongoing": true
+   "svc": "GitHub",
+   "name": "Disruption with GitHub Actions",
+   "impact": "critical",
+   "ongoing": false
   }
  },
- "snapshot": "2026-12-07T20:42Z",
+ "snapshot": "2026-12-08T19:27Z",
  "prev": {
-  "date": "2026-12-06",
-  "headline": "cve",
-  "headlineId": "CVE-2026-145649"
+  "date": "2026-12-07",
+  "headline": "kev",
+  "headlineId": "CVE-2026-80326"
  }
 }

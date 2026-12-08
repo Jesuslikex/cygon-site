@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-08",
+ "headline": "kev",
+ "headlineId": "CVE-2026-145693",
+ "text": "CYGON Threat of the Day · Dec 8\n\n🔴 CISA confirms Microsoft Exchange Server CVE-2026-145693 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (40,905)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 248,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-145693",
+   "what": "Microsoft Exchange Server",
+   "flaw": "Improper Neutralization of Input During Web Page Generation (Cross-site Scripting)",
+   "added": "2026-12-07",
+   "age": 1,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-141501",
+   "what": "Adobe Adobe Experience Manager as a Cloud Service",
+   "score": 9.9,
+   "sev": "CRITICAL",
+   "desc": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of t"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 40905,
+   "total": 151422,
+   "pct": 27
+  },
+  "outage": {
+   "svc": "GitHub",
+   "name": "Disruption with GitHub Actions",
+   "impact": "critical",
+   "ongoing": false
+  }
+ },
+ "snapshot": "2026-12-08T19:27Z",
+ "prev": null
+}

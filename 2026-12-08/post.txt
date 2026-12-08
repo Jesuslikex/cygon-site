@@ -1,0 +1,8 @@
+CYGON Threat of the Day · Dec 8
+
+🔴 CISA confirms Microsoft Exchange Server CVE-2026-145693 is being exploited in the wild. Patch now.
+
+🌍 Most flagged IPs today: United States (40,905)
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

@@ -649,6 +649,16 @@
    "name": "OpenAI",
    "t": "2026-12-06T03:56:04Z",
    "to": "none"
+  },
+  {
+   "desc": "All Systems Operational",
+   "from": "maintenance",
+   "host": "status.zoom.us",
+   "incident": "",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-08T01:00:47Z",
+   "to": "none"
   }
  ],
  "hosts": {
@@ -1584,6 +1594,14 @@
      "start": "2026-12-03T11:08:56Z",
      "status": "resolved"
     },
+    "m97lds94mkhm": {
+     "end": "2026-12-07T20:36:16Z",
+     "impact": "minor",
+     "link": "https://stspg.io/h4n93dydh55g",
+     "name": "Dropbox is not working as expected for some users",
+     "start": "2026-12-07T17:53:20Z",
+     "status": "resolved"
+    },
     "n7nms5rwjl3x": {
      "end": "2026-11-12T22:33:51Z",
      "impact": "minor",
@@ -2442,7 +2460,7 @@
   "status.openai.com": {
    "coverage_from": "2026-10-09T17:23:18Z",
    "description": "All Systems Operational",
-   "incident": "Elevated errors with ChatGPT conversations",
+   "incident": "",
    "incidents": {
     "01M4GV1M2A3K38T73JCVCD9G0R": {
      "end": "2026-10-12T16:02:47Z",
@@ -2853,12 +2871,12 @@
      "status": "resolved"
     },
     "01M917EE0Y1DMFPWYC5PNV4KP1": {
-     "end": null,
+     "end": "2026-12-07T17:38:05Z",
      "impact": "none",
      "link": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1",
      "name": "Intermittent errors starting and resuming Codex Cloud tasks",
      "start": "2026-12-04T19:10:39Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "01M91KSA0G2CSC3N9HSRBXSWJC": {
      "end": "2026-12-05T19:20:24Z",
@@ -2885,12 +2903,12 @@
      "status": "resolved"
     },
     "01M9771AXPCZWVY3RR7NRE11N6": {
-     "end": null,
+     "end": "2026-12-07T17:33:52Z",
      "impact": "minor",
      "link": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
      "name": "Elevated errors with ChatGPT conversations",
      "start": "2026-12-07T02:58:56Z",
-     "status": "monitoring"
+     "status": "resolved"
     }
    },
    "indicator": "none",
@@ -2908,7 +2926,7 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "Service Under Maintenance",
+   "description": "All Systems Operational",
    "incident": "",
    "incidents": {
     "0hgqwjz0lzwf": {
@@ -3544,9 +3562,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "maintenance",
+   "indicator": "none",
    "name": "Zoom",
-   "since": "2026-12-04T17:54:15Z"
+   "since": "2026-12-08T01:00:47Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
@@ -4079,6 +4097,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/bc7e93q3eigp",
      "name": "Issues with Durable Objects availability in Eastern Europe",
      "start": "2026-10-29T10:06:17Z",
+     "status": "resolved"
+    },
+    "bo4qdywxb4v1": {
+     "end": "2026-12-07T21:01:10Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1",
+     "name": "Stream Subscription Update Issue",
+     "start": "2026-12-07T20:20:41Z",
      "status": "resolved"
     },
     "byzl30zyfc47": {
@@ -4705,6 +4731,14 @@
      "start": "2026-11-17T15:02:47Z",
      "status": "resolved"
     },
+    "sx0zydi694sa": {
+     "end": "2026-12-07T18:06:01Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/sx0zydi694sa",
+     "name": "Cloudflare Network Interconnect Performance Issues",
+     "start": "2026-12-07T16:12:55Z",
+     "status": "resolved"
+    },
     "t0p23w62n13j": {
      "end": "2026-10-23T09:22:34Z",
      "impact": "minor",
@@ -4791,6 +4825,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/wtsd415cavkc",
      "name": "Wrangler Deployments, Pages, and Workers Builds failures",
      "start": "2026-11-06T09:47:17Z",
+     "status": "resolved"
+    },
+    "wwzyc199f9ae": {
+     "end": "2026-12-07T18:48:33Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/wwzyc199f9ae",
+     "name": "Degraded R2 download performance in Western North America",
+     "start": "2026-12-07T18:20:38Z",
      "status": "resolved"
     },
     "x5ma22sji8wi": {
@@ -5009,6 +5051,14 @@
      "link": "https://stspg.io/cppzsh0j19vy",
      "name": "Copilot experiencing degraded model availability for some GPT models",
      "start": "2026-11-13T20:13:51Z",
+     "status": "resolved"
+    },
+    "53t083fsgv4t": {
+     "end": "2026-12-07T20:09:21Z",
+     "impact": "critical",
+     "link": "https://stspg.io/cnznxb68y8n8",
+     "name": "Disruption with GitHub Actions",
+     "start": "2026-12-07T19:29:21Z",
      "status": "resolved"
     },
     "5bn0vk444m1w": {

@@ -1570,6 +1570,14 @@
    "description": "All Systems Operational",
    "incident": "",
    "incidents": {
+    "9fjv6x2hhk1t": {
+     "end": "2026-12-08T19:05:09Z",
+     "impact": "minor",
+     "link": "https://stspg.io/3nkxmczlvvft",
+     "name": "Dropbox is not working as expected for some users",
+     "start": "2026-12-08T18:00:12Z",
+     "status": "resolved"
+    },
     "9pw2xsg6vsr6": {
      "end": "2026-09-04T05:02:56Z",
      "impact": "minor",
@@ -1650,7 +1658,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Hivemapper (HONEY) Funding Delays",
+   "incident": "Casper Network (CSPR) Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -1778,6 +1786,14 @@
      "link": "https://stspg.io/rsf8t2g2tpfn",
      "name": "ApeCoin (APE) Deposits Temporarily Disabled",
      "start": "2026-12-02T19:52:02Z",
+     "status": "resolved"
+    },
+    "4lbckyv2xbnd": {
+     "end": "2026-12-08T21:22:22Z",
+     "impact": "minor",
+     "link": "https://stspg.io/qgs3ftdgchpq",
+     "name": "Ethereum (ETH) - Withdrawal Delays",
+     "start": "2026-12-08T12:31:49Z",
      "status": "resolved"
     },
     "4m0rscfswypx": {
@@ -2315,6 +2331,14 @@
      "name": "Cross-Exchange Transfer Delays",
      "start": "2026-10-13T15:55:55Z",
      "status": "resolved"
+    },
+    "s63039hbv9yj": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/26pb0rmrc4db",
+     "name": "Casper Network (CSPR) Funding Delays",
+     "start": "2026-12-08T20:59:10Z",
+     "status": "identified"
     },
     "sgj36qwjgm13": {
      "end": "2026-10-26T15:45:12Z",
@@ -3577,7 +3601,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
+   "incident": "Unable to Change CNI Configuration",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -4523,6 +4547,14 @@
      "start": "2026-12-05T21:28:34Z",
      "status": "resolved"
     },
+    "nmqedpx9x5rc": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc",
+     "name": "Unable to Change CNI Configuration",
+     "start": "2026-12-08T18:14:10Z",
+     "status": "monitoring"
+    },
     "no721jcnlrbh": {
      "end": "2026-11-25T08:16:26Z",
      "impact": "major",
@@ -4785,6 +4817,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp",
      "name": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
      "start": "2026-12-05T14:08:13Z",
+     "status": "resolved"
+    },
+    "uyxfli4eltgp": {
+     "end": "2026-12-08T17:57:24Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/uyxfli4eltgp",
+     "name": "Access Configuration Update Delays",
+     "start": "2026-12-08T17:20:54Z",
      "status": "resolved"
     },
     "v967mz6rrcxw": {

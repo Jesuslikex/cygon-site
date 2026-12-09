@@ -659,6 +659,16 @@
    "name": "Zoom",
    "t": "2026-12-08T01:00:47Z",
    "to": "none"
+  },
+  {
+   "desc": "All Systems Operational",
+   "from": "minor",
+   "host": "status.coinbase.com",
+   "incident": "Bank Payments Unavailable - INR (India)",
+   "link": "https://status.coinbase.com",
+   "name": "Coinbase",
+   "t": "2026-12-09T07:21:12Z",
+   "to": "none"
   }
  ],
  "hosts": {
@@ -835,8 +845,8 @@
   },
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
-   "description": "Partially Degraded Service",
-   "incident": "Degraded Performance - EFT Deposits",
+   "description": "All Systems Operational",
+   "incident": "Bank Payments Unavailable - INR (India)",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -1103,12 +1113,12 @@
      "status": "resolved"
     },
     "h0k232jxtfhh": {
-     "end": null,
+     "end": "2026-12-09T00:05:51Z",
      "impact": "minor",
      "link": "https://stspg.io/0tshst6p4z70",
      "name": "Degraded Performance - EFT Deposits",
      "start": "2026-12-05T17:34:08Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "h3hy5pvqp26c": {
      "end": "2026-10-15T16:33:37Z",
@@ -1431,9 +1441,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "minor",
+   "indicator": "none",
    "name": "Coinbase",
-   "since": "2026-12-05T23:12:40Z"
+   "since": "2026-12-09T07:21:12Z"
   },
   "status.digitalocean.com": {
    "coverage_from": "2026-04-28T13:45:20Z",
@@ -3601,7 +3611,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Unable to Change CNI Configuration",
+   "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -4299,6 +4309,14 @@
      "start": "2026-11-24T07:25:34Z",
      "status": "resolved"
     },
+    "iobqz9kw2ahz": {
+     "end": "2026-12-09T00:48:45Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
+     "name": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
+     "start": "2026-12-09T00:27:26Z",
+     "status": "resolved"
+    },
     "iysf3fasf7wn": {
      "end": "2026-11-20T18:53:14Z",
      "impact": "major",
@@ -4548,12 +4566,12 @@
      "status": "resolved"
     },
     "nmqedpx9x5rc": {
-     "end": null,
+     "end": "2026-12-09T00:07:10Z",
      "impact": "minor",
      "link": "https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc",
      "name": "Unable to Change CNI Configuration",
      "start": "2026-12-08T18:14:10Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "no721jcnlrbh": {
      "end": "2026-11-25T08:16:26Z",

@@ -669,6 +669,16 @@
    "name": "Coinbase",
    "t": "2026-12-09T07:21:12Z",
    "to": "none"
+  },
+  {
+   "desc": "Partially Degraded Service",
+   "from": "none",
+   "host": "status.zoom.us",
+   "incident": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-09T22:38:38Z",
+   "to": "minor"
   }
  ],
  "hosts": {
@@ -1668,7 +1678,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Casper Network (CSPR) Funding Delays",
+   "incident": "US Dollar (USD) - Domestic Funding Delays via Customers Bank",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -1933,6 +1943,14 @@
      "name": "Blank favorites page for Pro App and Pro Web users who used Prop trading",
      "start": "2026-10-15T13:32:37Z",
      "status": "resolved"
+    },
+    "9hgfk32gmvcx": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/5xs7t35gs3f7",
+     "name": "US Dollar (USD) - Domestic Funding Delays via Customers Bank",
+     "start": "2026-12-09T18:03:01Z",
+     "status": "identified"
     },
     "9mys861w4snj": {
      "end": "2026-11-11T17:05:50Z",
@@ -2343,12 +2361,12 @@
      "status": "resolved"
     },
     "s63039hbv9yj": {
-     "end": null,
+     "end": "2026-12-09T10:13:15Z",
      "impact": "minor",
      "link": "https://stspg.io/26pb0rmrc4db",
      "name": "Casper Network (CSPR) Funding Delays",
      "start": "2026-12-08T20:59:10Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "sgj36qwjgm13": {
      "end": "2026-10-26T15:45:12Z",
@@ -2968,8 +2986,8 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "All Systems Operational",
-   "incident": "",
+   "description": "Partially Degraded Service",
+   "incident": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -3057,6 +3075,14 @@
      "link": "https://stspg.io/yhcywgp2hss5",
      "name": "Service Degradation Affecting Zoom Phone and Contact Center Audio in US Region",
      "start": "2026-09-03T13:42:21Z",
+     "status": "resolved"
+    },
+    "46gxqcgp3jyt": {
+     "end": "2026-12-09T19:16:02Z",
+     "impact": "minor",
+     "link": "https://stspg.io/9d72b8zl0lyg",
+     "name": "Service Degradation Affecting A Subset of Users with ZoomMate",
+     "start": "2026-12-09T18:34:39Z",
      "status": "resolved"
     },
     "5bxhmvy9byj5": {
@@ -3451,6 +3477,14 @@
      "start": "2026-11-23T10:47:20Z",
      "status": "resolved"
     },
+    "qk87c6g0q94f": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/dcdbh3ms7rfc",
+     "name": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+     "start": "2026-12-09T21:31:14Z",
+     "status": "identified"
+    },
     "rbz47jx96k44": {
      "end": "2026-11-04T01:10:18Z",
      "impact": "minor",
@@ -3604,9 +3638,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "none",
+   "indicator": "minor",
    "name": "Zoom",
-   "since": "2026-12-08T01:00:47Z"
+   "since": "2026-12-09T22:38:38Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
@@ -3707,6 +3741,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/1nqok7v173qg",
      "name": "Elevated number of 52x origin connectivity errors in Seoul",
      "start": "2026-11-17T08:51:03Z",
+     "status": "resolved"
+    },
+    "1nr1elmmgf2x": {
+     "end": "2026-12-09T18:45:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x",
+     "name": "Temporary Audit logs ingestion issues",
+     "start": "2026-12-09T21:58:34Z",
      "status": "resolved"
     },
     "1x0tbxpmmttu": {
@@ -3883,6 +3925,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/4u4hsqqnr0hk",
      "name": "Elevated Cloudflare Access API Errors",
      "start": "2026-10-27T21:13:57Z",
+     "status": "resolved"
+    },
+    "4x5x2l0xduu8": {
+     "end": "2026-12-09T18:12:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/4x5x2l0xduu8",
+     "name": "Increased HTTP Errors in Oran, Algeria",
+     "start": "2026-12-09T18:25:09Z",
      "status": "resolved"
     },
     "5831aw44ia7i": {
@@ -4133,6 +4183,14 @@
      "start": "2026-11-20T20:51:40Z",
      "status": "resolved"
     },
+    "b5j7tkb3urz5": {
+     "end": "2026-12-09T13:51:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/b5j7tkb3urz5",
+     "name": "Increased HTTP Errors from Karachi, Pakistan",
+     "start": "2026-12-09T14:03:26Z",
+     "status": "resolved"
+    },
     "bc7e93q3eigp": {
      "end": "2026-10-29T11:47:23Z",
      "impact": "minor",
@@ -4267,6 +4325,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/filussqshtfq",
      "name": "AI Gateway \u2013 Elevated errors for Gemini 4 models using Unified Billing",
      "start": "2026-11-26T14:19:51Z",
+     "status": "resolved"
+    },
+    "g80h2zlfznd0": {
+     "end": "2026-12-09T20:43:01Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0",
+     "name": "Cloudflare Dashboard issues in EU region",
+     "start": "2026-12-09T19:24:26Z",
      "status": "resolved"
     },
     "gcn9xop0f7zm": {
@@ -4733,6 +4799,14 @@
      "start": "2026-11-13T23:53:18Z",
      "status": "resolved"
     },
+    "rrefzjyk20ah": {
+     "end": "2026-12-09T21:15:39Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/rrefzjyk20ah",
+     "name": "Consumer WARP Errors",
+     "start": "2026-12-09T21:06:25Z",
+     "status": "resolved"
+    },
     "s2g82n3biqra": {
      "end": "2026-12-08T07:43:00Z",
      "impact": "minor",
@@ -4755,6 +4829,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/sd2sya0mc6df",
      "name": "Cloudflare Access Issue",
      "start": "2026-11-19T06:48:06Z",
+     "status": "resolved"
+    },
+    "snoxwzsrkfqo": {
+     "end": "2026-12-09T21:29:43Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo",
+     "name": "Increased errors with Cloudflare Workers and Pages Uploads",
+     "start": "2026-12-09T21:13:19Z",
      "status": "resolved"
     },
     "snth5ero95rz": {
@@ -4811,6 +4893,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/t0p23w62n13j",
      "name": "Cloudflare Access Availability Issues",
      "start": "2026-10-23T09:01:51Z",
+     "status": "resolved"
+    },
+    "t434k4xonhkg": {
+     "end": "2026-12-09T14:12:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/t434k4xonhkg",
+     "name": "Increased HTTP Errors from Los Angeles, USA",
+     "start": "2026-12-09T14:44:29Z",
      "status": "resolved"
     },
     "t77gwnpr6oe5": {

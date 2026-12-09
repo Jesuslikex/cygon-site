@@ -1,43 +1,43 @@
 {
- "date": "2026-12-08",
- "headline": "kev",
- "headlineId": "CVE-2026-145693",
- "text": "CYGON Threat of the Day · Dec 8\n\n🔴 CISA confirms Microsoft Exchange Server CVE-2026-145693 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (40,905)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 248,
+ "date": "2026-12-09",
+ "headline": "cve",
+ "headlineId": "CVE-2026-149137",
+ "text": "CYGON Threat of the Day · Dec 9\n\n🧨 Fresh CVE: Fortinet FortiAnalyzer CVE-2026-149137, CVSS 9.8\n\n🌍 Most flagged IPs today: United States (42,167)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 209,
  "facts": {
   "kev": {
    "id": "CVE-2026-145693",
    "what": "Microsoft Exchange Server",
    "flaw": "Improper Neutralization of Input During Web Page Generation (Cross-site Scripting)",
    "added": "2026-12-07",
-   "age": 1,
+   "age": 2,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-141501",
-   "what": "Adobe Adobe Experience Manager as a Cloud Service",
-   "score": 9.9,
+   "id": "CVE-2026-149137",
+   "what": "Fortinet FortiAnalyzer",
+   "score": 9.8,
    "sev": "CRITICAL",
-   "desc": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of t"
+   "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, Fo"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 40905,
-   "total": 151422,
+   "n": 42167,
+   "total": 156459,
    "pct": 27
   },
   "outage": {
-   "svc": "GitHub",
-   "name": "Disruption with GitHub Actions",
-   "impact": "critical",
-   "ongoing": false
+   "svc": "Kraken",
+   "name": "Casper Network (CSPR) Funding Delays",
+   "impact": "minor",
+   "ongoing": true
   }
  },
- "snapshot": "2026-12-08T19:27Z",
+ "snapshot": "2026-12-09T22:19Z",
  "prev": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "headline": "kev",
-  "headlineId": "CVE-2026-80326"
+  "headlineId": "CVE-2026-145693"
  }
 }

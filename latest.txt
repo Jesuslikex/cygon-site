@@ -1,8 +1,8 @@
-CYGON Threat of the Day · Dec 9
+CYGON Threat of the Day · Dec 10
 
-🧨 Fresh CVE: Fortinet FortiAnalyzer CVE-2026-149137, CVSS 9.8
+🔴 CISA confirms Fortinet FortiAnalyzer and FortiManager CVE-2026-147577 is being exploited in the wild. Patch now.
 
-🌍 Most flagged IPs today: United States (42,167)
+🌍 Most flagged IPs today: United States (41,053)
 
 Live tracker 👉 https://cygon.xyz
 $CYGON #cybersecurity

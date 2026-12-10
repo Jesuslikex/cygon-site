@@ -1,43 +1,43 @@
 {
- "date": "2026-12-09",
- "headline": "cve",
- "headlineId": "CVE-2026-149137",
- "text": "CYGON Threat of the Day · Dec 9\n\n🧨 Fresh CVE: Fortinet FortiAnalyzer CVE-2026-149137, CVSS 9.8\n\n🌍 Most flagged IPs today: United States (42,167)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 209,
+ "date": "2026-12-10",
+ "headline": "kev",
+ "headlineId": "CVE-2026-147577",
+ "text": "CYGON Threat of the Day · Dec 10\n\n🔴 CISA confirms Fortinet FortiAnalyzer and FortiManager CVE-2026-147577 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (41,053)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 263,
  "facts": {
   "kev": {
-   "id": "CVE-2026-145693",
-   "what": "Microsoft Exchange Server",
-   "flaw": "Improper Neutralization of Input During Web Page Generation (Cross-site Scripting)",
-   "added": "2026-12-07",
-   "age": 2,
+   "id": "CVE-2026-147577",
+   "what": "Fortinet FortiAnalyzer and FortiManager",
+   "flaw": "Improper Authentication",
+   "added": "2026-12-10",
+   "age": 0,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-149137",
-   "what": "Fortinet FortiAnalyzer",
-   "score": 9.8,
+   "id": "CVE-2026-149959",
+   "what": "kite-org Kite",
+   "score": 9,
    "sev": "CRITICAL",
-   "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, Fo"
+   "desc": "Kite before 0.19.0 contains a cross-site WebSocket hijacking vulnerability because the shared upgrader in pkg/wsutil/wsutil.go accepts every request origin. Attackers controlling a"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 42167,
-   "total": 156459,
-   "pct": 27
+   "n": 41053,
+   "total": 156292,
+   "pct": 26
   },
   "outage": {
-   "svc": "Kraken",
-   "name": "Casper Network (CSPR) Funding Delays",
+   "svc": "Zoom",
+   "name": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
    "impact": "minor",
    "ongoing": true
   }
  },
- "snapshot": "2026-12-09T22:19Z",
+ "snapshot": "2026-12-10T23:58Z",
  "prev": {
-  "date": "2026-12-08",
-  "headline": "kev",
-  "headlineId": "CVE-2026-145693"
+  "date": "2026-12-09",
+  "headline": "cve",
+  "headlineId": "CVE-2026-149137"
  }
 }

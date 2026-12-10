@@ -1458,7 +1458,7 @@
   "status.digitalocean.com": {
    "coverage_from": "2026-04-28T13:45:20Z",
    "description": "All Systems Operational",
-   "incident": "",
+   "incident": "AMS3 Network Connectivity",
    "incidents": {
     "1t16vfgq3zpx": {
      "end": "2026-09-09T12:25:52Z",
@@ -1467,6 +1467,14 @@
      "name": "Power Degradation impacting GPU Performance in ATL1",
      "start": "2026-09-09T10:47:40Z",
      "status": "resolved"
+    },
+    "35b72d67n9qw": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/yzqznjf8kv5b",
+     "name": "AMS3 Network Connectivity",
+     "start": "2026-12-10T09:21:41Z",
+     "status": "monitoring"
     },
     "4qwm6pzlx1z3": {
      "end": "2026-08-25T19:04:33Z",
@@ -2969,6 +2977,14 @@
      "name": "Elevated errors with ChatGPT conversations",
      "start": "2026-12-08T07:00:16Z",
      "status": "resolved"
+    },
+    "01M9FMQASSJSZ0Q3SJ4NW2ZMPN": {
+     "end": "2026-12-10T10:40:41Z",
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
+     "name": "Elevated errors with ChatGPT web and Codex Web",
+     "start": "2026-12-10T09:32:04Z",
+     "status": "resolved"
     }
    },
    "indicator": "none",
@@ -2987,7 +3003,7 @@
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
    "description": "Partially Degraded Service",
-   "incident": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+   "incident": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -3478,12 +3494,12 @@
      "status": "resolved"
     },
     "qk87c6g0q94f": {
-     "end": null,
+     "end": "2026-12-10T07:54:50Z",
      "impact": "minor",
      "link": "https://stspg.io/dcdbh3ms7rfc",
      "name": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
      "start": "2026-12-09T21:31:14Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "rbz47jx96k44": {
      "end": "2026-11-04T01:10:18Z",
@@ -3580,6 +3596,14 @@
      "name": "Service Degradation Affecting Zoom Phone Inbound Calls for Subset of Jio subscribers in India",
      "start": "2026-11-25T07:31:08Z",
      "status": "resolved"
+    },
+    "xd6vg7qtykrf": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/qt9645svhttv",
+     "name": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
+     "start": "2026-12-10T10:40:41Z",
+     "status": "investigating"
     },
     "xfcfwmvq698k": {
      "end": "2026-09-23T02:16:38Z",

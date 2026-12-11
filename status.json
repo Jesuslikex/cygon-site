@@ -679,6 +679,16 @@
    "name": "Zoom",
    "t": "2026-12-09T22:38:38Z",
    "to": "minor"
+  },
+  {
+   "desc": "All Systems Operational",
+   "from": "minor",
+   "host": "status.zoom.us",
+   "incident": "",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-11T04:00:04Z",
+   "to": "none"
   }
  ],
  "hosts": {
@@ -1458,7 +1468,7 @@
   "status.digitalocean.com": {
    "coverage_from": "2026-04-28T13:45:20Z",
    "description": "All Systems Operational",
-   "incident": "AMS3 Network Connectivity",
+   "incident": "",
    "incidents": {
     "1t16vfgq3zpx": {
      "end": "2026-09-09T12:25:52Z",
@@ -1469,12 +1479,12 @@
      "status": "resolved"
     },
     "35b72d67n9qw": {
-     "end": null,
+     "end": "2026-12-10T15:57:16Z",
      "impact": "minor",
      "link": "https://stspg.io/yzqznjf8kv5b",
      "name": "AMS3 Network Connectivity",
      "start": "2026-12-10T09:21:41Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "4qwm6pzlx1z3": {
      "end": "2026-08-25T19:04:33Z",
@@ -3002,8 +3012,8 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "Partially Degraded Service",
-   "incident": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
+   "description": "All Systems Operational",
+   "incident": "",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -3598,12 +3608,12 @@
      "status": "resolved"
     },
     "xd6vg7qtykrf": {
-     "end": null,
+     "end": "2026-12-10T15:23:37Z",
      "impact": "minor",
      "link": "https://stspg.io/qt9645svhttv",
      "name": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
      "start": "2026-12-10T10:40:41Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "xfcfwmvq698k": {
      "end": "2026-09-23T02:16:38Z",
@@ -3662,9 +3672,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "minor",
+   "indicator": "none",
    "name": "Zoom",
-   "since": "2026-12-09T22:38:38Z"
+   "since": "2026-12-11T04:00:04Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
@@ -4335,12 +4345,28 @@
      "start": "2026-11-25T20:08:42Z",
      "status": "resolved"
     },
+    "elh0a0nqx1s3": {
+     "end": "2026-12-10T21:06:30Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3",
+     "name": "Delayed Domain Registration",
+     "start": "2026-12-10T19:39:36Z",
+     "status": "resolved"
+    },
     "f33c51cw0ojd": {
      "end": "2026-11-19T03:19:28Z",
      "impact": "minor",
      "link": "https://www.cloudflarestatus.com/incidents/f33c51cw0ojd",
      "name": "Degraded connectivity between Europe and Asia Pacific",
      "start": "2026-11-18T22:26:41Z",
+     "status": "resolved"
+    },
+    "fcxza02y1yhq": {
+     "end": "2026-12-11T01:06:19Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
+     "name": "Increased HTTP Errors in a few locations in the Middle East and Africa",
+     "start": "2026-12-10T14:57:27Z",
      "status": "resolved"
     },
     "filussqshtfq": {
@@ -4783,6 +4809,14 @@
      "start": "2026-11-23T02:34:56Z",
      "status": "resolved"
     },
+    "q0xt1rlnok88": {
+     "end": "2026-12-09T21:20:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/q0xt1rlnok88",
+     "name": "Temporary disruption in logpush delivery",
+     "start": "2026-12-10T17:22:31Z",
+     "status": "resolved"
+    },
     "qlgdup1n0ge7": {
      "end": "2026-10-20T20:16:54Z",
      "impact": "minor",
@@ -5039,6 +5073,14 @@
      "start": "2026-11-07T05:34:24Z",
      "status": "resolved"
     },
+    "xgmf2gi54roi": {
+     "end": "2026-12-10T16:33:45Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
+     "name": "SSL Certificate Provisioning Delays",
+     "start": "2026-12-10T11:53:04Z",
+     "status": "resolved"
+    },
     "xiqj67vl5pqm": {
      "end": "2026-11-26T18:17:04Z",
      "impact": "major",
@@ -5113,6 +5155,14 @@
    "description": "All Systems Operational",
    "incident": "",
    "incidents": {
+    "07jlls0lbzmr": {
+     "end": "2026-12-10T17:32:26Z",
+     "impact": "critical",
+     "link": "https://stspg.io/63dlnl09zxzw",
+     "name": "Disruption with some GitHub services",
+     "start": "2026-12-10T17:16:56Z",
+     "status": "resolved"
+    },
     "0fj57jwq889s": {
      "end": "2026-11-29T03:48:17Z",
      "impact": "minor",
@@ -5327,6 +5377,14 @@
      "link": "https://stspg.io/flldq0dn2wdz",
      "name": "Incident with Actions, Pull Requests and Issues",
      "start": "2026-10-12T12:21:47Z",
+     "status": "resolved"
+    },
+    "b88q5hs9vljn": {
+     "end": "2026-12-10T16:00:00Z",
+     "impact": "none",
+     "link": "https://stspg.io/hq5y3z9g58bs",
+     "name": "Incident with Multiple GitHub Services",
+     "start": "2026-12-10T16:00:00Z",
      "status": "resolved"
     },
     "bk7zgdcq7s9t": {
@@ -5711,6 +5769,14 @@
      "link": "https://stspg.io/18blsgwnbyy6",
      "name": "Incident with Pull Requests, Git Operations and Issues",
      "start": "2026-11-04T09:49:55Z",
+     "status": "resolved"
+    },
+    "t1q0vzcsl87y": {
+     "end": "2026-12-10T19:00:35Z",
+     "impact": "minor",
+     "link": "https://stspg.io/1c77lncpsvrs",
+     "name": "Incident with Copilot",
+     "start": "2026-12-10T18:01:50Z",
      "status": "resolved"
     },
     "t89g2q1800fr": {

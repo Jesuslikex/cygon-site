@@ -866,7 +866,7 @@
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
    "description": "All Systems Operational",
-   "incident": "Bank Payments Unavailable - INR (India)",
+   "incident": "Degraded Performance - Wire Transfers and Direct Deposit",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -880,7 +880,7 @@
      "end": null,
      "impact": "none",
      "link": "https://stspg.io/4bfdft1bd8kn",
-     "name": "Bank Payments Unavailable - INR (India)",
+     "name": "INR withdrawals are now available",
      "start": "2026-11-09T11:07:44Z",
      "status": "identified"
     },
@@ -939,6 +939,14 @@
      "name": "Delayed Sends - TON Network",
      "start": "2026-10-16T05:29:37Z",
      "status": "resolved"
+    },
+    "4m59m1rw4pgh": {
+     "end": null,
+     "impact": "none",
+     "link": "https://stspg.io/62pxgrjz7zm5",
+     "name": "Degraded Performance - Wire Transfers and Direct Deposit",
+     "start": "2026-12-11T15:53:06Z",
+     "status": "investigating"
     },
     "4ztg89fsdw4s": {
      "end": "2026-11-03T02:27:15Z",
@@ -1589,14 +1597,6 @@
      "name": "Managed Kubernetes Worker Node Connectivity",
      "start": "2026-12-03T13:03:34Z",
      "status": "resolved"
-    },
-    "y3kn2w2qf5s4": {
-     "end": "2026-08-13T14:59:44Z",
-     "impact": "none",
-     "link": "https://stspg.io/yldnj7859gcp",
-     "name": "Volume Attach/Detach events in FRA1",
-     "start": "2026-08-13T14:59:44Z",
-     "status": "resolved"
     }
    },
    "indicator": "none",
@@ -1696,7 +1696,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "US Dollar (USD) - Domestic Funding Delays via Customers Bank",
+   "incident": "USD RTP withdrawals via Plaid - Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -1777,6 +1777,14 @@
      "name": "Juno (JUNO) Funding Delays",
      "start": "2026-10-07T07:28:14Z",
      "status": "resolved"
+    },
+    "20sfzqw959x3": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/bl3flhp11t70",
+     "name": "USD RTP withdrawals via Plaid - Funding Delays",
+     "start": "2026-12-11T19:14:30Z",
+     "status": "identified"
     },
     "228c28mxv816": {
      "end": "2026-10-29T00:53:54Z",
@@ -1906,6 +1914,14 @@
      "start": "2026-11-03T20:39:20Z",
      "status": "resolved"
     },
+    "6t5cx3nxl50d": {
+     "end": "2026-12-11T10:17:17Z",
+     "impact": "minor",
+     "link": "https://stspg.io/lr065br2nrqw",
+     "name": "Solana (SOL) Funding Delays",
+     "start": "2026-12-11T08:08:16Z",
+     "status": "resolved"
+    },
     "6yrrplqc5yv0": {
      "end": "2026-11-20T20:57:27Z",
      "impact": "minor",
@@ -1954,6 +1970,14 @@
      "start": "2026-11-14T11:08:00Z",
      "status": "resolved"
     },
+    "9f37pvh24vgy": {
+     "end": "2026-12-11T13:54:32Z",
+     "impact": "minor",
+     "link": "https://stspg.io/4k9lb618vhzd",
+     "name": "Kraken Custody - Withdrawal and Deposit Processing Issues",
+     "start": "2026-12-11T11:44:36Z",
+     "status": "resolved"
+    },
     "9fryrj2dy1nk": {
      "end": "2026-10-16T15:31:59Z",
      "impact": "minor",
@@ -1963,12 +1987,12 @@
      "status": "resolved"
     },
     "9hgfk32gmvcx": {
-     "end": null,
+     "end": "2026-12-11T14:14:19Z",
      "impact": "minor",
      "link": "https://stspg.io/5xs7t35gs3f7",
      "name": "US Dollar (USD) - Domestic Funding Delays via Customers Bank",
      "start": "2026-12-09T18:03:01Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "9mys861w4snj": {
      "end": "2026-11-11T17:05:50Z",
@@ -2090,6 +2114,14 @@
      "start": "2026-10-29T22:20:21Z",
      "status": "resolved"
     },
+    "drhskzq6t7nb": {
+     "end": "2026-12-11T17:20:04Z",
+     "impact": "minor",
+     "link": "https://stspg.io/v32r6zvwfbgy",
+     "name": "BRL PIX Deposit Issues",
+     "start": "2026-12-11T17:01:02Z",
+     "status": "resolved"
+    },
     "ds8pvmsypltz": {
      "end": "2026-12-02T12:19:23Z",
      "impact": "minor",
@@ -2169,6 +2201,14 @@
      "name": "MultiversX (EGLD) Funding and Trading Paused",
      "start": "2026-09-16T13:58:11Z",
      "status": "resolved"
+    },
+    "k2gh1rvx4jfk": {
+     "end": null,
+     "impact": "none",
+     "link": "https://stspg.io/5ybzbw89fqwr",
+     "name": "USD Wire Funding - Cross River Bank Account Setup Issues",
+     "start": "2026-12-11T09:52:03Z",
+     "status": "investigating"
     },
     "k4nsdzmry0q7": {
      "end": "2026-11-24T02:40:21Z",
@@ -2352,6 +2392,14 @@
      "link": "https://stspg.io/gqw9qrbwy6gy",
      "name": "Polygon (POL), TRON (TRX) and Optimism (OP) Funding Delays",
      "start": "2026-10-15T09:39:50Z",
+     "status": "resolved"
+    },
+    "r4wtlv181t6w": {
+     "end": "2026-12-11T17:49:53Z",
+     "impact": "minor",
+     "link": "https://stspg.io/t7vr0h83sn5w",
+     "name": "US Dollar (USD) - Plaid Funding Delays",
+     "start": "2026-12-11T16:13:37Z",
      "status": "resolved"
     },
     "rcyhl2cts1n6": {
@@ -2994,6 +3042,22 @@
      "link": "https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
      "name": "Elevated errors with ChatGPT web and Codex Web",
      "start": "2026-12-10T09:32:04Z",
+     "status": "resolved"
+    },
+    "01M9HNXJMJS7GX6CTBV93TCCWH": {
+     "end": "2026-12-11T06:27:21Z",
+     "impact": "none",
+     "link": "https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH",
+     "name": "Elevated errors with Codex and ChatGPT conversations",
+     "start": "2026-12-11T04:31:26Z",
+     "status": "resolved"
+    },
+    "01M9JGQ2Q4W0YCBJ9Y7MK83G1A": {
+     "end": "2026-12-11T13:01:59Z",
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+     "name": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
+     "start": "2026-12-11T12:19:44Z",
      "status": "resolved"
     }
    },
@@ -4439,6 +4503,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/iysf3fasf7wn",
      "name": "Cloudflare Dashboard and Cloudflare API service issues in EU region",
      "start": "2026-11-20T18:24:29Z",
+     "status": "resolved"
+    },
+    "j1mkfnyzehvm": {
+     "end": "2026-12-11T16:30:12Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm",
+     "name": "Elevated R2 error rates in Eastern North America region",
+     "start": "2026-12-11T16:15:03Z",
      "status": "resolved"
     },
     "j25w3rpv45gs": {

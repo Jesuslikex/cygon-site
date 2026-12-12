@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-12",
+ "headline": "cve",
+ "headlineId": "CVE-2026-102348",
+ "text": "CYGON Threat of the Day · Dec 12\n\n🧨 Fresh CVE: pdovhomilja nextcrm-app CVE-2026-102348, CVSS 9.1\n\n🌍 Most flagged IPs today: United States (40,755)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 211,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-147577",
+   "what": "Fortinet FortiAnalyzer and FortiManager",
+   "flaw": "Improper Authentication",
+   "added": "2026-12-10",
+   "age": 2,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-102348",
+   "what": "pdovhomilja nextcrm-app",
+   "score": 9.1,
+   "sev": "CRITICAL",
+   "desc": "NextCRM is open-source customer relationship management (CRM) software. Prior to 0.18.0, the /api/invoice/rossum/get-rossum-embedded-url POST endpoint insufficiently validates the "
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 40755,
+   "total": 153887,
+   "pct": 26
+  },
+  "outage": {
+   "svc": "Kraken",
+   "name": "USD RTP withdrawals via Plaid - Funding Delays",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-12-12T00:24Z",
+ "prev": null
+}

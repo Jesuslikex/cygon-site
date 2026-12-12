@@ -689,6 +689,16 @@
    "name": "Zoom",
    "t": "2026-12-11T04:00:04Z",
    "to": "none"
+  },
+  {
+   "desc": "Service Under Maintenance",
+   "from": "none",
+   "host": "status.zoom.us",
+   "incident": "",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-12T10:44:02Z",
+   "to": "maintenance"
   }
  ],
  "hosts": {
@@ -833,14 +843,6 @@
      "start": "2026-08-31T22:54:05Z",
      "status": "resolved"
     },
-    "xtbm1jcfkbcs": {
-     "end": "2026-08-14T06:24:04Z",
-     "impact": "major",
-     "link": "https://stspg.io/kg7n5686hk7n",
-     "name": "Issue with establishing a call",
-     "start": "2026-08-14T06:09:38Z",
-     "status": "resolved"
-    },
     "yb8bzhp6nd87": {
      "end": "2026-10-01T20:52:47Z",
      "impact": "minor",
@@ -866,7 +868,7 @@
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
    "description": "All Systems Operational",
-   "incident": "Degraded Performance - Wire Transfers and Direct Deposit",
+   "incident": "INR withdrawals are now available",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -941,12 +943,12 @@
      "status": "resolved"
     },
     "4m59m1rw4pgh": {
-     "end": null,
+     "end": "2026-12-12T03:14:19Z",
      "impact": "none",
      "link": "https://stspg.io/62pxgrjz7zm5",
      "name": "Degraded Performance - Wire Transfers and Direct Deposit",
      "start": "2026-12-11T15:53:06Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "4ztg89fsdw4s": {
      "end": "2026-11-03T02:27:15Z",
@@ -1696,7 +1698,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "USD RTP withdrawals via Plaid - Funding Delays",
+   "incident": "USD Wire Funding - Cross River Bank Account Setup Issues",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -1779,12 +1781,12 @@
      "status": "resolved"
     },
     "20sfzqw959x3": {
-     "end": null,
+     "end": "2026-12-11T22:04:26Z",
      "impact": "minor",
      "link": "https://stspg.io/bl3flhp11t70",
      "name": "USD RTP withdrawals via Plaid - Funding Delays",
      "start": "2026-12-11T19:14:30Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "228c28mxv816": {
      "end": "2026-10-29T00:53:54Z",
@@ -3076,7 +3078,7 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "All Systems Operational",
+   "description": "Service Under Maintenance",
    "incident": "",
    "incidents": {
     "0hgqwjz0lzwf": {
@@ -3719,6 +3721,14 @@
      "start": "2026-09-03T11:15:59Z",
      "status": "resolved"
     },
+    "yrmsrrbg9153": {
+     "end": "2026-12-12T01:01:42Z",
+     "impact": "minor",
+     "link": "https://stspg.io/msv0jnr2p56g",
+     "name": "Service Degradation Affecting Zoom Clinical Notes in United States",
+     "start": "2026-12-12T00:01:00Z",
+     "status": "resolved"
+    },
     "ytbj8471t5mg": {
      "end": "2026-09-16T04:35:49Z",
      "impact": "minor",
@@ -3736,9 +3746,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "none",
+   "indicator": "maintenance",
    "name": "Zoom",
-   "since": "2026-12-11T04:00:04Z"
+   "since": "2026-12-12T10:44:02Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",

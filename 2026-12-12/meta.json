@@ -1,39 +1,39 @@
 {
  "date": "2026-12-12",
- "headline": "cve",
- "headlineId": "CVE-2026-102348",
- "text": "CYGON Threat of the Day · Dec 12\n\n🧨 Fresh CVE: pdovhomilja nextcrm-app CVE-2026-102348, CVSS 9.1\n\n🌍 Most flagged IPs today: United States (40,755)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 211,
+ "headline": "kev",
+ "headlineId": "CVE-2026-140097",
+ "text": "CYGON Threat of the Day · Dec 12\n\n🔴 Exploited in the wild: Vite Vite CVE-2026-140097 (CISA KEV)\n\n🌍 Most flagged IPs today: United States (40,843)\n🧨 Fresh CVE: NASA Core Flight System CVE-2026-150454, CVSS 10\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 273,
  "facts": {
   "kev": {
-   "id": "CVE-2026-147577",
-   "what": "Fortinet FortiAnalyzer and FortiManager",
-   "flaw": "Improper Authentication",
-   "added": "2026-12-10",
-   "age": 2,
+   "id": "CVE-2026-140097",
+   "what": "Vite Vite",
+   "flaw": "Improper Encoding or Escaping of Output",
+   "added": "2026-12-11",
+   "age": 1,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-102348",
-   "what": "pdovhomilja nextcrm-app",
-   "score": 9.1,
+   "id": "CVE-2026-150454",
+   "what": "NASA Core Flight System",
+   "score": 10,
    "sev": "CRITICAL",
-   "desc": "NextCRM is open-source customer relationship management (CRM) software. Prior to 0.18.0, the /api/invoice/rossum/get-rossum-embedded-url POST endpoint insufficiently validates the "
+   "desc": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 40755,
-   "total": 153887,
+   "n": 40843,
+   "total": 154717,
    "pct": 26
   },
   "outage": {
-   "svc": "Kraken",
-   "name": "USD RTP withdrawals via Plaid - Funding Delays",
+   "svc": "Zoom",
+   "name": "Service Degradation Affecting Zoom Clinical Notes in United States",
    "impact": "minor",
-   "ongoing": true
+   "ongoing": false
   }
  },
- "snapshot": "2026-12-12T00:24Z",
+ "snapshot": "2026-12-12T23:01Z",
  "prev": null
 }

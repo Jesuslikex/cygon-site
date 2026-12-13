@@ -699,6 +699,16 @@
    "name": "Zoom",
    "t": "2026-12-12T10:44:02Z",
    "to": "maintenance"
+  },
+  {
+   "desc": "All Systems Operational",
+   "from": "maintenance",
+   "host": "status.zoom.us",
+   "incident": "",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-13T02:21:39Z",
+   "to": "none"
   }
  ],
  "hosts": {
@@ -1028,6 +1038,14 @@
      "link": "https://stspg.io/49dww3fgvndz",
      "name": "Delayed Sends/ Receives - Axelar (AXL)",
      "start": "2026-11-30T14:37:02Z",
+     "status": "resolved"
+    },
+    "b3stsy4l09hj": {
+     "end": "2026-12-12T19:58:36Z",
+     "impact": "minor",
+     "link": "https://stspg.io/w3ydsc8pc73q",
+     "name": "Degraded Performance - Global Derivatives Spot Trading",
+     "start": "2026-12-12T19:50:15Z",
      "status": "resolved"
     },
     "cdv950j6v7vg": {
@@ -1724,6 +1742,14 @@
      "start": "2026-10-12T10:10:35Z",
      "status": "resolved"
     },
+    "0wjcd7f64t29": {
+     "end": "2026-12-12T23:45:55Z",
+     "impact": "minor",
+     "link": "https://stspg.io/jj3851r2j6mf",
+     "name": "BRL PIX Funding Issues",
+     "start": "2026-12-12T21:10:53Z",
+     "status": "resolved"
+    },
     "17msc5qh8nz7": {
      "end": "2026-10-06T21:43:27Z",
      "impact": "minor",
@@ -2206,7 +2232,7 @@
     },
     "k2gh1rvx4jfk": {
      "end": null,
-     "impact": "none",
+     "impact": "minor",
      "link": "https://stspg.io/5ybzbw89fqwr",
      "name": "USD Wire Funding - Cross River Bank Account Setup Issues",
      "start": "2026-12-11T09:52:03Z",
@@ -3078,7 +3104,7 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "Service Under Maintenance",
+   "description": "All Systems Operational",
    "incident": "",
    "incidents": {
     "0hgqwjz0lzwf": {
@@ -3746,9 +3772,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "maintenance",
+   "indicator": "none",
    "name": "Zoom",
-   "since": "2026-12-12T10:44:02Z"
+   "since": "2026-12-13T02:21:39Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
@@ -6215,14 +6241,6 @@
      "link": "https://stspg.io/2szns4x5lfs2",
      "name": "Elevated errors for Workflow streams",
      "start": "2026-08-18T23:00:00Z",
-     "status": "resolved"
-    },
-    "ysczd6rxyl7z": {
-     "end": "2026-08-14T13:08:12Z",
-     "impact": "none",
-     "link": "https://stspg.io/s34qc7lrx9db",
-     "name": "Dynamic API routes returned 404 errors for some deployments",
-     "start": "2026-08-14T13:08:12Z",
      "status": "resolved"
     },
     "yy1sm6x5l83q": {

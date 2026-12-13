@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-13",
+ "headline": "country",
+ "headlineId": "US",
+ "text": "CYGON Threat of the Day · Dec 13\n\n🌍 Most flagged IPs today: United States (40,631)\n\n🔴 Exploited in the wild: Vite Vite CVE-2026-140097 (CISA KEV)\n🧨 Fresh CVE: samanhappy MCPHub CVE-2026-150769, CVSS 6.9\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 268,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-140097",
+   "what": "Vite Vite",
+   "flaw": "Improper Encoding or Escaping of Output",
+   "added": "2026-12-11",
+   "age": 2,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-150769",
+   "what": "samanhappy MCPHub",
+   "score": 6.9,
+   "sev": "MEDIUM",
+   "desc": "A vulnerability was identified in samanhappy MCPHub up to 1.3.1. Impacted is the function resolveBetterAuthUser of the file src/services/betterAuthSession.ts of the component Bette"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 40631,
+   "total": 154957,
+   "pct": 26
+  },
+  "outage": {
+   "svc": "Kraken",
+   "name": "Conflux network deposits and withdrawals temporarily suspended",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-12-13T22:45Z",
+ "prev": null
+}

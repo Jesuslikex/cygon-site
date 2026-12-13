@@ -1626,8 +1626,16 @@
   "status.dropbox.com": {
    "coverage_from": "2024-04-29T03:30:08Z",
    "description": "All Systems Operational",
-   "incident": "",
+   "incident": "Dropbox is not working as expected for some users as part of Microsoft365 integration.",
    "incidents": {
+    "5jbmc5yvbknq": {
+     "end": null,
+     "impact": "none",
+     "link": "https://stspg.io/c53gqz3zvbg8",
+     "name": "Dropbox is not working as expected for some users as part of Microsoft365 integration.",
+     "start": "2026-12-13T09:17:27Z",
+     "status": "identified"
+    },
     "9fjv6x2hhk1t": {
      "end": "2026-12-08T19:05:09Z",
      "impact": "minor",
@@ -1716,7 +1724,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "USD Wire Funding - Cross River Bank Account Setup Issues",
+   "incident": "Conflux network deposits and withdrawals temporarily suspended",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -1861,6 +1869,14 @@
      "name": "ApeCoin (APE) Deposits Temporarily Disabled",
      "start": "2026-12-02T19:52:02Z",
      "status": "resolved"
+    },
+    "46ywnp4164hk": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/5by6mpjxsslr",
+     "name": "Conflux network deposits and withdrawals temporarily suspended",
+     "start": "2026-12-13T07:56:22Z",
+     "status": "identified"
     },
     "4lbckyv2xbnd": {
      "end": "2026-12-08T21:22:22Z",
@@ -3891,6 +3907,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/1x0tbxpmmttu",
      "name": "Changes made to Workers may be delayed or disrupted",
      "start": "2026-11-09T16:15:26Z",
+     "status": "resolved"
+    },
+    "21nr44vfl9we": {
+     "end": "2026-12-13T11:00:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/21nr44vfl9we",
+     "name": "Network Performance Issues in Paris, France",
+     "start": "2026-12-13T11:16:20Z",
      "status": "resolved"
     },
     "21vwp89eiyjx": {

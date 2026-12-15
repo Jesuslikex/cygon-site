@@ -729,6 +729,16 @@
    "name": "Zoom",
    "t": "2026-12-14T06:35:44Z",
    "to": "minor"
+  },
+  {
+   "desc": "All Systems Operational",
+   "from": "minor",
+   "host": "status.zoom.us",
+   "incident": "",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-15T02:41:36Z",
+   "to": "none"
   }
  ],
  "hosts": {
@@ -1484,6 +1494,14 @@
      "start": "2026-10-02T23:40:34Z",
      "status": "resolved"
     },
+    "xs8hs31w8674": {
+     "end": "2026-12-14T20:52:49Z",
+     "impact": "none",
+     "link": "https://stspg.io/pmjk43y9jdzq",
+     "name": "Coinbase Support and Help Center",
+     "start": "2026-12-14T20:14:18Z",
+     "status": "resolved"
+    },
     "xv69b0bl1ppn": {
      "end": "2026-09-22T20:33:43Z",
      "impact": "minor",
@@ -1646,15 +1664,15 @@
   "status.dropbox.com": {
    "coverage_from": "2024-04-29T03:30:08Z",
    "description": "All Systems Operational",
-   "incident": "Dropbox is not working as expected for some users as part of Microsoft365 integration.",
+   "incident": "",
    "incidents": {
     "5jbmc5yvbknq": {
-     "end": null,
+     "end": "2026-12-14T06:36:49Z",
      "impact": "none",
      "link": "https://stspg.io/c53gqz3zvbg8",
      "name": "Dropbox is not working as expected for some users as part of Microsoft365 integration.",
      "start": "2026-12-13T09:17:27Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "9fjv6x2hhk1t": {
      "end": "2026-12-08T19:05:09Z",
@@ -2267,12 +2285,12 @@
      "status": "resolved"
     },
     "k2gh1rvx4jfk": {
-     "end": null,
+     "end": "2026-12-14T14:15:03Z",
      "impact": "minor",
      "link": "https://stspg.io/5ybzbw89fqwr",
      "name": "USD Wire Funding - Cross River Bank Account Setup Issues",
      "start": "2026-12-11T09:52:03Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "k4nsdzmry0q7": {
      "end": "2026-11-24T02:40:21Z",
@@ -2304,6 +2322,14 @@
      "link": "https://stspg.io/gtqvkp4mdyvy",
      "name": "Deposit and Withdrawal Delays on Multiple Networks",
      "start": "2026-11-05T10:19:42Z",
+     "status": "resolved"
+    },
+    "lrltj1mrby72": {
+     "end": "2026-12-14T19:28:14Z",
+     "impact": "minor",
+     "link": "https://stspg.io/kwcs78vj21z5",
+     "name": "Solana (SOL) Funding Delays",
+     "start": "2026-12-14T07:43:09Z",
      "status": "resolved"
     },
     "ltqk3bv2r649": {
@@ -2488,7 +2514,7 @@
      "link": "https://stspg.io/5vl1rb3vsqph",
      "name": "Peaq - (PEAQ) Funding Delays",
      "start": "2026-12-14T03:51:52Z",
-     "status": "investigating"
+     "status": "monitoring"
     },
     "rmg5hs95fhbj": {
      "end": "2026-10-13T16:26:08Z",
@@ -2650,7 +2676,7 @@
   "status.openai.com": {
    "coverage_from": "2026-10-09T17:23:18Z",
    "description": "Partial System Degradation",
-   "incident": "Elevated error rates in ChatGPT, Codex",
+   "incident": "Delays opening and sharing files in ChatGPT",
    "incidents": {
     "01M4GV1M2A3K38T73JCVCD9G0R": {
      "end": "2026-10-12T16:02:47Z",
@@ -3133,12 +3159,36 @@
      "status": "resolved"
     },
     "01M9RNR3B60NGC52DM88NQ673R": {
-     "end": null,
+     "end": "2026-12-14T17:27:34Z",
      "impact": "minor",
      "link": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R",
      "name": "Elevated error rates in ChatGPT, Codex",
      "start": "2026-12-13T21:43:07Z",
+     "status": "resolved"
+    },
+    "01M9VARJQ2DT0ARA9MM5PCSP4H": {
+     "end": "2026-12-14T22:09:51Z",
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M9VARJQ2DT0ARA9MM5PCSP4H",
+     "name": "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
+     "start": "2026-12-14T22:28:52Z",
+     "status": "resolved"
+    },
+    "01M9VE1PE09RNXST33PT0ZTXPT": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT",
+     "name": "Delays opening and sharing files in ChatGPT",
+     "start": "2026-12-14T23:26:17Z",
      "status": "monitoring"
+    },
+    "01M9VJT5YX934SDTK57YZT3N62": {
+     "end": "2026-12-15T01:43:59Z",
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M9VJT5YX934SDTK57YZT3N62",
+     "name": "Elevated error rates across ChatGPT, Codex",
+     "start": "2026-12-15T00:49:33Z",
+     "status": "resolved"
     }
    },
    "indicator": "minor",
@@ -3156,8 +3206,8 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "Partially Degraded Service",
-   "incident": "Partial Outage Affecting WhatsApp Integration",
+   "description": "All Systems Operational",
+   "incident": "",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -3181,6 +3231,14 @@
      "link": "https://stspg.io/j6b9zqzcrk5m",
      "name": "Service degradation affecting Zoom Meeting summary, and Phone call summary in the US region.",
      "start": "2026-09-10T18:22:50Z",
+     "status": "resolved"
+    },
+    "19x7tlf7cnb8": {
+     "end": "2026-12-14T12:33:34Z",
+     "impact": "minor",
+     "link": "https://stspg.io/1r2s3401c8z8",
+     "name": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region",
+     "start": "2026-12-14T10:14:51Z",
      "status": "resolved"
     },
     "1f92zl019hrl": {
@@ -3383,6 +3441,14 @@
      "start": "2026-10-19T00:14:34Z",
      "status": "resolved"
     },
+    "98k7b83w28w0": {
+     "end": "2026-12-15T01:51:56Z",
+     "impact": "minor",
+     "link": "https://stspg.io/zsvtzkmr1575",
+     "name": "Service Degradation Affecting Zoom billing & payments pages.",
+     "start": "2026-12-14T10:39:26Z",
+     "status": "resolved"
+    },
     "9ngjwvlryh3r": {
      "end": "2026-12-05T03:01:38Z",
      "impact": "none",
@@ -3477,6 +3543,14 @@
      "link": "https://stspg.io/lj5xrctb9xrx",
      "name": "Service degradation affected Zoom AI Companion in US region",
      "start": "2026-10-14T17:03:18Z",
+     "status": "resolved"
+    },
+    "fjsk0ncpzk3j": {
+     "end": "2026-12-14T15:19:21Z",
+     "impact": "none",
+     "link": "https://stspg.io/vdm18nms43cr",
+     "name": "Subset of users may have experienced issues with Zoom Phone Voicemail and Recording",
+     "start": "2026-12-14T14:53:44Z",
      "status": "resolved"
     },
     "fypk8gvjj87k": {
@@ -3703,6 +3777,14 @@
      "start": "2026-11-15T03:36:28Z",
      "status": "resolved"
     },
+    "v3tgxdp1pfn5": {
+     "end": "2026-12-14T22:31:08Z",
+     "impact": "none",
+     "link": "https://stspg.io/0fjglwmnjg9r",
+     "name": "Service Degradation Affecting a subset of users with ZVA",
+     "start": "2026-12-14T22:21:53Z",
+     "status": "resolved"
+    },
     "vltmv6hrt53l": {
      "end": "2026-09-04T17:55:04Z",
      "impact": "none",
@@ -3712,12 +3794,12 @@
      "status": "resolved"
     },
     "vzpb23lvw7c5": {
-     "end": null,
+     "end": "2026-12-14T07:49:51Z",
      "impact": "minor",
      "link": "https://stspg.io/pwb8y3v54gsk",
      "name": "Partial Outage Affecting WhatsApp Integration",
      "start": "2026-12-14T06:10:18Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "w32cwc1kp2h9": {
      "end": "2026-11-17T08:41:21Z",
@@ -3832,9 +3914,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "minor",
+   "indicator": "none",
    "name": "Zoom",
-   "since": "2026-12-14T06:35:44Z"
+   "since": "2026-12-15T02:41:36Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
@@ -4231,6 +4313,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/7he1pmetw77p",
      "name": "Worker Deployments Delayed",
      "start": "2026-11-02T16:41:11Z",
+     "status": "resolved"
+    },
+    "7ylz2503s1lg": {
+     "end": "2026-12-14T08:50:14Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/7ylz2503s1lg",
+     "name": "Network Performance Issues in Luoyang Beijiao, China",
+     "start": "2026-12-14T08:15:41Z",
      "status": "resolved"
     },
     "804glbb3pq6t": {

@@ -739,6 +739,16 @@
    "name": "Zoom",
    "t": "2026-12-15T02:41:36Z",
    "to": "none"
+  },
+  {
+   "desc": "Partially Degraded Service",
+   "from": "none",
+   "host": "status.zoom.us",
+   "incident": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-15T22:09:57Z",
+   "to": "minor"
   }
  ],
  "hosts": {
@@ -1486,6 +1496,14 @@
      "start": "2026-11-10T00:18:34Z",
      "status": "resolved"
     },
+    "wzct5td1z5n7": {
+     "end": "2026-12-15T09:04:09Z",
+     "impact": "minor",
+     "link": "https://stspg.io/47mzgsdlh69j",
+     "name": "Degraded Performance - Direct Buys with BLIK",
+     "start": "2026-12-15T07:51:45Z",
+     "status": "resolved"
+    },
     "xkxjrqfw5vcn": {
      "end": "2026-10-03T00:09:55Z",
      "impact": "none",
@@ -1762,7 +1780,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Peaq - (PEAQ) Funding Delays",
+   "incident": "Hivemapper (HONEY) Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -1909,12 +1927,12 @@
      "status": "resolved"
     },
     "46ywnp4164hk": {
-     "end": null,
+     "end": "2026-12-15T10:24:57Z",
      "impact": "minor",
      "link": "https://stspg.io/5by6mpjxsslr",
      "name": "Conflux network deposits and withdrawals temporarily suspended",
      "start": "2026-12-13T07:56:22Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "4lbckyv2xbnd": {
      "end": "2026-12-08T21:22:22Z",
@@ -2509,12 +2527,12 @@
      "status": "resolved"
     },
     "rkt7dk4vhhhb": {
-     "end": null,
+     "end": "2026-12-15T13:09:09Z",
      "impact": "minor",
      "link": "https://stspg.io/5vl1rb3vsqph",
      "name": "Peaq - (PEAQ) Funding Delays",
      "start": "2026-12-14T03:51:52Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "rmg5hs95fhbj": {
      "end": "2026-10-13T16:26:08Z",
@@ -2676,7 +2694,7 @@
   "status.openai.com": {
    "coverage_from": "2026-10-09T17:23:18Z",
    "description": "Partial System Degradation",
-   "incident": "Delays opening and sharing files in ChatGPT",
+   "incident": "Some private plugin skills may not load in ChatGPT",
    "incidents": {
     "01M4GV1M2A3K38T73JCVCD9G0R": {
      "end": "2026-10-12T16:02:47Z",
@@ -3189,6 +3207,22 @@
      "name": "Elevated error rates across ChatGPT, Codex",
      "start": "2026-12-15T00:49:33Z",
      "status": "resolved"
+    },
+    "01M9WHGEF3X6GW7EP189WBZ7A3": {
+     "end": "2026-12-15T13:48:25Z",
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3",
+     "name": "Elevated errors with Responses API background mode",
+     "start": "2026-12-15T09:46:00Z",
+     "status": "resolved"
+    },
+    "01M9XP3AVEKE64AMNNWTR9T4TC": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC",
+     "name": "Some private plugin skills may not load in ChatGPT",
+     "start": "2026-12-15T20:25:28Z",
+     "status": "identified"
     }
    },
    "indicator": "minor",
@@ -3206,8 +3240,8 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "All Systems Operational",
-   "incident": "",
+   "description": "Partially Degraded Service",
+   "incident": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -3312,6 +3346,14 @@
      "name": "Service Degradation Affecting A Subset of Users with ZoomMate",
      "start": "2026-12-09T18:34:39Z",
      "status": "resolved"
+    },
+    "4pdgpnr84hfs": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/4tpr1q19vhv8",
+     "name": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+     "start": "2026-12-15T17:48:05Z",
+     "status": "identified"
     },
     "5bxhmvy9byj5": {
      "end": "2026-10-12T11:20:51Z",
@@ -3914,14 +3956,14 @@
      "status": "resolved"
     }
    },
-   "indicator": "none",
+   "indicator": "minor",
    "name": "Zoom",
-   "since": "2026-12-15T02:41:36Z"
+   "since": "2026-12-15T22:09:57Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
+   "incident": "AI Gateway Meta models returning 503 errors",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -5003,6 +5045,14 @@
      "start": "2026-12-03T18:25:29Z",
      "status": "resolved"
     },
+    "opouehn312z5": {
+     "end": "2026-12-15T18:47:31Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/opouehn312z5",
+     "name": "Cloudflare Workers API Error",
+     "start": "2026-12-15T18:34:23Z",
+     "status": "resolved"
+    },
     "oy8gxjb38yse": {
      "end": "2026-11-06T09:05:19Z",
      "impact": "minor",
@@ -5258,6 +5308,14 @@
      "name": "Access Configuration Update Delays",
      "start": "2026-12-08T17:20:54Z",
      "status": "resolved"
+    },
+    "v7x1svm4k0n6": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6",
+     "name": "AI Gateway Meta models returning 503 errors",
+     "start": "2026-12-15T16:23:22Z",
+     "status": "investigating"
     },
     "v967mz6rrcxw": {
      "end": "2026-10-23T00:09:09Z",
@@ -6313,6 +6371,14 @@
      "start": "2026-09-16T03:21:00Z",
      "status": "resolved"
     },
+    "k7gbhq72cbbr": {
+     "end": "2026-12-15T19:30:15Z",
+     "impact": "major",
+     "link": "https://stspg.io/zmk08z76blrl",
+     "name": "Errors sending notifications",
+     "start": "2026-12-15T17:20:04Z",
+     "status": "resolved"
+    },
     "l0msz49j1f81": {
      "end": "2026-11-24T13:00:00Z",
      "impact": "major",
@@ -6327,14 +6393,6 @@
      "link": "https://stspg.io/zbs4ktd26fb0",
      "name": "Elevated error rate on Connect and Passport",
      "start": "2026-09-10T17:42:15Z",
-     "status": "resolved"
-    },
-    "nxvrk1jk0zyb": {
-     "end": "2026-08-17T21:25:26Z",
-     "impact": "minor",
-     "link": "https://stspg.io/sqztsdm8bq4d",
-     "name": "Partial disruption of Observability, Analytics, Firewall, Usage, and Login in Dashboard",
-     "start": "2026-08-17T14:30:28Z",
      "status": "resolved"
     },
     "qmwv4z7cdkq8": {

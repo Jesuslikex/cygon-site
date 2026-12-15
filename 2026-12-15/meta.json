@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-15",
+ "headline": "kev",
+ "headlineId": "CVE-2026-140097",
+ "text": "CYGON Threat of the Day · Dec 15\n\n🔴 Exploited in the wild: Vite Vite CVE-2026-140097 (CISA KEV)\n\n🌍 Most flagged IPs today: United States (41,250)\n🧨 Fresh CVE: DragonHawk ARCHER S CVE-2026-127229, CVSS 8.8\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 270,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-140097",
+   "what": "Vite Vite",
+   "flaw": "Improper Encoding or Escaping of Output",
+   "added": "2026-12-11",
+   "age": 4,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-127229",
+   "what": "DragonHawk ARCHER S",
+   "score": 8.8,
+   "sev": "HIGH",
+   "desc": "The firmware update mechanism uses the standard WCH ISP protocol, which has no field for a signature or digest; its verify step only reads back data supplied by the host. The firmw"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 41250,
+   "total": 152376,
+   "pct": 27
+  },
+  "outage": {
+   "svc": "OpenAI",
+   "name": "Delays opening and sharing files in ChatGPT",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-12-15T03:29Z",
+ "prev": null
+}

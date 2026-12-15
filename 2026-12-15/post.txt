@@ -1,0 +1,9 @@
+CYGON Threat of the Day · Dec 15
+
+🔴 Exploited in the wild: Vite Vite CVE-2026-140097 (CISA KEV)
+
+🌍 Most flagged IPs today: United States (41,250)
+🧨 Fresh CVE: DragonHawk ARCHER S CVE-2026-127229, CVSS 8.8
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

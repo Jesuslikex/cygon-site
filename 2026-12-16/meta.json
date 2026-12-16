@@ -1,24 +1,24 @@
 {
  "date": "2026-12-16",
- "headline": "country",
- "headlineId": "US",
- "text": "CYGON Threat of the Day · Dec 16\n\n🌍 United States hosts the most IPs on today's blocklists: 42,366 (28% of 150,244).\n\n🔴 Exploited in the wild: Vite Vite CVE-2026-140097 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 244,
+ "headline": "kev",
+ "headlineId": "CVE-2026-142119",
+ "text": "CYGON Threat of the Day · Dec 16\n\n🔴 Exploited in the wild: ONLYOFFICE Workspace CVE-2026-142119 (CISA KEV)\n\n🌍 Most flagged IPs today: United States (42,366)\n🧨 Fresh CVE: Tenda AC6 CVE-2026-154139, CVSS 9.4\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 271,
  "facts": {
   "kev": {
-   "id": "CVE-2026-140097",
-   "what": "Vite Vite",
-   "flaw": "Improper Encoding or Escaping of Output",
-   "added": "2026-12-11",
-   "age": 5,
+   "id": "CVE-2026-142119",
+   "what": "ONLYOFFICE Workspace",
+   "flaw": "Insufficient Verification of Data Authenticity",
+   "added": "2026-12-15",
+   "age": 1,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-133408",
-   "what": "wedevs ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce",
-   "score": 8.8,
-   "sev": "HIGH",
-   "desc": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up "
+   "id": "CVE-2026-154139",
+   "what": "Tenda AC6",
+   "score": 9.4,
+   "sev": "CRITICAL",
+   "desc": "A vulnerability was identified in Tenda AC6 15.03.05.16. The impacted element is the function R7WebsSecurityHandler of the file /goform/ate of the component ATE Service. The manipu"
   },
   "country": {
    "cc": "US",
@@ -34,6 +34,6 @@
    "ongoing": false
   }
  },
- "snapshot": "2026-12-16T02:53Z",
+ "snapshot": "2026-12-16T17:53Z",
  "prev": null
 }

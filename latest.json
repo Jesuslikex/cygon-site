@@ -1,43 +1,43 @@
 {
- "date": "2026-12-15",
- "headline": "kev",
- "headlineId": "CVE-2026-140097",
- "text": "CYGON Threat of the Day · Dec 15\n\n🔴 Exploited in the wild: Vite Vite CVE-2026-140097 (CISA KEV)\n\n🌍 Most flagged IPs today: United States (41,250)\n🧨 Fresh CVE: DragonHawk ARCHER S CVE-2026-127229, CVSS 8.8\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 270,
+ "date": "2026-12-16",
+ "headline": "country",
+ "headlineId": "US",
+ "text": "CYGON Threat of the Day · Dec 16\n\n🌍 United States hosts the most IPs on today's blocklists: 42,366 (28% of 150,244).\n\n🔴 Exploited in the wild: Vite Vite CVE-2026-140097 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 244,
  "facts": {
   "kev": {
    "id": "CVE-2026-140097",
    "what": "Vite Vite",
    "flaw": "Improper Encoding or Escaping of Output",
    "added": "2026-12-11",
-   "age": 4,
+   "age": 5,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-127229",
-   "what": "DragonHawk ARCHER S",
+   "id": "CVE-2026-133408",
+   "what": "wedevs ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce",
    "score": 8.8,
    "sev": "HIGH",
-   "desc": "The firmware update mechanism uses the standard WCH ISP protocol, which has no field for a signature or digest; its verify step only reads back data supplied by the host. The firmw"
+   "desc": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up "
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 41250,
-   "total": 152376,
-   "pct": 27
+   "n": 42366,
+   "total": 150244,
+   "pct": 28
   },
   "outage": {
-   "svc": "OpenAI",
-   "name": "Delays opening and sharing files in ChatGPT",
-   "impact": "minor",
-   "ongoing": true
+   "svc": "Vercel",
+   "name": "Errors sending notifications",
+   "impact": "major",
+   "ongoing": false
   }
  },
- "snapshot": "2026-12-15T03:29Z",
+ "snapshot": "2026-12-16T02:53Z",
  "prev": {
-  "date": "2026-12-13",
-  "headline": "country",
-  "headlineId": "US"
+  "date": "2026-12-15",
+  "headline": "kev",
+  "headlineId": "CVE-2026-140097"
  }
 }

@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-16",
+ "headline": "country",
+ "headlineId": "US",
+ "text": "CYGON Threat of the Day · Dec 16\n\n🌍 United States hosts the most IPs on today's blocklists: 42,366 (28% of 150,244).\n\n🔴 Exploited in the wild: Vite Vite CVE-2026-140097 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 244,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-140097",
+   "what": "Vite Vite",
+   "flaw": "Improper Encoding or Escaping of Output",
+   "added": "2026-12-11",
+   "age": 5,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-133408",
+   "what": "wedevs ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce",
+   "score": 8.8,
+   "sev": "HIGH",
+   "desc": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up "
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 42366,
+   "total": 150244,
+   "pct": 28
+  },
+  "outage": {
+   "svc": "Vercel",
+   "name": "Errors sending notifications",
+   "impact": "major",
+   "ongoing": false
+  }
+ },
+ "snapshot": "2026-12-16T02:53Z",
+ "prev": null
+}

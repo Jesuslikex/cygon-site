@@ -1790,7 +1790,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Deposits and Withdrawals Delays",
+   "incident": "Initia (INIT) Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -2504,6 +2504,14 @@
      "start": "2026-11-17T21:13:36Z",
      "status": "resolved"
     },
+    "qzjhm995z7vd": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/1s6dkq4lkqyc",
+     "name": "Initia (INIT) Funding Delays",
+     "start": "2026-12-16T15:15:59Z",
+     "status": "investigating"
+    },
     "r2s4zf1wsdxf": {
      "end": "2026-10-15T10:28:55Z",
      "impact": "minor",
@@ -2593,12 +2601,12 @@
      "status": "resolved"
     },
     "wdx4cwtklfzf": {
-     "end": null,
+     "end": "2026-12-16T11:14:53Z",
      "impact": "minor",
      "link": "https://stspg.io/ckxgpqnn0l1v",
      "name": "Deposits and Withdrawals Delays",
      "start": "2026-12-16T03:53:44Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "wfwxn353pk62": {
      "end": "2026-11-09T22:49:01Z",
@@ -3981,7 +3989,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
+   "incident": "Elevated write errors for R2 Object Storage",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -4109,6 +4117,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/21vwp89eiyjx",
      "name": "SSL Certificate Provisioning Issue",
      "start": "2026-11-11T07:45:42Z",
+     "status": "resolved"
+    },
+    "228mnyxy3xlo": {
+     "end": "2026-12-16T18:12:19Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo",
+     "name": "Magic Transit packet loss in S\u00e3o Paulo",
+     "start": "2026-12-16T16:20:39Z",
      "status": "resolved"
     },
     "24in41ymi5yy": {
@@ -5102,6 +5118,14 @@
      "name": "Elevated Errors for R2 and Durable Objects in ENAM",
      "start": "2026-10-21T20:43:03Z",
      "status": "resolved"
+    },
+    "p99730j8ttvg": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
+     "name": "Elevated write errors for R2 Object Storage",
+     "start": "2026-12-16T18:10:34Z",
+     "status": "monitoring"
     },
     "pfvfug94jq4q": {
      "end": "2026-10-23T21:00:00Z",
@@ -6475,6 +6499,14 @@
      "link": "https://stspg.io/shj8f589lgh9",
      "name": "New container functions are failing",
      "start": "2026-08-20T17:46:33Z",
+     "status": "resolved"
+    },
+    "wgsf23nz6xl1": {
+     "end": "2026-12-16T12:07:30Z",
+     "impact": "none",
+     "link": "https://stspg.io/7qcrmfv2ctk3",
+     "name": "Increased Latency and Errors In Singapore (sin1) Region",
+     "start": "2026-12-16T11:29:38Z",
      "status": "resolved"
     },
     "xr8lx0kncx0g": {

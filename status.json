@@ -3989,7 +3989,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Elevated write errors for R2 Object Storage",
+   "incident": "Changes to Cloudflare Workers are not producing Event Subscription events",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -5120,12 +5120,12 @@
      "status": "resolved"
     },
     "p99730j8ttvg": {
-     "end": null,
+     "end": "2026-12-16T19:45:38Z",
      "impact": "minor",
      "link": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
      "name": "Elevated write errors for R2 Object Storage",
      "start": "2026-12-16T18:10:34Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "pfvfug94jq4q": {
      "end": "2026-10-23T21:00:00Z",
@@ -5799,6 +5799,14 @@
      "link": "https://stspg.io/w3rcssslq22w",
      "name": "Several services are degraded",
      "start": "2026-10-06T19:57:35Z",
+     "status": "resolved"
+    },
+    "d3qyz0m9fr1n": {
+     "end": "2026-12-16T21:48:33Z",
+     "impact": "minor",
+     "link": "https://stspg.io/hg6l0hwynzn8",
+     "name": "Disruption with some GitHub services due to Docker outage",
+     "start": "2026-12-16T21:05:45Z",
      "status": "resolved"
     },
     "d56dzxzzlw0b": {
@@ -6515,14 +6523,6 @@
      "link": "https://stspg.io/sgzd0v141vpk",
      "name": "Elevated Sandbox error rates in Paris (cdg1)",
      "start": "2026-10-06T09:12:06Z",
-     "status": "resolved"
-    },
-    "ybx6km0j1gwk": {
-     "end": "2026-08-18T23:00:00Z",
-     "impact": "none",
-     "link": "https://stspg.io/2szns4x5lfs2",
-     "name": "Elevated errors for Workflow streams",
-     "start": "2026-08-18T23:00:00Z",
      "status": "resolved"
     },
     "yy1sm6x5l83q": {

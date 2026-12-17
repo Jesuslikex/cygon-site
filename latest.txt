@@ -1,9 +1,8 @@
-CYGON Threat of the Day · Dec 16
+CYGON Threat of the Day · Dec 17
 
-🔴 Exploited in the wild: ONLYOFFICE Workspace CVE-2026-142119 (CISA KEV)
+🔴 CISA confirms Claris FileMaker Server CVE-2026-86934 is being exploited in the wild. Patch now.
 
-🌍 Most flagged IPs today: United States (42,366)
-🧨 Fresh CVE: Tenda AC6 CVE-2026-154139, CVSS 9.4
+🌍 Most flagged IPs today: United States (41,969)
 
 Live tracker 👉 https://cygon.xyz
 $CYGON #cybersecurity

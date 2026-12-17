@@ -1,0 +1,8 @@
+CYGON Threat of the Day · Dec 17
+
+🔴 CISA confirms Claris FileMaker Server CVE-2026-86934 is being exploited in the wild. Patch now.
+
+🌍 Most flagged IPs today: United States (41,969)
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

@@ -1,43 +1,43 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "headline": "kev",
- "headlineId": "CVE-2026-142119",
- "text": "CYGON Threat of the Day · Dec 16\n\n🔴 Exploited in the wild: ONLYOFFICE Workspace CVE-2026-142119 (CISA KEV)\n\n🌍 Most flagged IPs today: United States (42,366)\n🧨 Fresh CVE: Tenda AC6 CVE-2026-154139, CVSS 9.4\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 271,
+ "headlineId": "CVE-2026-86934",
+ "text": "CYGON Threat of the Day · Dec 17\n\n🔴 CISA confirms Claris FileMaker Server CVE-2026-86934 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (41,969)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 246,
  "facts": {
   "kev": {
-   "id": "CVE-2026-142119",
-   "what": "ONLYOFFICE Workspace",
-   "flaw": "Insufficient Verification of Data Authenticity",
-   "added": "2026-12-15",
+   "id": "CVE-2026-86934",
+   "what": "Claris FileMaker Server",
+   "flaw": "Authorization Bypass Through User-Controlled Key",
+   "added": "2026-12-16",
    "age": 1,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-154139",
-   "what": "Tenda AC6",
-   "score": 9.4,
+   "id": "CVE-2026-154860",
+   "what": "BiJetSoft BIOS Report",
+   "score": 10,
    "sev": "CRITICAL",
-   "desc": "A vulnerability was identified in Tenda AC6 15.03.05.16. The impacted element is the function R7WebsSecurityHandler of the file /goform/ate of the component ATE Service. The manipu"
+   "desc": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authenti"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 42366,
-   "total": 150244,
+   "n": 41969,
+   "total": 150467,
    "pct": 28
   },
   "outage": {
-   "svc": "Vercel",
-   "name": "Errors sending notifications",
-   "impact": "major",
-   "ongoing": false
+   "svc": "Kraken",
+   "name": "Initia (INIT) Funding Delays",
+   "impact": "minor",
+   "ongoing": true
   }
  },
- "snapshot": "2026-12-16T17:53Z",
+ "snapshot": "2026-12-17T14:12Z",
  "prev": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "headline": "kev",
-  "headlineId": "CVE-2026-140097"
+  "headlineId": "CVE-2026-142119"
  }
 }

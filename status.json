@@ -1790,7 +1790,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "NEAR Protocol (NEAR) Funding Delays",
+   "incident": "Initia (INIT) Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -2081,12 +2081,12 @@
      "status": "resolved"
     },
     "9byr7jk00wp5": {
-     "end": null,
+     "end": "2026-12-17T16:19:05Z",
      "impact": "minor",
      "link": "https://stspg.io/4sbsxjsvw29m",
      "name": "NEAR Protocol (NEAR) Funding Delays",
      "start": "2026-12-17T11:47:46Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "9f37pvh24vgy": {
      "end": "2026-12-11T13:54:32Z",
@@ -3265,6 +3265,14 @@
      "name": "Some private plugin skills may not load in ChatGPT",
      "start": "2026-12-15T20:25:28Z",
      "status": "resolved"
+    },
+    "01MA2FKGW2GF5JCKBP5WPB5PNC": {
+     "end": "2026-12-17T18:25:41Z",
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+     "name": "Elevated errors with ChatGPT conversations",
+     "start": "2026-12-17T17:08:10Z",
+     "status": "resolved"
     }
    },
    "indicator": "none",
@@ -4005,7 +4013,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Network Performance Issues in Asia Pacific",
+   "incident": "Increased HTTP Response Times",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -4863,6 +4871,14 @@
      "start": "2026-11-24T21:54:25Z",
      "status": "resolved"
     },
+    "kd9clyqk8rp5": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
+     "name": "Increased HTTP Response Times",
+     "start": "2026-12-17T17:15:05Z",
+     "status": "investigating"
+    },
     "klub12zy71b4": {
      "end": "2026-10-28T03:28:57Z",
      "impact": "minor",
@@ -5575,6 +5591,14 @@
      "link": "https://stspg.io/8f3xch4y0v2k",
      "name": "Incident with several GitHub Services",
      "start": "2026-09-13T09:16:11Z",
+     "status": "resolved"
+    },
+    "0vblkkm11jp4": {
+     "end": "2026-12-17T16:00:00Z",
+     "impact": "none",
+     "link": "https://stspg.io/bnq8nqh1cvg9",
+     "name": "Incident with GitHub Services",
+     "start": "2026-12-17T16:00:00Z",
      "status": "resolved"
     },
     "121bhnw0ptrb": {

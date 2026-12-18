@@ -1458,6 +1458,14 @@
      "start": "2026-11-05T00:15:14Z",
      "status": "resolved"
     },
+    "tj28vdjjnpky": {
+     "end": "2026-12-18T11:15:49Z",
+     "impact": "minor",
+     "link": "https://stspg.io/cpbbmx0hc8zs",
+     "name": "Delayed Sends and Receives - Solana",
+     "start": "2026-12-18T11:04:24Z",
+     "status": "resolved"
+    },
     "ty983bvb4xh4": {
      "end": "2026-10-15T03:02:16Z",
      "impact": "none",
@@ -1488,6 +1496,14 @@
      "link": "https://stspg.io/f7l0lfd3rw75",
      "name": "Delayed Transactions - ALEO",
      "start": "2026-11-18T02:43:27Z",
+     "status": "resolved"
+    },
+    "wqgxnggqfm38": {
+     "end": "2026-12-18T13:29:51Z",
+     "impact": "minor",
+     "link": "https://stspg.io/0cdhvbxs0c8k",
+     "name": "Site Performance - Base DEX, Borrow, Lend, and Collectibles Transactions",
+     "start": "2026-12-18T12:58:28Z",
      "status": "resolved"
     },
     "wrw9dc78yfcn": {
@@ -2728,7 +2744,7 @@
   "status.openai.com": {
    "coverage_from": "2026-10-09T17:23:18Z",
    "description": "All Systems Operational",
-   "incident": "Issue creating new support requests",
+   "incident": "",
    "incidents": {
     "01M4GV1M2A3K38T73JCVCD9G0R": {
      "end": "2026-10-12T16:02:47Z",
@@ -3267,12 +3283,12 @@
      "status": "resolved"
     },
     "01MA37A2APHTRAC9CNQQN6MNJP": {
-     "end": null,
+     "end": "2026-12-18T11:08:05Z",
      "impact": "none",
      "link": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP",
      "name": "Issue creating new support requests",
      "start": "2026-12-18T00:02:26Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "01MA3JF2R6SXKN7GE5E1319J6Q": {
      "end": "2026-12-18T03:28:23Z",
@@ -3299,7 +3315,7 @@
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
    "description": "Partially Degraded Service",
-   "incident": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+   "incident": "Service Degradation Affecting Zoom Simulive Webinar",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -3500,6 +3516,14 @@
      "name": "Service Degradation Affecting Zoom Clips",
      "start": "2026-10-14T00:20:29Z",
      "status": "resolved"
+    },
+    "83qcp5krjj71": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/zbrxcnzrgn0k",
+     "name": "Service Degradation Affecting Zoom Simulive Webinar",
+     "start": "2026-12-18T11:50:30Z",
+     "status": "identified"
     },
     "84spswllgdxr": {
      "end": "2026-12-03T15:47:34Z",
@@ -6483,14 +6507,6 @@
      "link": "https://stspg.io/mskmcg5p67tp",
      "name": "Delays in observability data",
      "start": "2026-11-18T20:44:33Z",
-     "status": "resolved"
-    },
-    "g5svdyg45c5b": {
-     "end": "2026-08-20T11:25:37Z",
-     "impact": "major",
-     "link": "https://stspg.io/fhw5075cj82r",
-     "name": "Logs unavailable to query in Dashboard",
-     "start": "2026-08-20T11:14:32Z",
      "status": "resolved"
     },
     "j6cdljvmf2wf": {

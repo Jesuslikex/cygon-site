@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-18",
+ "headline": "kev",
+ "headlineId": "CVE-2026-154269",
+ "text": "CYGON Threat of the Day · Dec 18\n\n🔴 Exploited in the wild: Drupal Core CVE-2026-154269 (CISA KEV)\n\n🌍 Most flagged IPs today: United States (42,811)\n🧨 Fresh CVE: Secomea GateManager CVE-2026-128897, CVSS 10\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 271,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-154269",
+   "what": "Drupal Core",
+   "flaw": "Missing Authorization",
+   "added": "2026-12-17",
+   "age": 1,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-128897",
+   "what": "Secomea GateManager",
+   "score": 10,
+   "sev": "CRITICAL",
+   "desc": "Server-Side request forgery (SSRF) vulnerability in Secomea GateManager allows Server Side Request Forgery.\n\nThis issue affects GateManager: 11.9.626463021;0."
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 42811,
+   "total": 153065,
+   "pct": 28
+  },
+  "outage": {
+   "svc": "Cloudflare",
+   "name": "Incorrect geo location for some Cloudflare WARP users",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-12-18T13:45Z",
+ "prev": null
+}

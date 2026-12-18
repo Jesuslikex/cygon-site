@@ -1,0 +1,9 @@
+CYGON Threat of the Day · Dec 18
+
+🔴 Exploited in the wild: Drupal Core CVE-2026-154269 (CISA KEV)
+
+🌍 Most flagged IPs today: United States (42,811)
+🧨 Fresh CVE: Secomea GateManager CVE-2026-128897, CVSS 10
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

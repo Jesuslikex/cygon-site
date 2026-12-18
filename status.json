@@ -1710,6 +1710,14 @@
      "start": "2026-12-13T09:17:27Z",
      "status": "resolved"
     },
+    "7m184t13hrw5": {
+     "end": "2026-12-18T16:48:24Z",
+     "impact": "minor",
+     "link": "https://stspg.io/cwqhlcdx6zyx",
+     "name": "Dropbox Chat is not working as expected for some users",
+     "start": "2026-12-18T15:52:58Z",
+     "status": "resolved"
+    },
     "9fjv6x2hhk1t": {
      "end": "2026-12-08T19:05:09Z",
      "impact": "minor",
@@ -1798,7 +1806,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Initia (INIT) Funding Delays",
+   "incident": "Intermittent Trading Issues for Some US Equities and xStocks",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -2271,6 +2279,14 @@
      "name": "Prop order execution issues",
      "start": "2026-11-27T15:04:56Z",
      "status": "resolved"
+    },
+    "fkjkkrz49fnl": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/9hp352djzq33",
+     "name": "Intermittent Trading Issues for Some US Equities and xStocks",
+     "start": "2026-12-18T16:06:18Z",
+     "status": "investigating"
     },
     "fqgy2v7071c7": {
      "end": "2026-11-11T05:01:21Z",
@@ -3296,6 +3312,14 @@
      "link": "https://status.openai.com/incidents/01MA3JF2R6SXKN7GE5E1319J6Q",
      "name": "Elevated errors with ChatGPT Work conversations",
      "start": "2026-12-18T03:17:25Z",
+     "status": "resolved"
+    },
+    "01MA4ZBEKATQ731FN6HPE08YQ9": {
+     "end": "2026-12-18T18:29:14Z",
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
+     "name": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+     "start": "2026-12-18T16:21:52Z",
      "status": "resolved"
     }
    },
@@ -4920,12 +4944,12 @@
      "status": "resolved"
     },
     "kd9clyqk8rp5": {
-     "end": null,
+     "end": "2026-12-18T17:12:41Z",
      "impact": "minor",
      "link": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
      "name": "Increased HTTP Response Times",
      "start": "2026-12-17T17:15:05Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "klub12zy71b4": {
      "end": "2026-10-28T03:28:57Z",
@@ -6595,14 +6619,6 @@
      "link": "https://stspg.io/y6fmg7s9m5t2",
      "name": "Build delays and degraded Vercel Dashboard performance",
      "start": "2026-11-05T18:25:10Z",
-     "status": "resolved"
-    },
-    "w8r0qkm97p1c": {
-     "end": "2026-08-20T18:34:00Z",
-     "impact": "major",
-     "link": "https://stspg.io/shj8f589lgh9",
-     "name": "New container functions are failing",
-     "start": "2026-08-20T17:46:33Z",
      "status": "resolved"
     },
     "wgsf23nz6xl1": {

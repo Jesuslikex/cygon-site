@@ -2728,7 +2728,7 @@
   "status.openai.com": {
    "coverage_from": "2026-10-09T17:23:18Z",
    "description": "All Systems Operational",
-   "incident": "",
+   "incident": "Issue creating new support requests",
    "incidents": {
     "01M4GV1M2A3K38T73JCVCD9G0R": {
      "end": "2026-10-12T16:02:47Z",
@@ -3265,6 +3265,14 @@
      "name": "Elevated errors with ChatGPT conversations",
      "start": "2026-12-17T17:08:10Z",
      "status": "resolved"
+    },
+    "01MA37A2APHTRAC9CNQQN6MNJP": {
+     "end": null,
+     "impact": "none",
+     "link": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP",
+     "name": "Issue creating new support requests",
+     "start": "2026-12-18T00:02:26Z",
+     "status": "monitoring"
     }
    },
    "indicator": "none",
@@ -3283,7 +3291,7 @@
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
    "description": "Partially Degraded Service",
-   "incident": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+   "incident": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -3764,6 +3772,14 @@
      "name": "Service Degradation Affecting Zoom Phone Calls in China Region",
      "start": "2026-11-13T09:45:37Z",
      "status": "resolved"
+    },
+    "n6t0tqnx4cvd": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/vj2qm6rfhj96",
+     "name": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
+     "start": "2026-12-18T00:48:25Z",
+     "status": "identified"
     },
     "pmmkv8mbtxln": {
      "end": "2026-11-06T05:09:23Z",

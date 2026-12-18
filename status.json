@@ -928,7 +928,7 @@
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
    "description": "All Systems Operational",
-   "incident": "INR withdrawals are now available",
+   "incident": "",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -939,12 +939,12 @@
      "status": "resolved"
     },
     "0tlgts8cn5y8": {
-     "end": null,
+     "end": "2026-12-18T07:08:22Z",
      "impact": "none",
      "link": "https://stspg.io/4bfdft1bd8kn",
      "name": "INR withdrawals are now available",
      "start": "2026-11-09T11:07:44Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "0zfln0bkpc8f": {
      "end": "2026-10-31T15:19:46Z",
@@ -3273,6 +3273,14 @@
      "name": "Issue creating new support requests",
      "start": "2026-12-18T00:02:26Z",
      "status": "monitoring"
+    },
+    "01MA3JF2R6SXKN7GE5E1319J6Q": {
+     "end": "2026-12-18T03:28:23Z",
+     "impact": "none",
+     "link": "https://status.openai.com/incidents/01MA3JF2R6SXKN7GE5E1319J6Q",
+     "name": "Elevated errors with ChatGPT Work conversations",
+     "start": "2026-12-18T03:17:25Z",
+     "status": "resolved"
     }
    },
    "indicator": "none",
@@ -3291,7 +3299,7 @@
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
    "description": "Partially Degraded Service",
-   "incident": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
+   "incident": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -3403,7 +3411,7 @@
      "link": "https://stspg.io/4tpr1q19vhv8",
      "name": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
      "start": "2026-12-15T17:48:05Z",
-     "status": "identified"
+     "status": "monitoring"
     },
     "5bxhmvy9byj5": {
      "end": "2026-10-12T11:20:51Z",
@@ -3774,12 +3782,12 @@
      "status": "resolved"
     },
     "n6t0tqnx4cvd": {
-     "end": null,
+     "end": "2026-12-18T06:24:19Z",
      "impact": "minor",
      "link": "https://stspg.io/vj2qm6rfhj96",
      "name": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
      "start": "2026-12-18T00:48:25Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "pmmkv8mbtxln": {
      "end": "2026-11-06T05:09:23Z",
@@ -4021,7 +4029,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Increased HTTP Response Times",
+   "incident": "Incorrect geo location for some Cloudflare WARP users",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -4181,6 +4189,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/2eno8w1fk27j",
      "name": "We are seeing some customers having issues with Workers Builds",
      "start": "2026-10-27T11:38:53Z",
+     "status": "resolved"
+    },
+    "2m7q8p369qhi": {
+     "end": "2026-12-18T06:54:39Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/2m7q8p369qhi",
+     "name": "Increased latency and packet loss in Mumbai and New Delhi.",
+     "start": "2026-12-18T06:34:29Z",
      "status": "resolved"
     },
     "2quqh864hxdi": {
@@ -4885,7 +4901,7 @@
      "link": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
      "name": "Increased HTTP Response Times",
      "start": "2026-12-17T17:15:05Z",
-     "status": "investigating"
+     "status": "identified"
     },
     "klub12zy71b4": {
      "end": "2026-10-28T03:28:57Z",
@@ -5223,6 +5239,14 @@
      "start": "2026-12-10T17:22:31Z",
      "status": "resolved"
     },
+    "qknwl1v68721": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
+     "name": "Incorrect geo location for some Cloudflare WARP users",
+     "start": "2026-12-18T07:25:49Z",
+     "status": "investigating"
+    },
     "qlgdup1n0ge7": {
      "end": "2026-10-20T20:16:54Z",
      "impact": "minor",
@@ -5536,12 +5560,12 @@
      "status": "resolved"
     },
     "yjleq6nkou95": {
-     "end": null,
+     "end": "2026-12-18T05:26:09Z",
      "impact": "minor",
      "link": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
      "name": "Network Performance Issues in Asia Pacific",
      "start": "2026-12-17T12:29:27Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "ylj5po752g6h": {
      "end": "2026-11-18T00:17:28Z",

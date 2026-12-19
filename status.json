@@ -799,6 +799,16 @@
    "name": "Coinbase",
    "t": "2026-12-19T17:25:38Z",
    "to": "maintenance"
+  },
+  {
+   "desc": "All Systems Operational",
+   "from": "maintenance",
+   "host": "status.coinbase.com",
+   "incident": "",
+   "link": "https://status.coinbase.com",
+   "name": "Coinbase",
+   "t": "2026-12-19T20:24:21Z",
+   "to": "none"
   }
  ],
  "hosts": {
@@ -967,7 +977,7 @@
   },
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
-   "description": "Service Under Maintenance",
+   "description": "All Systems Operational",
    "incident": "",
    "incidents": {
     "0sldycvpmwz6": {
@@ -1611,9 +1621,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "maintenance",
+   "indicator": "none",
    "name": "Coinbase",
-   "since": "2026-12-19T17:25:38Z"
+   "since": "2026-12-19T20:24:21Z"
   },
   "status.digitalocean.com": {
    "coverage_from": "2026-04-28T13:45:20Z",
@@ -1830,7 +1840,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+   "incident": "Gala Games (GALA) Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -1985,12 +1995,12 @@
      "status": "resolved"
     },
     "4j8kwgtqks4d": {
-     "end": null,
+     "end": "2026-12-19T17:35:10Z",
      "impact": "minor",
      "link": "https://stspg.io/5r8gg3q1cw73",
      "name": "EVAA Protocol (EVAA) - The Open Network Deposit Delays",
      "start": "2026-12-19T11:58:10Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "4lbckyv2xbnd": {
      "end": "2026-12-08T21:22:22Z",
@@ -4133,7 +4143,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Incorrect geo location for some Cloudflare WARP users",
+   "incident": "Network Performance Issues in S\u00e3o Paulo, Brazil",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -4238,6 +4248,14 @@
      "name": "Temporary Audit logs ingestion issues",
      "start": "2026-12-09T21:58:34Z",
      "status": "resolved"
+    },
+    "1se6byabmz0c": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
+     "name": "Network Performance Issues in S\u00e3o Paulo, Brazil",
+     "start": "2026-12-19T19:35:20Z",
+     "status": "investigating"
     },
     "1x0tbxpmmttu": {
      "end": "2026-11-10T01:46:28Z",

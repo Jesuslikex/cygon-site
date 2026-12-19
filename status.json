@@ -769,6 +769,16 @@
    "name": "Zoom",
    "t": "2026-12-18T22:44:19Z",
    "to": "none"
+  },
+  {
+   "desc": "Service Under Maintenance",
+   "from": "none",
+   "host": "status.zoom.us",
+   "incident": "",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-19T06:57:59Z",
+   "to": "maintenance"
   }
  ],
  "hosts": {
@@ -3364,7 +3374,7 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "All Systems Operational",
+   "description": "Service Under Maintenance",
    "incident": "",
    "incidents": {
     "0hgqwjz0lzwf": {
@@ -3847,6 +3857,14 @@
      "start": "2026-09-10T15:53:26Z",
      "status": "resolved"
     },
+    "my0j4p2w7cvb": {
+     "end": "2026-12-19T04:44:55Z",
+     "impact": "minor",
+     "link": "https://stspg.io/q1tnngyfdf50",
+     "name": "Service Degradation Affecting Zoom Contact Center Chat Messages",
+     "start": "2026-12-19T03:43:02Z",
+     "status": "resolved"
+    },
     "n1xq1w9wh418": {
      "end": "2026-11-13T16:53:35Z",
      "impact": "minor",
@@ -4096,9 +4114,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "none",
+   "indicator": "maintenance",
    "name": "Zoom",
-   "since": "2026-12-18T22:44:19Z"
+   "since": "2026-12-19T06:57:59Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",

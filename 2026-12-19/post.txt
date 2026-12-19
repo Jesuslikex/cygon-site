@@ -1,0 +1,8 @@
+CYGON Threat of the Day · Dec 19
+
+🔴 CISA confirms Mitel MiCollab CVE-2026-155117 is being exploited in the wild. Patch now.
+
+🌍 Most flagged IPs today: United States (43,084)
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

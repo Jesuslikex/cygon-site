@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-19",
+ "headline": "kev",
+ "headlineId": "CVE-2026-155117",
+ "text": "CYGON Threat of the Day · Dec 19\n\n🔴 CISA confirms Mitel MiCollab CVE-2026-155117 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (43,084)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 238,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-155117",
+   "what": "Mitel MiCollab",
+   "flaw": "Untrusted Search Path",
+   "added": "2026-12-18",
+   "age": 1,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-152378",
+   "what": "WPManageNinja Fluent Connect &#8211; Connect ThriveCart with your WordPress and FluentCRM",
+   "score": 8.8,
+   "sev": "HIGH",
+   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in WPManageNinja Fluent Connect &#8211; Connect ThriveCart with your WordPress and FluentCRM fluent-connect allows Cross Site Reques"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 43084,
+   "total": 150874,
+   "pct": 29
+  },
+  "outage": {
+   "svc": "Kraken",
+   "name": "EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-12-19T13:06Z",
+ "prev": null
+}

@@ -1,9 +1,8 @@
-CYGON Threat of the Day · Dec 18
+CYGON Threat of the Day · Dec 19
 
-🔴 Exploited in the wild: Drupal Core CVE-2026-154269 (CISA KEV)
+🔴 CISA confirms Mitel MiCollab CVE-2026-155117 is being exploited in the wild. Patch now.
 
-🌍 Most flagged IPs today: United States (42,811)
-🧨 Fresh CVE: Secomea GateManager CVE-2026-128897, CVSS 10
+🌍 Most flagged IPs today: United States (43,084)
 
 Live tracker 👉 https://cygon.xyz
 $CYGON #cybersecurity

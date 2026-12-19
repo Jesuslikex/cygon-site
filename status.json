@@ -789,6 +789,16 @@
    "name": "Zoom",
    "t": "2026-12-19T12:56:27Z",
    "to": "none"
+  },
+  {
+   "desc": "Service Under Maintenance",
+   "from": "none",
+   "host": "status.coinbase.com",
+   "incident": "",
+   "link": "https://status.coinbase.com",
+   "name": "Coinbase",
+   "t": "2026-12-19T17:25:38Z",
+   "to": "maintenance"
   }
  ],
  "hosts": {
@@ -957,7 +967,7 @@
   },
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
-   "description": "All Systems Operational",
+   "description": "Service Under Maintenance",
    "incident": "",
    "incidents": {
     "0sldycvpmwz6": {
@@ -1601,9 +1611,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "none",
+   "indicator": "maintenance",
    "name": "Coinbase",
-   "since": "2026-12-09T07:21:12Z"
+   "since": "2026-12-19T17:25:38Z"
   },
   "status.digitalocean.com": {
    "coverage_from": "2026-04-28T13:45:20Z",
@@ -1706,14 +1716,6 @@
      "start": "2026-10-13T17:09:47Z",
      "status": "resolved"
     },
-    "s0dyq97c5v72": {
-     "end": "2026-08-21T14:52:40Z",
-     "impact": "minor",
-     "link": "https://stspg.io/2b4phnbmtm49",
-     "name": "Container Registry and Spaces Accessibility",
-     "start": "2026-08-21T12:59:42Z",
-     "status": "resolved"
-    },
     "xwt4pl9m092s": {
      "end": "2026-12-05T23:57:37Z",
      "impact": "minor",
@@ -1802,14 +1804,6 @@
      "link": "https://stspg.io/m6867jzjgb18",
      "name": "Sign in with Apple is not working as expected for some users",
      "start": "2026-11-17T19:36:39Z",
-     "status": "resolved"
-    },
-    "q9v98cvgfbms": {
-     "end": "2026-08-21T15:12:53Z",
-     "impact": "minor",
-     "link": "https://stspg.io/dtb0fmvhtq1b",
-     "name": "Dropbox is not working as expected for some users",
-     "start": "2026-08-21T13:18:11Z",
      "status": "resolved"
     },
     "t5y9w8skf214": {
@@ -5501,6 +5495,14 @@
      "start": "2026-12-09T14:44:29Z",
      "status": "resolved"
     },
+    "t5adk43k0vij": {
+     "end": "2026-12-19T15:48:18Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/t5adk43k0vij",
+     "name": "PagerDuty Alert Delivery Delays",
+     "start": "2026-12-19T14:46:32Z",
+     "status": "resolved"
+    },
     "t77gwnpr6oe5": {
      "end": "2026-10-21T19:57:04Z",
      "impact": "minor",
@@ -6413,14 +6415,6 @@
      "link": "https://stspg.io/vk8t78vtswmg",
      "name": "CCA Automations are delayed when starting an Automation",
      "start": "2026-10-15T18:31:49Z",
-     "status": "resolved"
-    },
-    "wms44hv62t3p": {
-     "end": "2026-08-21T14:00:00Z",
-     "impact": "none",
-     "link": "https://stspg.io/9nls6g9ln8p4",
-     "name": "Degraded Git Operations over SSH",
-     "start": "2026-08-21T14:00:00Z",
      "status": "resolved"
     },
     "wq8305lppdc2": {

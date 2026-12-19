@@ -779,6 +779,16 @@
    "name": "Zoom",
    "t": "2026-12-19T06:57:59Z",
    "to": "maintenance"
+  },
+  {
+   "desc": "All Systems Operational",
+   "from": "maintenance",
+   "host": "status.zoom.us",
+   "incident": "",
+   "link": "https://status.zoom.us",
+   "name": "Zoom",
+   "t": "2026-12-19T12:56:27Z",
+   "to": "none"
   }
  ],
  "hosts": {
@@ -1826,7 +1836,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Gala Games (GALA) Funding Delays",
+   "incident": "EVAA Protocol (EVAA) - The Open Network Deposit Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -1979,6 +1989,14 @@
      "name": "Conflux network deposits and withdrawals temporarily suspended",
      "start": "2026-12-13T07:56:22Z",
      "status": "resolved"
+    },
+    "4j8kwgtqks4d": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/5r8gg3q1cw73",
+     "name": "EVAA Protocol (EVAA) - The Open Network Deposit Delays",
+     "start": "2026-12-19T11:58:10Z",
+     "status": "investigating"
     },
     "4lbckyv2xbnd": {
      "end": "2026-12-08T21:22:22Z",
@@ -3374,7 +3392,7 @@
   },
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
-   "description": "Service Under Maintenance",
+   "description": "All Systems Operational",
    "incident": "",
    "incidents": {
     "0hgqwjz0lzwf": {
@@ -4114,9 +4132,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "maintenance",
+   "indicator": "none",
    "name": "Zoom",
-   "since": "2026-12-19T06:57:59Z"
+   "since": "2026-12-19T12:56:27Z"
   },
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",

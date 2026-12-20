@@ -3,11 +3,13 @@
 import datetime as dt
 import json
 import re
+import time
 from concurrent.futures import ThreadPoolExecutor
 from email.utils import parsedate_to_datetime
 from html import unescape
 from http.client import HTTPException
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import parse_qs, urljoin, urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
@@ -197,7 +199,14 @@ SOURCE_PARSERS = {
 def fetch_feed(get, source):
     name, feed = source
     try:
-        body = get(feed, timeout=10)
+        try:
+            body = get(feed, timeout=10)
+        except (OSError, HTTPException) as ex:
+            if isinstance(ex, HTTPError) and ex.code not in (408, 500, 502, 503, 504):
+                raise
+            print(f"{name}: retrying once after {type(ex).__name__}")
+            time.sleep(2)
+            body = get(feed, timeout=15)
         return list(SOURCE_PARSERS.get(name, feed_items)(body)), None
     except (OSError, HTTPException, ValueError, ElementTree.ParseError) as ex:
         return [], ex

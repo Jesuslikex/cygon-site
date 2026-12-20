@@ -198,7 +198,16 @@ def statuspage_posts(get, host):
 
 
 def bybit_posts(get):
-    payload = json.loads(get(BYBIT_ANNOUNCEMENTS, 8))
+    try:
+        raw = get(BYBIT_ANNOUNCEMENTS, 8)
+    except OSError as ex:
+        print(f"Bybit API unavailable ({type(ex).__name__}), checking Bybit Announcements on Telegram")
+        posts = list(telegram_posts(get, "Bybit_Announcements"))
+        if not posts:
+            raise ValueError("No readable Bybit announcements") from ex
+        yield from posts
+        return
+    payload = json.loads(raw)
     if payload["retCode"] != 0:
         raise ValueError("Bybit announcements API error")
     articles = payload["result"]["list"]

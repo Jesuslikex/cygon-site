@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-20",
+ "headline": "cve",
+ "headlineId": "CVE-2026-156196",
+ "text": "CYGON Threat of the Day · Dec 20\n\n🧨 Fresh CVE: TOTOLINK A720R CVE-2026-156196, CVSS 10\n\n🌍 Most flagged IPs today: United States (43,082)\n🔴 Exploited in the wild: Mitel MiCollab CVE-2026-155117 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 269,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-155117",
+   "what": "Mitel MiCollab",
+   "flaw": "Untrusted Search Path",
+   "added": "2026-12-18",
+   "age": 2,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-156196",
+   "what": "TOTOLINK A720R",
+   "score": 10,
+   "sev": "CRITICAL",
+   "desc": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such m"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 43082,
+   "total": 154125,
+   "pct": 28
+  },
+  "outage": {
+   "svc": "OpenAI",
+   "name": "Elevated errors and latency across several APIs",
+   "impact": "major",
+   "ongoing": false
+  }
+ },
+ "snapshot": "2026-12-20T13:11Z",
+ "prev": null
+}

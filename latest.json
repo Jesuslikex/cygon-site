@@ -1,43 +1,43 @@
 {
- "date": "2026-12-19",
- "headline": "kev",
- "headlineId": "CVE-2026-155117",
- "text": "CYGON Threat of the Day · Dec 19\n\n🔴 CISA confirms Mitel MiCollab CVE-2026-155117 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (43,084)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 238,
+ "date": "2026-12-20",
+ "headline": "cve",
+ "headlineId": "CVE-2026-156196",
+ "text": "CYGON Threat of the Day · Dec 20\n\n🧨 Fresh CVE: TOTOLINK A720R CVE-2026-156196, CVSS 10\n\n🌍 Most flagged IPs today: United States (43,082)\n🔴 Exploited in the wild: Mitel MiCollab CVE-2026-155117 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 269,
  "facts": {
   "kev": {
    "id": "CVE-2026-155117",
    "what": "Mitel MiCollab",
    "flaw": "Untrusted Search Path",
    "added": "2026-12-18",
-   "age": 1,
+   "age": 2,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-152378",
-   "what": "WPManageNinja Fluent Connect &#8211; Connect ThriveCart with your WordPress and FluentCRM",
-   "score": 8.8,
-   "sev": "HIGH",
-   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in WPManageNinja Fluent Connect &#8211; Connect ThriveCart with your WordPress and FluentCRM fluent-connect allows Cross Site Reques"
+   "id": "CVE-2026-156196",
+   "what": "TOTOLINK A720R",
+   "score": 10,
+   "sev": "CRITICAL",
+   "desc": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such m"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 43084,
-   "total": 150874,
-   "pct": 29
+   "n": 43082,
+   "total": 154125,
+   "pct": 28
   },
   "outage": {
-   "svc": "Kraken",
-   "name": "EVAA Protocol (EVAA) - The Open Network Deposit Delays",
-   "impact": "minor",
-   "ongoing": true
+   "svc": "OpenAI",
+   "name": "Elevated errors and latency across several APIs",
+   "impact": "major",
+   "ongoing": false
   }
  },
- "snapshot": "2026-12-19T13:06Z",
+ "snapshot": "2026-12-20T13:11Z",
  "prev": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "headline": "kev",
-  "headlineId": "CVE-2026-154269"
+  "headlineId": "CVE-2026-155117"
  }
 }

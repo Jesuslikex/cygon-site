@@ -4171,7 +4171,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Network Performance Issues in S\u00e3o Paulo, Brazil",
+   "incident": "Incorrect geo location for some Cloudflare WARP users",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -4278,12 +4278,12 @@
      "status": "resolved"
     },
     "1se6byabmz0c": {
-     "end": null,
+     "end": "2026-12-20T15:53:47Z",
      "impact": "minor",
      "link": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
      "name": "Network Performance Issues in S\u00e3o Paulo, Brazil",
      "start": "2026-12-19T19:35:20Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "1x0tbxpmmttu": {
      "end": "2026-11-10T01:46:28Z",

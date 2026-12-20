@@ -809,6 +809,16 @@
    "name": "Coinbase",
    "t": "2026-12-19T20:24:21Z",
    "to": "none"
+  },
+  {
+   "desc": "Partial System Outage",
+   "from": "none",
+   "host": "status.openai.com",
+   "incident": "Elevated errors and latency across several APIs",
+   "link": "https://status.openai.com",
+   "name": "OpenAI",
+   "t": "2026-12-20T01:56:03Z",
+   "to": "major"
   }
  ],
  "hosts": {
@@ -2809,8 +2819,8 @@
   },
   "status.openai.com": {
    "coverage_from": "2026-10-09T17:23:18Z",
-   "description": "All Systems Operational",
-   "incident": "",
+   "description": "Partial System Outage",
+   "incident": "Elevated errors and latency across several APIs",
    "incidents": {
     "01M4GV1M2A3K38T73JCVCD9G0R": {
      "end": "2026-10-12T16:02:47Z",
@@ -3379,11 +3389,19 @@
      "name": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
      "start": "2026-12-18T19:57:15Z",
      "status": "resolved"
+    },
+    "01MA8FJX2WRMQ34T4AB3ATABZZ": {
+     "end": null,
+     "impact": "major",
+     "link": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
+     "name": "Elevated errors and latency across several APIs",
+     "start": "2026-12-20T01:03:17Z",
+     "status": "monitoring"
     }
    },
-   "indicator": "none",
+   "indicator": "major",
    "name": "OpenAI",
-   "since": "2026-12-16T09:49:38Z"
+   "since": "2026-12-20T01:56:03Z"
   },
   "status.solana.com": {
    "coverage_from": "2022-01-06T16:11:59Z",

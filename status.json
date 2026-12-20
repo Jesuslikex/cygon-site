@@ -829,6 +829,16 @@
    "name": "OpenAI",
    "t": "2026-12-20T07:26:48Z",
    "to": "none"
+  },
+  {
+   "desc": "Minor Service Outage",
+   "from": "none",
+   "host": "www.vercel-status.com",
+   "incident": "Elevated CDN request and function errors",
+   "link": "https://www.vercel-status.com",
+   "name": "Vercel",
+   "t": "2026-12-20T20:56:57Z",
+   "to": "minor"
   }
  ],
  "hosts": {
@@ -6560,8 +6570,8 @@
   },
   "www.vercel-status.com": {
    "coverage_from": "2026-05-25T14:58:41Z",
-   "description": "All Systems Operational",
-   "incident": "",
+   "description": "Minor Service Outage",
+   "incident": "Elevated CDN request and function errors",
    "incidents": {
     "1dp8c0nfchtg": {
      "end": "2026-10-06T16:26:49Z",
@@ -6675,6 +6685,14 @@
      "start": "2026-11-24T13:00:00Z",
      "status": "resolved"
     },
+    "lvsvjh9pl9wm": {
+     "end": null,
+     "impact": "major",
+     "link": "https://stspg.io/hpyv3rdptmv5",
+     "name": "Elevated CDN request and function errors",
+     "start": "2026-12-20T20:19:12Z",
+     "status": "monitoring"
+    },
     "mf04gp4lrfz0": {
      "end": "2026-09-10T19:16:06Z",
      "impact": "major",
@@ -6756,9 +6774,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "none",
+   "indicator": "minor",
    "name": "Vercel",
-   "since": "2026-11-03T16:16:57Z"
+   "since": "2026-12-20T20:56:57Z"
   }
  }
 }

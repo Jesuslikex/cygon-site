@@ -1880,7 +1880,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Pharos (PROS) Funding Delays",
+   "incident": "TAC (TAC) - The Open Network Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -2128,6 +2128,14 @@
      "link": "https://stspg.io/v9zkb67gb6b8",
      "name": "Gala Games (GALA) Funding Delays",
      "start": "2026-12-18T21:38:35Z",
+     "status": "investigating"
+    },
+    "6l7xztkfc1yj": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/1lz4pnr8pmqg",
+     "name": "TAC (TAC) - The Open Network Funding Delays",
+     "start": "2026-12-21T07:37:55Z",
      "status": "investigating"
     },
     "6t5cx3nxl50d": {
@@ -2811,12 +2819,12 @@
      "status": "resolved"
     },
     "z9c4jh4shyd7": {
-     "end": null,
+     "end": "2026-12-21T11:34:30Z",
      "impact": "minor",
      "link": "https://stspg.io/20h7g7vfmq9b",
      "name": "Pharos (PROS) Funding Delays",
      "start": "2026-12-21T02:59:22Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "zk4jndfr6sr3": {
      "end": "2026-09-30T14:37:48Z",

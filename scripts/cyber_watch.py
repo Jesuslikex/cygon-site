@@ -1,9 +1,14 @@
 """Surface incident leads from official news feeds for editorial review."""
 
+import base64
 import datetime as dt
+import gzip
+import io
 import json
+import os
 import re
 import time
+import zlib
 from concurrent.futures import ThreadPoolExecutor
 from email.utils import parsedate_to_datetime
 from html import unescape
@@ -198,6 +203,21 @@ SOURCE_PARSERS = {
 
 def fetch_feed(get, source):
     name, feed = source
+    relay = os.environ.get("CYGON_INCIBE")
+    if name == "Spain INCIBE-CERT" and relay:
+        try:
+            with gzip.GzipFile(fileobj=io.BytesIO(base64.b64decode(relay, validate=True))) as stream:
+                body = stream.read(2097153)
+            if len(body) > 2097152:
+                raise ValueError("Oversized INCIBE response")
+            items = list(feed_items(body))
+            if not any(urlsplit(item[2]).hostname in ("www.incibe.es", "incibe.es") and item[0] and item[3]
+                       for item in items):
+                raise ValueError("No INCIBE entries")
+            print("Spain INCIBE-CERT: parsed official RSS fetched by Cloudflare")
+            return items, None
+        except (OSError, EOFError, ValueError, zlib.error, ElementTree.ParseError) as ex:
+            print(f"INCIBE relay invalid ({type(ex).__name__}), checking the original feed directly")
     try:
         try:
             body = get(feed, timeout=10)

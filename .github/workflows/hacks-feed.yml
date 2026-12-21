@@ -2,10 +2,12 @@ name: Crypto hacks feed
 run-name: Crypto hacks feed (${{ inputs.source || github.event_name }})
 
 on:
-  schedule:
-    - cron: "12,27,42,57 * * * *"
   workflow_dispatch:
     inputs:
+      incibe:
+        description: "Optional gzip/base64 INCIBE feed from the scheduler"
+        type: string
+        required: false
       source:
         description: "Refresh trigger"
         type: string
@@ -33,6 +35,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Check official cyber incident sources
+        env:
+          CYGON_INCIBE: ${{ inputs.incibe }}
         run: python scripts/cyber_watch.py
 
   refresh:

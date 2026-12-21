@@ -1880,7 +1880,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Gala Games (GALA) Funding Delays",
+   "incident": "Pharos (PROS) Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -2810,6 +2810,14 @@
      "start": "2026-11-14T11:02:04Z",
      "status": "resolved"
     },
+    "z9c4jh4shyd7": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/20h7g7vfmq9b",
+     "name": "Pharos (PROS) Funding Delays",
+     "start": "2026-12-21T02:59:22Z",
+     "status": "identified"
+    },
     "zk4jndfr6sr3": {
      "end": "2026-09-30T14:37:48Z",
      "impact": "minor",
@@ -3517,6 +3525,14 @@
      "link": "https://stspg.io/yggbcbtz53v4",
      "name": "Service degradation affected a subset of users attempting to approve attendees for Webinar Registrations in the North America region.",
      "start": "2026-11-17T22:52:38Z",
+     "status": "resolved"
+    },
+    "2tv1xzmbqn1k": {
+     "end": "2026-12-21T05:25:52Z",
+     "impact": "none",
+     "link": "https://stspg.io/szbt470hmzb7",
+     "name": "Service Degradation Affecting Zoom Canvas in US Region",
+     "start": "2026-12-21T04:23:00Z",
      "status": "resolved"
     },
     "2v93lly7z5t6": {

@@ -1,9 +1,9 @@
-CYGON Threat of the Day · Dec 20
+CYGON Threat of the Day · Dec 21
 
-🧨 Fresh CVE: TOTOLINK A720R CVE-2026-156196, CVSS 10
-
-🌍 Most flagged IPs today: United States (43,082)
 🔴 Exploited in the wild: Mitel MiCollab CVE-2026-155117 (CISA KEV)
+
+🌍 Most flagged IPs today: United States (44,574)
+🧨 Fresh CVE: elysiajs Elysia CVE-2026-156669, CVSS 8.8
 
 Live tracker 👉 https://cygon.xyz
 $CYGON #cybersecurity

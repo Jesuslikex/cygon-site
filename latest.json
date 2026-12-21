@@ -1,43 +1,43 @@
 {
- "date": "2026-12-20",
- "headline": "cve",
- "headlineId": "CVE-2026-156196",
- "text": "CYGON Threat of the Day · Dec 20\n\n🧨 Fresh CVE: TOTOLINK A720R CVE-2026-156196, CVSS 10\n\n🌍 Most flagged IPs today: United States (43,082)\n🔴 Exploited in the wild: Mitel MiCollab CVE-2026-155117 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 269,
+ "date": "2026-12-21",
+ "headline": "kev",
+ "headlineId": "CVE-2026-155117",
+ "text": "CYGON Threat of the Day · Dec 21\n\n🔴 Exploited in the wild: Mitel MiCollab CVE-2026-155117 (CISA KEV)\n\n🌍 Most flagged IPs today: United States (44,574)\n🧨 Fresh CVE: elysiajs Elysia CVE-2026-156669, CVSS 8.8\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 271,
  "facts": {
   "kev": {
    "id": "CVE-2026-155117",
    "what": "Mitel MiCollab",
    "flaw": "Untrusted Search Path",
    "added": "2026-12-18",
-   "age": 2,
+   "age": 3,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-156196",
-   "what": "TOTOLINK A720R",
-   "score": 10,
-   "sev": "CRITICAL",
-   "desc": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such m"
+   "id": "CVE-2026-156669",
+   "what": "elysiajs Elysia",
+   "score": 8.8,
+   "sev": "HIGH",
+   "desc": "mount() registers a catch-all route. When aot is false, the dynamic handler answers a mounted route through an early return that runs before the lifecycle, so onBeforeHandle, deriv"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 43082,
-   "total": 154125,
-   "pct": 28
+   "n": 44574,
+   "total": 155242,
+   "pct": 29
   },
   "outage": {
-   "svc": "OpenAI",
-   "name": "Elevated errors and latency across several APIs",
+   "svc": "Vercel",
+   "name": "Elevated CDN request and function errors",
    "impact": "major",
    "ongoing": false
   }
  },
- "snapshot": "2026-12-20T13:11Z",
+ "snapshot": "2026-12-21T16:47Z",
  "prev": {
-  "date": "2026-12-19",
-  "headline": "kev",
-  "headlineId": "CVE-2026-155117"
+  "date": "2026-12-20",
+  "headline": "cve",
+  "headlineId": "CVE-2026-156196"
  }
 }

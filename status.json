@@ -1750,14 +1750,6 @@
      "start": "2026-10-11T22:01:39Z",
      "status": "resolved"
     },
-    "r96y45y5sx59": {
-     "end": "2026-08-23T14:33:31Z",
-     "impact": "minor",
-     "link": "https://stspg.io/8ld5fpw01tg4",
-     "name": "Managed Databases Creation",
-     "start": "2026-08-23T05:11:37Z",
-     "status": "resolved"
-    },
     "rl0fl1jtxw7l": {
      "end": "2026-10-13T17:09:47Z",
      "impact": "none",
@@ -1880,7 +1872,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "TAC (TAC) - The Open Network Funding Delays",
+   "incident": "Gala Games (GALA) Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -2128,7 +2120,7 @@
      "link": "https://stspg.io/v9zkb67gb6b8",
      "name": "Gala Games (GALA) Funding Delays",
      "start": "2026-12-18T21:38:35Z",
-     "status": "investigating"
+     "status": "identified"
     },
     "6l7xztkfc1yj": {
      "end": null,
@@ -4183,6 +4175,14 @@
      "start": "2026-09-03T11:15:59Z",
      "status": "resolved"
     },
+    "ynlgp6grmqp1": {
+     "end": "2026-12-21T15:58:18Z",
+     "impact": "none",
+     "link": "https://stspg.io/7g3yfdz8bx5m",
+     "name": "Service degradation caused call drops for Zoom Contact Center and Zoom Phone in the Europe region",
+     "start": "2026-12-21T15:44:37Z",
+     "status": "resolved"
+    },
     "yrmsrrbg9153": {
      "end": "2026-12-12T01:01:42Z",
      "impact": "minor",
@@ -4793,6 +4793,14 @@
      "start": "2026-11-14T05:30:35Z",
      "status": "resolved"
     },
+    "afbqfnpw4xve": {
+     "end": "2026-12-21T18:22:07Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
+     "name": "Increased HTTP Errors in Amsterdam",
+     "start": "2026-12-21T14:27:17Z",
+     "status": "resolved"
+    },
     "akjr7qn5o622": {
      "end": "2026-11-20T22:25:16Z",
      "impact": "none",
@@ -5151,6 +5159,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb",
      "name": "Availability issues affecting Workers AI Deepgram models",
      "start": "2026-11-29T02:54:01Z",
+     "status": "resolved"
+    },
+    "l5wiasj8yc5m": {
+     "end": "2026-12-19T19:01:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m",
+     "name": "Elevated R2 error rates in Europe",
+     "start": "2026-12-21T18:12:24Z",
      "status": "resolved"
     },
     "l6xx47tc04v3": {
@@ -6805,6 +6821,14 @@
      "link": "https://stspg.io/p633qkgvpdsy",
      "name": "Build failures and 500 errors for functions using Edge runtime",
      "start": "2026-09-28T13:44:29Z",
+     "status": "resolved"
+    },
+    "zg1kbyd1497s": {
+     "end": "2026-12-21T13:52:16Z",
+     "impact": "minor",
+     "link": "https://stspg.io/dgfx36qnw3x5",
+     "name": "Elevated latency and errors in the Blob API in Washington (iad1)",
+     "start": "2026-12-21T13:38:05Z",
      "status": "resolved"
     }
    },

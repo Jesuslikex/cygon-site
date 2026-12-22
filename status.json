@@ -2026,6 +2026,14 @@
      "start": "2026-12-13T07:56:22Z",
      "status": "resolved"
     },
+    "4f19cdh10xzp": {
+     "end": "2026-12-22T15:42:50Z",
+     "impact": "minor",
+     "link": "https://stspg.io/cc2plm1bl4cj",
+     "name": "Crypto Withdrawal degraded performance",
+     "start": "2026-12-22T14:06:13Z",
+     "status": "resolved"
+    },
     "4j8kwgtqks4d": {
      "end": "2026-12-19T17:35:10Z",
      "impact": "minor",
@@ -3917,6 +3925,14 @@
      "link": "https://stspg.io/9bd10dj5yyrb",
      "name": "Service Degradation Affecting Zoom Phone Audio in Japan",
      "start": "2026-09-04T05:23:13Z",
+     "status": "resolved"
+    },
+    "l8lk2p2v9sgr": {
+     "end": "2026-12-22T16:56:11Z",
+     "impact": "none",
+     "link": "https://stspg.io/5fdgnnd51g0l",
+     "name": "Service Degradation Affecting ZoomMate in US Region",
+     "start": "2026-12-22T16:47:44Z",
      "status": "resolved"
     },
     "lp3mxbjmc84k": {
@@ -6275,14 +6291,6 @@
      "start": "2026-10-28T14:12:53Z",
      "status": "resolved"
     },
-    "lyppgxbq1nyk": {
-     "end": "2026-08-24T14:34:42Z",
-     "impact": "minor",
-     "link": "https://stspg.io/v6ysclb9vcbd",
-     "name": "Actions delays in starting runs",
-     "start": "2026-08-24T13:56:54Z",
-     "status": "resolved"
-    },
     "lyyfm7j4pkgl": {
      "end": "2026-10-30T23:29:06Z",
      "impact": "minor",
@@ -6305,6 +6313,14 @@
      "link": "https://stspg.io/bk5200jsb13k",
      "name": "Disruption with Code Completions and Next Edit Suggestions",
      "start": "2026-11-25T00:08:17Z",
+     "status": "resolved"
+    },
+    "m2td10j57zfm": {
+     "end": "2026-12-22T16:43:37Z",
+     "impact": "critical",
+     "link": "https://stspg.io/zcn5640kpqlf",
+     "name": "Missing Code Scanning/Quality runs on some PRs",
+     "start": "2026-12-22T16:30:56Z",
      "status": "resolved"
     },
     "m310qbkfm3ww": {

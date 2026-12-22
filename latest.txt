@@ -1,9 +1,9 @@
-CYGON Threat of the Day · Dec 21
+CYGON Threat of the Day · Dec 22
 
+🧨 Fresh CVE: GL.iNet GL-MT3000 CVE-2026-156901, CVSS 10
+
+🌍 Most flagged IPs today: United States (45,020)
 🔴 Exploited in the wild: Mitel MiCollab CVE-2026-155117 (CISA KEV)
-
-🌍 Most flagged IPs today: United States (44,574)
-🧨 Fresh CVE: elysiajs Elysia CVE-2026-156669, CVSS 8.8
 
 Live tracker 👉 https://cygon.xyz
 $CYGON #cybersecurity

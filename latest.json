@@ -1,43 +1,43 @@
 {
- "date": "2026-12-21",
- "headline": "kev",
- "headlineId": "CVE-2026-155117",
- "text": "CYGON Threat of the Day · Dec 21\n\n🔴 Exploited in the wild: Mitel MiCollab CVE-2026-155117 (CISA KEV)\n\n🌍 Most flagged IPs today: United States (44,574)\n🧨 Fresh CVE: elysiajs Elysia CVE-2026-156669, CVSS 8.8\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 271,
+ "date": "2026-12-22",
+ "headline": "cve",
+ "headlineId": "CVE-2026-156901",
+ "text": "CYGON Threat of the Day · Dec 22\n\n🧨 Fresh CVE: GL.iNet GL-MT3000 CVE-2026-156901, CVSS 10\n\n🌍 Most flagged IPs today: United States (45,020)\n🔴 Exploited in the wild: Mitel MiCollab CVE-2026-155117 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 272,
  "facts": {
   "kev": {
    "id": "CVE-2026-155117",
    "what": "Mitel MiCollab",
    "flaw": "Untrusted Search Path",
    "added": "2026-12-18",
-   "age": 3,
+   "age": 4,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-156669",
-   "what": "elysiajs Elysia",
-   "score": 8.8,
-   "sev": "HIGH",
-   "desc": "mount() registers a catch-all route. When aot is false, the dynamic handler answers a mounted route through an early return that runs before the lifecycle, so onBeforeHandle, deriv"
+   "id": "CVE-2026-156901",
+   "what": "GL.iNet GL-MT3000",
+   "score": 10,
+   "sev": "CRITICAL",
+   "desc": "A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 44574,
-   "total": 155242,
+   "n": 45020,
+   "total": 157130,
    "pct": 29
   },
   "outage": {
-   "svc": "Vercel",
-   "name": "Elevated CDN request and function errors",
-   "impact": "major",
-   "ongoing": false
+   "svc": "Kraken",
+   "name": "TAC (TAC) - The Open Network Funding Delays",
+   "impact": "minor",
+   "ongoing": true
   }
  },
- "snapshot": "2026-12-21T16:47Z",
+ "snapshot": "2026-12-22T14:55Z",
  "prev": {
-  "date": "2026-12-20",
-  "headline": "cve",
-  "headlineId": "CVE-2026-156196"
+  "date": "2026-12-21",
+  "headline": "kev",
+  "headlineId": "CVE-2026-155117"
  }
 }

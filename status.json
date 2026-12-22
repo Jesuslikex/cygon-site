@@ -4817,6 +4817,14 @@
      "start": "2026-12-21T14:27:17Z",
      "status": "resolved"
     },
+    "ajr2y78eq34b": {
+     "end": "2026-12-22T22:06:56Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b",
+     "name": "Cloudflare Email Sending Setup Issues",
+     "start": "2026-12-22T21:01:56Z",
+     "status": "resolved"
+    },
     "akjr7qn5o622": {
      "end": "2026-11-20T22:25:16Z",
      "impact": "none",

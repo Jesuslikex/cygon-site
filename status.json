@@ -2835,12 +2835,12 @@
      "status": "resolved"
     },
     "zn68hn8ytn43": {
-     "end": null,
+     "end": "2026-12-22T08:34:05Z",
      "impact": "minor",
      "link": "https://stspg.io/1lq6bxp4pv34",
      "name": "Hivemapper (HONEY) Funding Delays",
      "start": "2026-11-25T10:18:04Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "zwvwwl4ykp8f": {
      "end": "2026-11-25T10:28:04Z",
@@ -6529,14 +6529,6 @@
      "link": "https://stspg.io/sx51v1tlpqjc",
      "name": "Project updates delayed",
      "start": "2026-10-22T15:28:03Z",
-     "status": "resolved"
-    },
-    "wt3hjqcrczfg": {
-     "end": "2026-08-24T07:58:41Z",
-     "impact": "major",
-     "link": "https://stspg.io/4dz9rv14dz14",
-     "name": "Elevated errors on Fable 5 due to upstream provider",
-     "start": "2026-08-24T07:12:05Z",
      "status": "resolved"
     },
     "xr3myzj7ms51": {

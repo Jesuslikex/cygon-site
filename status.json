@@ -1686,14 +1686,6 @@
      "start": "2026-12-10T09:21:41Z",
      "status": "resolved"
     },
-    "4qwm6pzlx1z3": {
-     "end": "2026-08-25T19:04:33Z",
-     "impact": "critical",
-     "link": "https://stspg.io/8l5c24cxh3hr",
-     "name": "Cloud Control Panel and API",
-     "start": "2026-08-24T17:14:43Z",
-     "status": "postmortem"
-    },
     "5fxykytg48dx": {
      "end": "2026-10-05T12:13:16Z",
      "impact": "minor",
@@ -5129,6 +5121,14 @@
      "start": "2026-10-29T01:50:23Z",
      "status": "resolved"
     },
+    "k05f87xs977v": {
+     "end": "2026-12-23T18:08:00Z",
+     "impact": "none",
+     "link": "https://www.cloudflarestatus.com/incidents/k05f87xs977v",
+     "name": "AI Gateway TypeSafe Jev models returning 503 errors",
+     "start": "2026-12-23T18:45:59Z",
+     "status": "resolved"
+    },
     "k2cd9e1fyskp": {
      "end": "2026-10-29T12:10:59Z",
      "impact": "minor",
@@ -6805,14 +6805,6 @@
      "link": "https://stspg.io/0ml4wy8vyppr",
      "name": "Elevated errors purchasing .app, .dev and .com domains",
      "start": "2026-12-01T19:00:00Z",
-     "status": "resolved"
-    },
-    "s6hljjh3n822": {
-     "end": "2026-08-25T20:05:18Z",
-     "impact": "minor",
-     "link": "https://stspg.io/xd3cnhctqkw3",
-     "name": "Elevated build initialization times",
-     "start": "2026-08-25T19:27:23Z",
      "status": "resolved"
     },
     "sps6n39gm4sg": {

@@ -1880,7 +1880,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Gala Games (GALA) Funding Delays",
+   "incident": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -1985,6 +1985,14 @@
      "name": "FIX API connectivity issues",
      "start": "2026-10-28T22:54:52Z",
      "status": "resolved"
+    },
+    "2417frs2tys7": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/40nzkjs21rd2",
+     "name": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
+     "start": "2026-12-23T11:39:39Z",
+     "status": "investigating"
     },
     "27b7ccx9s67k": {
      "end": "2026-11-03T21:16:13Z",
@@ -2651,12 +2659,12 @@
      "status": "resolved"
     },
     "qzjhm995z7vd": {
-     "end": null,
+     "end": "2026-12-23T12:24:18Z",
      "impact": "minor",
      "link": "https://stspg.io/1s6dkq4lkqyc",
      "name": "Initia (INIT) Funding Delays",
      "start": "2026-12-16T15:15:59Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "r2s4zf1wsdxf": {
      "end": "2026-10-15T10:28:55Z",

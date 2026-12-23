@@ -1856,6 +1856,14 @@
      "start": "2026-08-25T23:14:32Z",
      "status": "resolved"
     },
+    "vrz38cvccyw2": {
+     "end": "2026-12-22T23:11:27Z",
+     "impact": "none",
+     "link": "https://stspg.io/dvpc61stlzpd",
+     "name": "We are currently experiencing issues with OneDrive connections",
+     "start": "2026-12-22T22:25:47Z",
+     "status": "resolved"
+    },
     "vv8tcb8dzh16": {
      "end": "2026-09-09T22:35:21Z",
      "impact": "major",
@@ -4231,7 +4239,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Incorrect geo location for some Cloudflare WARP users",
+   "incident": "Durable Objects and Downstream Service Errors in Western North America",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -5016,6 +5024,14 @@
      "name": "Increased HTTP 5xx Errors in Bangkok, Thailand region",
      "start": "2026-11-28T14:33:43Z",
      "status": "resolved"
+    },
+    "h3h17rt2ph5g": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
+     "name": "Durable Objects and Downstream Service Errors in Western North America",
+     "start": "2026-12-23T02:02:42Z",
+     "status": "investigating"
     },
     "h6fgl47h6iht": {
      "end": "2026-10-28T21:12:24Z",

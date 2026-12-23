@@ -1,0 +1,9 @@
+CYGON Threat of the Day · Dec 23
+
+🔴 Exploited in the wild: Apple iOS and iPadOS CVE-2026-145459 (CISA KEV)
+
+🌍 Most flagged IPs today: United States (44,177)
+🧨 Fresh CVE: XONA CSG CVE-2026-19180, CVSS 9.4
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

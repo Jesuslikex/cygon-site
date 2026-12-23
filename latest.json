@@ -1,43 +1,43 @@
 {
- "date": "2026-12-22",
- "headline": "cve",
- "headlineId": "CVE-2026-156901",
- "text": "CYGON Threat of the Day · Dec 22\n\n🧨 Fresh CVE: GL.iNet GL-MT3000 CVE-2026-156901, CVSS 10\n\n🌍 Most flagged IPs today: United States (45,020)\n🔴 Exploited in the wild: Mitel MiCollab CVE-2026-155117 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 272,
+ "date": "2026-12-23",
+ "headline": "kev",
+ "headlineId": "CVE-2026-145459",
+ "text": "CYGON Threat of the Day · Dec 23\n\n🔴 Exploited in the wild: Apple iOS and iPadOS CVE-2026-145459 (CISA KEV)\n\n🌍 Most flagged IPs today: United States (44,177)\n🧨 Fresh CVE: XONA CSG CVE-2026-19180, CVSS 9.4\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 269,
  "facts": {
   "kev": {
-   "id": "CVE-2026-155117",
-   "what": "Mitel MiCollab",
-   "flaw": "Untrusted Search Path",
-   "added": "2026-12-18",
-   "age": 4,
+   "id": "CVE-2026-145459",
+   "what": "Apple iOS and iPadOS",
+   "flaw": "SQL Injection",
+   "added": "2026-12-22",
+   "age": 1,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-156901",
-   "what": "GL.iNet GL-MT3000",
-   "score": 10,
+   "id": "CVE-2026-19180",
+   "what": "XONA CSG",
+   "score": 9.4,
    "sev": "CRITICAL",
-   "desc": "A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-"
+   "desc": "Missing authentication for critical function vulnerability in XONA CSG.\n\nThis issue affects CSG: 5.3.0."
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 45020,
-   "total": 157130,
-   "pct": 29
+   "n": 44177,
+   "total": 156132,
+   "pct": 28
   },
   "outage": {
-   "svc": "Kraken",
-   "name": "TAC (TAC) - The Open Network Funding Delays",
-   "impact": "minor",
-   "ongoing": true
+   "svc": "GitHub",
+   "name": "Missing Code Scanning/Quality runs on some PRs",
+   "impact": "critical",
+   "ongoing": false
   }
  },
- "snapshot": "2026-12-22T14:55Z",
+ "snapshot": "2026-12-23T14:47Z",
  "prev": {
-  "date": "2026-12-21",
-  "headline": "kev",
-  "headlineId": "CVE-2026-155117"
+  "date": "2026-12-22",
+  "headline": "cve",
+  "headlineId": "CVE-2026-156901"
  }
 }

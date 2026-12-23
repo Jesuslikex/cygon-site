@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-23",
+ "headline": "kev",
+ "headlineId": "CVE-2026-145459",
+ "text": "CYGON Threat of the Day · Dec 23\n\n🔴 Exploited in the wild: Apple iOS and iPadOS CVE-2026-145459 (CISA KEV)\n\n🌍 Most flagged IPs today: United States (44,177)\n🧨 Fresh CVE: XONA CSG CVE-2026-19180, CVSS 9.4\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 269,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-145459",
+   "what": "Apple iOS and iPadOS",
+   "flaw": "SQL Injection",
+   "added": "2026-12-22",
+   "age": 1,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-19180",
+   "what": "XONA CSG",
+   "score": 9.4,
+   "sev": "CRITICAL",
+   "desc": "Missing authentication for critical function vulnerability in XONA CSG.\n\nThis issue affects CSG: 5.3.0."
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 44177,
+   "total": 156132,
+   "pct": 28
+  },
+  "outage": {
+   "svc": "GitHub",
+   "name": "Missing Code Scanning/Quality runs on some PRs",
+   "impact": "critical",
+   "ongoing": false
+  }
+ },
+ "snapshot": "2026-12-23T14:47Z",
+ "prev": null
+}

@@ -4239,7 +4239,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Durable Objects and Downstream Service Errors in Western North America",
+   "incident": "Incorrect geo location for some Cloudflare WARP users",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -5026,12 +5026,12 @@
      "status": "resolved"
     },
     "h3h17rt2ph5g": {
-     "end": null,
+     "end": "2026-12-23T02:43:37Z",
      "impact": "minor",
      "link": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
      "name": "Durable Objects and Downstream Service Errors in Western North America",
      "start": "2026-12-23T02:02:42Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "h6fgl47h6iht": {
      "end": "2026-10-28T21:12:24Z",
@@ -5039,6 +5039,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/h6fgl47h6iht",
      "name": "Increased latency and error rate for R2 in ENAM",
      "start": "2026-10-28T21:01:39Z",
+     "status": "resolved"
+    },
+    "hbkppuwxmyjw": {
+     "end": "2026-12-23T07:30:10Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw",
+     "name": "Increased latency and cache purge delays in London, UK",
+     "start": "2026-12-23T03:12:47Z",
      "status": "resolved"
     },
     "hy3lj647bygg": {

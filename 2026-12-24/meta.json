@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-24",
+ "headline": "kev",
+ "headlineId": "CVE-2026-156442",
+ "text": "CYGON Threat of the Day · Dec 24\n\n🔴 CISA confirms Quantum CatDV CVE-2026-156442 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (43,599)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 237,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-156442",
+   "what": "Quantum CatDV",
+   "flaw": "Server Improper Neutralization of Special Elements used in an SQL Command",
+   "added": "2026-12-23",
+   "age": 1,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-155451",
+   "what": "Netskope Inc. Netskope Private Access",
+   "score": 8.3,
+   "sev": "HIGH",
+   "desc": "Netskope is notified about the Broken Object Level Authorization (BOLA) issue on Netskope Private Access (NPA) enrollment endpoint in which JWT claims are not validated properly fo"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 43599,
+   "total": 154426,
+   "pct": 28
+  },
+  "outage": {
+   "svc": "Kraken",
+   "name": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-12-24T14:47Z",
+ "prev": null
+}

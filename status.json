@@ -6291,14 +6291,6 @@
      "start": "2026-11-04T17:40:33Z",
      "status": "resolved"
     },
-    "hcbtzksccj2f": {
-     "end": "2026-08-26T16:07:52Z",
-     "impact": "minor",
-     "link": "https://stspg.io/4s4bvnc0frrj",
-     "name": "Disruption with some GitHub services",
-     "start": "2026-08-26T15:09:03Z",
-     "status": "resolved"
-    },
     "hnf21m9jkl3c": {
      "end": "2026-11-10T17:55:03Z",
      "impact": "critical",
@@ -6625,14 +6617,6 @@
      "link": "https://stspg.io/4vdghm7tycm4",
      "name": "Incident with Webhooks and Actions",
      "start": "2026-11-09T10:00:35Z",
-     "status": "resolved"
-    },
-    "y1t7p9fzrlj2": {
-     "end": "2026-08-26T18:01:30Z",
-     "impact": "critical",
-     "link": "https://stspg.io/pg14nv9m3095",
-     "name": "Incident with Actions",
-     "start": "2026-08-26T15:11:58Z",
      "status": "resolved"
     },
     "zw1hbx2yyhvr": {

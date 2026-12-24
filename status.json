@@ -1840,14 +1840,6 @@
      "start": "2026-11-17T19:36:39Z",
      "status": "resolved"
     },
-    "t5y9w8skf214": {
-     "end": "2026-08-26T11:01:25Z",
-     "impact": "minor",
-     "link": "https://stspg.io/m932x061cpmc",
-     "name": "Some Dropbox Protect features are not working correctly",
-     "start": "2026-08-25T23:14:32Z",
-     "status": "resolved"
-    },
     "vrz38cvccyw2": {
      "end": "2026-12-22T23:11:27Z",
      "impact": "none",
@@ -1872,7 +1864,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
+   "incident": "Onyx (XCN) deposits degraded performance.",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -2065,6 +2057,14 @@
      "name": "SUI (SUI) Funding Delays",
      "start": "2026-10-26T09:39:34Z",
      "status": "resolved"
+    },
+    "4z1jmkk2mxnx": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/dvtn6vt765pb",
+     "name": "Onyx (XCN) deposits degraded performance.",
+     "start": "2026-12-24T13:48:50Z",
+     "status": "investigating"
     },
     "5150xhmyywwg": {
      "end": "2026-10-07T04:29:46Z",
@@ -4911,6 +4911,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6",
      "name": "Issues with Sending Email on recent workers paid accounts",
      "start": "2026-12-03T20:51:38Z",
+     "status": "resolved"
+    },
+    "dhbos9v47xo3": {
+     "end": "2026-12-24T10:04:55Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/dhbos9v47xo3",
+     "name": "Increased HTTP 522 Errors in Frankfurt, Germany",
+     "start": "2026-12-24T09:28:05Z",
      "status": "resolved"
     },
     "dk2obcyw2aew": {

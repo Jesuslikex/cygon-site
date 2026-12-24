@@ -5049,6 +5049,14 @@
      "start": "2026-12-23T03:12:47Z",
      "status": "resolved"
     },
+    "hv3mif375if3": {
+     "end": "2026-12-24T02:36:33Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/hv3mif375if3",
+     "name": "Elevated errors when creating Workers with static assets",
+     "start": "2026-12-24T02:15:52Z",
+     "status": "resolved"
+    },
     "hy3lj647bygg": {
      "end": "2026-12-05T16:13:01Z",
      "impact": "minor",
@@ -5487,6 +5495,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/pjdo8v7olx8x",
      "name": "Elevated R2 and Stream Error Rates in Tel Aviv",
      "start": "2026-12-03T19:46:32Z",
+     "status": "resolved"
+    },
+    "pjzreomy4hq0": {
+     "end": "2026-12-23T21:18:00Z",
+     "impact": "none",
+     "link": "https://www.cloudflarestatus.com/incidents/pjzreomy4hq0",
+     "name": "Network Performance Issues in Queretaro, Mexico",
+     "start": "2026-12-24T06:56:02Z",
      "status": "resolved"
     },
     "pnfv9wfy2q4y": {
@@ -6709,14 +6725,6 @@
      "link": "https://stspg.io/16064cy91gh1",
      "name": "Elevated Sandbox and Blob request latency and errors",
      "start": "2026-11-10T21:04:28Z",
-     "status": "resolved"
-    },
-    "75b4vyf7cm69": {
-     "end": "2026-08-26T04:28:31Z",
-     "impact": "major",
-     "link": "https://stspg.io/119clbk6991s",
-     "name": "Failures logging in with Vercel CLI",
-     "start": "2026-08-26T03:06:11Z",
      "status": "resolved"
     },
     "b6s5qz7tj35w": {

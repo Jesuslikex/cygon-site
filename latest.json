@@ -1,43 +1,43 @@
 {
- "date": "2026-12-24",
- "headline": "kev",
- "headlineId": "CVE-2026-156442",
- "text": "CYGON Threat of the Day · Dec 24\n\n🔴 CISA confirms Quantum CatDV CVE-2026-156442 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (43,599)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 237,
+ "date": "2026-12-25",
+ "headline": "country",
+ "headlineId": "US",
+ "text": "CYGON Threat of the Day · Dec 25\n\n🌍 United States hosts the most IPs on today's blocklists: 41,825 (28% of 149,931).\n\n🔴 Exploited in the wild: Quantum CatDV CVE-2026-156442 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 248,
  "facts": {
   "kev": {
    "id": "CVE-2026-156442",
    "what": "Quantum CatDV",
    "flaw": "Server Improper Neutralization of Special Elements used in an SQL Command",
    "added": "2026-12-23",
-   "age": 1,
+   "age": 2,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-155451",
-   "what": "Netskope Inc. Netskope Private Access",
-   "score": 8.3,
+   "id": "CVE-2026-159657",
+   "what": "OpenAirInterface oai-cn5g-smf",
+   "score": 8.7,
    "sev": "HIGH",
-   "desc": "Netskope is notified about the Broken Object Level Authorization (BOLA) issue on Netskope Private Access (NPA) enrollment endpoint in which JWT claims are not validated properly fo"
+   "desc": "A vulnerability was identified in OpenAirInterface oai-cn5g-smf up to 2.2.2. Affected is an unknown function of the file src/api-server/smf-http2-server.cpp of the component Nsmf_E"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 43599,
-   "total": 154426,
+   "n": 41825,
+   "total": 149931,
    "pct": 28
   },
   "outage": {
    "svc": "Kraken",
-   "name": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
+   "name": "Onyx (XCN) deposits degraded performance.",
    "impact": "minor",
    "ongoing": true
   }
  },
- "snapshot": "2026-12-24T14:47Z",
+ "snapshot": "2026-12-25T14:40Z",
  "prev": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "headline": "kev",
-  "headlineId": "CVE-2026-145459"
+  "headlineId": "CVE-2026-156442"
  }
 }

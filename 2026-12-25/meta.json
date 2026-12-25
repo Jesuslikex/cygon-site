@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-25",
+ "headline": "country",
+ "headlineId": "US",
+ "text": "CYGON Threat of the Day · Dec 25\n\n🌍 United States hosts the most IPs on today's blocklists: 41,825 (28% of 149,931).\n\n🔴 Exploited in the wild: Quantum CatDV CVE-2026-156442 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 248,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-156442",
+   "what": "Quantum CatDV",
+   "flaw": "Server Improper Neutralization of Special Elements used in an SQL Command",
+   "added": "2026-12-23",
+   "age": 2,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-159657",
+   "what": "OpenAirInterface oai-cn5g-smf",
+   "score": 8.7,
+   "sev": "HIGH",
+   "desc": "A vulnerability was identified in OpenAirInterface oai-cn5g-smf up to 2.2.2. Affected is an unknown function of the file src/api-server/smf-http2-server.cpp of the component Nsmf_E"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 41825,
+   "total": 149931,
+   "pct": 28
+  },
+  "outage": {
+   "svc": "Kraken",
+   "name": "Onyx (XCN) deposits degraded performance.",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-12-25T14:40Z",
+ "prev": null
+}

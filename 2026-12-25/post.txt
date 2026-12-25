@@ -1,0 +1,8 @@
+CYGON Threat of the Day · Dec 25
+
+🌍 United States hosts the most IPs on today's blocklists: 41,825 (28% of 149,931).
+
+🔴 Exploited in the wild: Quantum CatDV CVE-2026-156442 (CISA KEV)
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

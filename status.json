@@ -1580,6 +1580,14 @@
      "start": "2026-11-12T00:37:27Z",
      "status": "resolved"
     },
+    "tzf8cpj42534": {
+     "end": "2026-12-25T10:39:02Z",
+     "impact": "minor",
+     "link": "https://stspg.io/t8mhqtyvxf7w",
+     "name": "Delayed Sends and Receives - Solana",
+     "start": "2026-12-25T09:14:32Z",
+     "status": "resolved"
+    },
     "vvcvx7fq295v": {
      "end": "2026-10-26T15:50:47Z",
      "impact": "none",
@@ -6577,14 +6585,6 @@
      "link": "https://stspg.io/7yw63xl9ztrv",
      "name": "Incident with Actions and Checks API",
      "start": "2026-11-09T18:12:37Z",
-     "status": "resolved"
-    },
-    "tx9qn4khd664": {
-     "end": "2026-08-27T12:12:58Z",
-     "impact": "critical",
-     "link": "https://stspg.io/573gc8p4328b",
-     "name": "Incident with Copilot AI Model Providers",
-     "start": "2026-08-27T10:04:52Z",
      "status": "resolved"
     },
     "v78mpshn6902": {

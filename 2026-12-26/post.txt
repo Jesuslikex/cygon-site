@@ -1,0 +1,8 @@
+CYGON Threat of the Day · Dec 26
+
+🔴 CISA confirms Quantum CatDV CVE-2026-156442 is being exploited in the wild. Patch now.
+
+🌍 Most flagged IPs today: United States (42,018)
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

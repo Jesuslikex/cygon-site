@@ -1,30 +1,30 @@
 {
- "date": "2026-12-25",
- "headline": "country",
- "headlineId": "US",
- "text": "CYGON Threat of the Day · Dec 25\n\n🌍 United States hosts the most IPs on today's blocklists: 41,825 (28% of 149,931).\n\n🔴 Exploited in the wild: Quantum CatDV CVE-2026-156442 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 248,
+ "date": "2026-12-26",
+ "headline": "kev",
+ "headlineId": "CVE-2026-156442",
+ "text": "CYGON Threat of the Day · Dec 26\n\n🔴 CISA confirms Quantum CatDV CVE-2026-156442 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (42,018)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 237,
  "facts": {
   "kev": {
    "id": "CVE-2026-156442",
    "what": "Quantum CatDV",
    "flaw": "Server Improper Neutralization of Special Elements used in an SQL Command",
    "added": "2026-12-23",
-   "age": 2,
+   "age": 3,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-159657",
-   "what": "OpenAirInterface oai-cn5g-smf",
-   "score": 8.7,
-   "sev": "HIGH",
-   "desc": "A vulnerability was identified in OpenAirInterface oai-cn5g-smf up to 2.2.2. Affected is an unknown function of the file src/api-server/smf-http2-server.cpp of the component Nsmf_E"
+   "id": "CVE-2023-54430",
+   "what": "EventSource eventsource",
+   "score": 9.1,
+   "sev": "CRITICAL",
+   "desc": "eventsource 1.0.0 before 3.0.0 contains an improper certificate validation vulnerability in the EventSource constructor that disables TLS verification when eventSourceInitDict omit"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 41825,
-   "total": 149931,
+   "n": 42018,
+   "total": 152564,
    "pct": 28
   },
   "outage": {
@@ -34,10 +34,10 @@
    "ongoing": true
   }
  },
- "snapshot": "2026-12-25T14:40Z",
+ "snapshot": "2026-12-26T14:05Z",
  "prev": {
-  "date": "2026-12-24",
-  "headline": "kev",
-  "headlineId": "CVE-2026-156442"
+  "date": "2026-12-25",
+  "headline": "country",
+  "headlineId": "US"
  }
 }

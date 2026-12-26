@@ -2450,6 +2450,14 @@
      "start": "2026-11-23T12:52:12Z",
      "status": "resolved"
     },
+    "j8ntdpz9bl5s": {
+     "end": "2026-12-26T03:12:07Z",
+     "impact": "minor",
+     "link": "https://stspg.io/ln06mtbvg0s5",
+     "name": "Solana (SOL) Deposit Delays",
+     "start": "2026-12-26T02:38:27Z",
+     "status": "resolved"
+    },
     "jkm5tq0rzsc3": {
      "end": "2026-11-04T18:04:29Z",
      "impact": "minor",

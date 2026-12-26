@@ -1018,7 +1018,7 @@
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
    "description": "All Systems Operational",
-   "incident": "Disabled Sends/Receives - SEIEVM Network",
+   "incident": "Delayed Sends and Receives - Solana Network",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -1116,6 +1116,14 @@
      "start": "2026-09-21T17:14:07Z",
      "status": "resolved"
     },
+    "597rkt6rvlgd": {
+     "end": "2026-12-26T22:32:27Z",
+     "impact": "none",
+     "link": "https://stspg.io/2w3s7jdrj852",
+     "name": "Delayed Sends and Receives - Solana Network",
+     "start": "2026-12-26T20:55:13Z",
+     "status": "resolved"
+    },
     "5m9wv3m28yjw": {
      "end": "2026-11-18T13:33:47Z",
      "impact": "none",
@@ -1147,6 +1155,14 @@
      "name": "Delayed Sends and Receives - Aleo Network",
      "start": "2026-09-18T23:41:08Z",
      "status": "resolved"
+    },
+    "6yknf8kz188n": {
+     "end": null,
+     "impact": "none",
+     "link": "https://stspg.io/kp580nb3ky3w",
+     "name": "Delayed Sends and Receives - Solana Network",
+     "start": "2026-12-26T23:18:16Z",
+     "status": "investigating"
     },
     "82hyfnl2mgl1": {
      "end": "2026-09-23T20:40:38Z",
@@ -4599,6 +4615,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/4x5x2l0xduu8",
      "name": "Increased HTTP Errors in Oran, Algeria",
      "start": "2026-12-09T18:25:09Z",
+     "status": "resolved"
+    },
+    "51k7cxbjprwx": {
+     "end": "2026-12-26T22:28:34Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/51k7cxbjprwx",
+     "name": "Dashboard unavailable for some users",
+     "start": "2026-12-26T21:54:56Z",
      "status": "resolved"
     },
     "5831aw44ia7i": {

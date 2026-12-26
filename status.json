@@ -1880,7 +1880,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Onyx (XCN) deposits degraded performance.",
+   "incident": "Gno.land (GNOT) Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -2809,6 +2809,14 @@
      "name": "Peaq - (PEAQ) Funding Delays",
      "start": "2026-12-03T00:13:18Z",
      "status": "resolved"
+    },
+    "x5x6kxhs5252": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/ss1w28t74x16",
+     "name": "Gno.land (GNOT) Funding Delays",
+     "start": "2026-12-26T13:17:37Z",
+     "status": "identified"
     },
     "xtqfqd49s6gz": {
      "end": "2026-11-26T16:56:47Z",

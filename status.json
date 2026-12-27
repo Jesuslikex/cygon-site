@@ -4303,7 +4303,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Incorrect geo location for some Cloudflare WARP users",
+   "incident": "Dashboard unavailable for some users",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -5792,6 +5792,14 @@
      "name": "Access Configuration Update Delays",
      "start": "2026-12-08T17:20:54Z",
      "status": "resolved"
+    },
+    "v17wnpxzsg3p": {
+     "end": null,
+     "impact": "none",
+     "link": "https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p",
+     "name": "Dashboard unavailable for some users",
+     "start": "2026-12-27T21:22:27Z",
+     "status": "monitoring"
     },
     "v7x1svm4k0n6": {
      "end": "2026-12-15T23:22:36Z",

@@ -1204,6 +1204,14 @@
      "start": "2026-12-12T19:50:15Z",
      "status": "resolved"
     },
+    "bk5f2jylk4ww": {
+     "end": "2026-12-27T01:22:37Z",
+     "impact": "minor",
+     "link": "https://stspg.io/h55d867gt82g",
+     "name": "Coinbase Developer Platform Payments - Degraded Performance",
+     "start": "2026-12-27T00:23:37Z",
+     "status": "resolved"
+    },
     "cdv950j6v7vg": {
      "end": "2026-10-09T15:34:56Z",
      "impact": "minor",

@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-27",
+ "headline": "cve",
+ "headlineId": "CVE-2026-160176",
+ "text": "CYGON Threat of the Day · Dec 27\n\n🧨 Fresh CVE: D-Link DCS-6501LH CVE-2026-160176, CVSS 10\n\n🌍 Most flagged IPs today: United States (40,916)\n🔴 Exploited in the wild: Quantum CatDV CVE-2026-156442 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 271,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-156442",
+   "what": "Quantum CatDV",
+   "flaw": "Server Improper Neutralization of Special Elements used in an SQL Command",
+   "added": "2026-12-23",
+   "age": 4,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-160176",
+   "what": "D-Link DCS-6501LH",
+   "score": 10,
+   "sev": "CRITICAL",
+   "desc": "A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command in"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 40916,
+   "total": 150327,
+   "pct": 27
+  },
+  "outage": {
+   "svc": "Kraken",
+   "name": "Gno.land (GNOT) Funding Delays",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-12-27T14:26Z",
+ "prev": null
+}

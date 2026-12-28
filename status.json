@@ -1018,7 +1018,7 @@
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
    "description": "All Systems Operational",
-   "incident": "Disabled Sends/Receives - SEIEVM Network",
+   "incident": "",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -1485,12 +1485,12 @@
      "status": "resolved"
     },
     "nvdtd2pb84tw": {
-     "end": null,
+     "end": "2026-12-28T05:28:31Z",
      "impact": "none",
      "link": "https://stspg.io/jfmjx66005ct",
      "name": "Disabled Sends/Receives - SEIEVM Network",
      "start": "2026-12-25T01:01:55Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "p2b1prp7xcbx": {
      "end": "2026-09-22T01:55:55Z",

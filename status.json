@@ -1018,7 +1018,7 @@
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
    "description": "All Systems Operational",
-   "incident": "",
+   "incident": "Delayed Deposits - USDC on Base",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -1211,6 +1211,14 @@
      "name": "Coinbase Developer Platform Payments - Degraded Performance",
      "start": "2026-12-27T00:23:37Z",
      "status": "resolved"
+    },
+    "bpnc3712b2qf": {
+     "end": null,
+     "impact": "none",
+     "link": "https://stspg.io/l03khp0df9zg",
+     "name": "Delayed Deposits - USDC on Base",
+     "start": "2026-12-28T18:00:11Z",
+     "status": "investigating"
     },
     "cdv950j6v7vg": {
      "end": "2026-10-09T15:34:56Z",
@@ -1904,7 +1912,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Gno.land (GNOT) Funding Delays",
+   "incident": "TRON (TRX) Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -2050,6 +2058,14 @@
      "start": "2026-12-05T00:03:55Z",
      "status": "resolved"
     },
+    "3nk8qtxnp833": {
+     "end": "2026-12-28T16:30:47Z",
+     "impact": "minor",
+     "link": "https://stspg.io/9bt8s6x75dwn",
+     "name": "SOXLx withdrawals delayed",
+     "start": "2026-12-28T12:31:06Z",
+     "status": "resolved"
+    },
     "43n8s97kz3bq": {
      "end": "2026-12-03T21:11:50Z",
      "impact": "minor",
@@ -2099,12 +2115,12 @@
      "status": "resolved"
     },
     "4z1jmkk2mxnx": {
-     "end": null,
+     "end": "2026-12-28T16:13:31Z",
      "impact": "minor",
      "link": "https://stspg.io/dvtn6vt765pb",
      "name": "Onyx (XCN) deposits degraded performance.",
      "start": "2026-12-24T13:48:50Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "5150xhmyywwg": {
      "end": "2026-10-07T04:29:46Z",
@@ -2729,6 +2745,14 @@
      "name": "US Dollar (USD) - Plaid Funding Delays",
      "start": "2026-12-11T16:13:37Z",
      "status": "resolved"
+    },
+    "r57wf4gqrmv9": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/rk8t077dnhb9",
+     "name": "TRON (TRX) Funding Delays",
+     "start": "2026-12-28T16:02:31Z",
+     "status": "investigating"
     },
     "rcyhl2cts1n6": {
      "end": "2026-12-03T19:01:29Z",
@@ -4601,6 +4625,14 @@
      "start": "2026-11-20T05:00:56Z",
      "status": "resolved"
     },
+    "4m4ump8uy66q": {
+     "end": "2026-12-28T15:35:37Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/4m4ump8uy66q",
+     "name": "AI Search Billing",
+     "start": "2026-12-28T15:27:09Z",
+     "status": "resolved"
+    },
     "4qxszy04pdjw": {
      "end": "2026-11-11T07:45:00Z",
      "impact": "minor",
@@ -5279,6 +5311,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/kwqke6nmketa",
      "name": "Increased HTTP 530 Errors in Seattle",
      "start": "2026-11-24T22:55:21Z",
+     "status": "resolved"
+    },
+    "kxgowb1vekx6": {
+     "end": "2026-12-28T18:10:00Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6",
+     "name": "Network Route Leak",
+     "start": "2026-12-28T18:25:50Z",
      "status": "resolved"
     },
     "l0gsc0sccx2v": {

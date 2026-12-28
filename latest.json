@@ -1,31 +1,31 @@
 {
- "date": "2026-12-27",
- "headline": "cve",
- "headlineId": "CVE-2026-160176",
- "text": "CYGON Threat of the Day · Dec 27\n\n🧨 Fresh CVE: D-Link DCS-6501LH CVE-2026-160176, CVSS 10\n\n🌍 Most flagged IPs today: United States (40,916)\n🔴 Exploited in the wild: Quantum CatDV CVE-2026-156442 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 271,
+ "date": "2026-12-28",
+ "headline": "country",
+ "headlineId": "US",
+ "text": "CYGON Threat of the Day · Dec 28\n\n🌍 United States hosts the most IPs on today's blocklists: 42,817 (28% of 153,868).\n\n🔴 Exploited in the wild: Quantum CatDV CVE-2026-156442 (CISA KEV)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 248,
  "facts": {
   "kev": {
    "id": "CVE-2026-156442",
    "what": "Quantum CatDV",
    "flaw": "Server Improper Neutralization of Special Elements used in an SQL Command",
    "added": "2026-12-23",
-   "age": 4,
+   "age": 5,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-160176",
-   "what": "D-Link DCS-6501LH",
-   "score": 10,
-   "sev": "CRITICAL",
-   "desc": "A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command in"
+   "id": "CVE-2026-161175",
+   "what": "arangodb python-arango-async",
+   "score": 8.8,
+   "sev": "HIGH",
+   "desc": "python-arango-async is the official asynchronous Python driver for ArangoDB. From 0.0.1 until 1.2.4, StandardCollection._build_filter_conditions in arangoasync/collection.py insert"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 40916,
-   "total": 150327,
-   "pct": 27
+   "n": 42817,
+   "total": 153868,
+   "pct": 28
   },
   "outage": {
    "svc": "Kraken",
@@ -34,10 +34,10 @@
    "ongoing": true
   }
  },
- "snapshot": "2026-12-27T14:26Z",
+ "snapshot": "2026-12-28T17:39Z",
  "prev": {
-  "date": "2026-12-26",
-  "headline": "kev",
-  "headlineId": "CVE-2026-156442"
+  "date": "2026-12-27",
+  "headline": "cve",
+  "headlineId": "CVE-2026-160176"
  }
 }

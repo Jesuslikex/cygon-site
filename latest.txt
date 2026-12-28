@@ -1,8 +1,7 @@
-CYGON Threat of the Day · Dec 27
+CYGON Threat of the Day · Dec 28
 
-🧨 Fresh CVE: D-Link DCS-6501LH CVE-2026-160176, CVSS 10
+🌍 United States hosts the most IPs on today's blocklists: 42,817 (28% of 153,868).
 
-🌍 Most flagged IPs today: United States (40,916)
 🔴 Exploited in the wild: Quantum CatDV CVE-2026-156442 (CISA KEV)
 
 Live tracker 👉 https://cygon.xyz

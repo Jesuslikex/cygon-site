@@ -1018,7 +1018,7 @@
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
    "description": "All Systems Operational",
-   "incident": "Delayed Deposits - USDC on Base",
+   "incident": "",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -1213,12 +1213,12 @@
      "status": "resolved"
     },
     "bpnc3712b2qf": {
-     "end": null,
+     "end": "2026-12-28T22:33:11Z",
      "impact": "none",
      "link": "https://stspg.io/l03khp0df9zg",
      "name": "Delayed Deposits - USDC on Base",
      "start": "2026-12-28T18:00:11Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "cdv950j6v7vg": {
      "end": "2026-10-09T15:34:56Z",
@@ -4277,6 +4277,14 @@
      "link": "https://stspg.io/m6mppqwpz6qt",
      "name": "Service degradation affecting comment and attachment features in Zoom Canvas in US region.",
      "start": "2026-09-22T10:19:04Z",
+     "status": "resolved"
+    },
+    "xz2dbg05ksc4": {
+     "end": "2026-12-28T23:42:52Z",
+     "impact": "minor",
+     "link": "https://stspg.io/b8fpb3z71xrv",
+     "name": "Service Degradation Affecting Zoom Android clients downloaded through Intune.",
+     "start": "2026-12-28T20:15:39Z",
      "status": "resolved"
     },
     "y4b9mvr00vgw": {

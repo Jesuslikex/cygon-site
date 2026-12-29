@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-29",
+ "headline": "kev",
+ "headlineId": "CVE-2026-155261",
+ "text": "CYGON Threat of the Day · Dec 29\n\n🔴 CISA confirms Rocket Software Rocket Terminal Emulator CVE-2026-155261 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (42,520)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 264,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-155261",
+   "what": "Rocket Software Rocket Terminal Emulator",
+   "flaw": "Missing Authentication for Critical Function",
+   "added": "2026-12-28",
+   "age": 1,
+   "ransom": false
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 42520,
+   "total": 151802,
+   "pct": 28
+  },
+  "outage": {
+   "svc": "Kraken",
+   "name": "Gno.land (GNOT) Funding Delays",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-12-29T15:43Z",
+ "prev": null
+}

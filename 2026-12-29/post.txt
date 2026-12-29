@@ -1,0 +1,8 @@
+CYGON Threat of the Day · Dec 29
+
+🔴 CISA confirms Rocket Software Rocket Terminal Emulator CVE-2026-155261 is being exploited in the wild. Patch now.
+
+🌍 Most flagged IPs today: United States (42,520)
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

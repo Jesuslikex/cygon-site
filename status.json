@@ -1912,7 +1912,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Gno.land (GNOT) Funding Delays",
+   "incident": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -2024,7 +2024,7 @@
      "link": "https://stspg.io/40nzkjs21rd2",
      "name": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
      "start": "2026-12-23T11:39:39Z",
-     "status": "investigating"
+     "status": "identified"
     },
     "27b7ccx9s67k": {
      "end": "2026-11-03T21:16:13Z",

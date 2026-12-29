@@ -1912,7 +1912,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "TRON (TRX) Funding Delays",
+   "incident": "Gno.land (GNOT) Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -2747,12 +2747,12 @@
      "status": "resolved"
     },
     "r57wf4gqrmv9": {
-     "end": null,
+     "end": "2026-12-29T09:45:23Z",
      "impact": "minor",
      "link": "https://stspg.io/rk8t077dnhb9",
      "name": "TRON (TRX) Funding Delays",
      "start": "2026-12-28T16:02:31Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "rcyhl2cts1n6": {
      "end": "2026-12-03T19:01:29Z",
@@ -6217,14 +6217,6 @@
      "link": "https://stspg.io/zdk3zqt69fnz",
      "name": "Disruption with Dependabot Alerts",
      "start": "2026-10-23T14:58:48Z",
-     "status": "resolved"
-    },
-    "7fxts6gmq5gr": {
-     "end": "2026-08-31T09:58:14Z",
-     "impact": "minor",
-     "link": "https://stspg.io/8trzn5bjrtnn",
-     "name": "Elevated rate of errors for OpenAI models provided by Copilot",
-     "start": "2026-08-31T09:15:48Z",
      "status": "resolved"
     },
     "891rm8181xdf": {

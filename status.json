@@ -985,14 +985,6 @@
      "start": "2026-09-02T16:12:20Z",
      "status": "resolved"
     },
-    "xpz8zbrdkgs2": {
-     "end": "2026-09-01T00:49:17Z",
-     "impact": "major",
-     "link": "https://stspg.io/11m73f3r9hhd",
-     "name": "Some servers and other services (voice calls, activities) not available for some users",
-     "start": "2026-08-31T22:54:05Z",
-     "status": "resolved"
-    },
     "yb8bzhp6nd87": {
      "end": "2026-10-01T20:52:47Z",
      "impact": "minor",
@@ -4351,6 +4343,14 @@
      "link": "https://www.cloudflarestatus.com/incidents/03gc4o049emd",
      "name": "Issues with AI Security for Apps",
      "start": "2026-10-27T16:31:00Z",
+     "status": "resolved"
+    },
+    "0f4y1p51axmn": {
+     "end": "2026-12-30T02:56:39Z",
+     "impact": "minor",
+     "link": "https://www.cloudflarestatus.com/incidents/0f4y1p51axmn",
+     "name": "Errors on some R2 custom domains",
+     "start": "2026-12-30T01:35:05Z",
      "status": "resolved"
     },
     "0jozucwnpzy0": {

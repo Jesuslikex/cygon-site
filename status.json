@@ -849,6 +849,16 @@
    "name": "Vercel",
    "t": "2026-12-21T00:06:44Z",
    "to": "none"
+  },
+  {
+   "desc": "Partially Degraded Service",
+   "from": "none",
+   "host": "www.githubstatus.com",
+   "incident": "Run start delays for Actions runners",
+   "link": "https://www.githubstatus.com",
+   "name": "GitHub",
+   "t": "2026-12-30T23:33:08Z",
+   "to": "minor"
   }
  ],
  "hosts": {
@@ -1010,7 +1020,7 @@
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
    "description": "All Systems Operational",
-   "incident": "Disabled Trading & Send/Receives Delayed - Bittensor (TAO)",
+   "incident": "",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -1525,12 +1535,12 @@
      "status": "resolved"
     },
     "s6h7wngjbs7h": {
-     "end": null,
+     "end": "2026-12-30T23:08:38Z",
      "impact": "none",
      "link": "https://stspg.io/zbtf96zp7zs0",
      "name": "Disabled Trading & Send/Receives Delayed - Bittensor (TAO)",
      "start": "2026-12-30T07:20:15Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "sgsgw21dz2jb": {
      "end": "2026-11-20T22:48:35Z",
@@ -6048,8 +6058,8 @@
   },
   "www.githubstatus.com": {
    "coverage_from": "2026-08-21T14:00:00Z",
-   "description": "All Systems Operational",
-   "incident": "",
+   "description": "Partially Degraded Service",
+   "incident": "Run start delays for Actions runners",
    "incidents": {
     "07jlls0lbzmr": {
      "end": "2026-12-10T17:32:26Z",
@@ -6250,6 +6260,14 @@
      "name": "Disruption with Dependabot Alerts",
      "start": "2026-10-23T14:58:48Z",
      "status": "resolved"
+    },
+    "7tc25rmr251l": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/8nth7qgx66br",
+     "name": "Run start delays for Actions runners",
+     "start": "2026-12-30T20:05:27Z",
+     "status": "investigating"
     },
     "891rm8181xdf": {
      "end": "2026-11-18T09:34:15Z",
@@ -6748,9 +6766,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "none",
+   "indicator": "minor",
    "name": "GitHub",
-   "since": "2026-11-29T12:20:03Z"
+   "since": "2026-12-30T23:33:08Z"
   },
   "www.redditstatus.com": {
    "coverage_from": "2024-06-28T02:17:49Z",
@@ -6763,14 +6781,6 @@
      "link": "https://stspg.io/p1cwzf1yhftr",
      "name": "Apple iOS App - Apple Account login issues",
      "start": "2026-11-16T10:02:29Z",
-     "status": "resolved"
-    },
-    "s4ffy6g43v5h": {
-     "end": "2026-09-01T21:24:05Z",
-     "impact": "major",
-     "link": "https://stspg.io/96ds8tjds38r",
-     "name": "Elevated site errors",
-     "start": "2026-09-01T19:51:37Z",
      "status": "resolved"
     },
     "tdmx94fpl0y6": {
@@ -6805,14 +6815,6 @@
      "link": "https://stspg.io/l76txmwrzdcp",
      "name": "Vercel Auth login failures for pages with Deployment Protection enabled",
      "start": "2026-10-06T16:10:59Z",
-     "status": "resolved"
-    },
-    "1z2qkcjgfx3y": {
-     "end": "2026-09-01T20:58:43Z",
-     "impact": "major",
-     "link": "https://stspg.io/01mntryqfgdj",
-     "name": "Increased deployment failures",
-     "start": "2026-09-01T19:59:37Z",
      "status": "resolved"
     },
     "4lgcbsr7l8xn": {

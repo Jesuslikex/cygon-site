@@ -1912,7 +1912,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "TAC (TAC) - The Open Network Funding Delays",
+   "incident": "Bittensor (TAO) Funding and Custody Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -2518,9 +2518,9 @@
      "end": null,
      "impact": "minor",
      "link": "https://stspg.io/8k5d7vdvnxw7",
-     "name": "Bittensor (TAO) Funding Delays",
+     "name": "Bittensor (TAO) Funding and Custody Delays",
      "start": "2026-12-30T08:56:38Z",
-     "status": "investigating"
+     "status": "identified"
     },
     "k16r5rfykk3v": {
      "end": "2026-12-17T13:23:07Z",
@@ -4343,7 +4343,7 @@
   "www.cloudflarestatus.com": {
    "coverage_from": "2026-08-27T18:46:19Z",
    "description": "Partially Degraded Service",
-   "incident": "Network Interconnect issues in Phoenix",
+   "incident": "Incorrect geo location for some Cloudflare WARP users",
    "incidents": {
     "00dp7cliyqqt": {
      "end": "2026-11-24T21:35:41Z",
@@ -4362,12 +4362,12 @@
      "status": "resolved"
     },
     "0cff0oosv7m5": {
-     "end": null,
+     "end": "2026-12-30T14:07:14Z",
      "impact": "minor",
      "link": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5",
      "name": "Network Interconnect issues in Phoenix",
      "start": "2026-12-30T08:49:56Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "0f4y1p51axmn": {
      "end": "2026-12-30T02:56:39Z",
@@ -6147,6 +6147,14 @@
      "start": "2026-11-13T15:47:12Z",
      "status": "resolved"
     },
+    "2cybvqg9d47d": {
+     "end": "2026-12-30T16:21:37Z",
+     "impact": "minor",
+     "link": "https://stspg.io/hzv1n1cjyqfg",
+     "name": "Delays in Actions runner group updates",
+     "start": "2026-12-30T12:13:09Z",
+     "status": "resolved"
+    },
     "2dpbcq5j165n": {
      "end": "2026-10-01T17:56:54Z",
      "impact": "minor",
@@ -6433,14 +6441,6 @@
      "link": "https://stspg.io/16nsnk2th3rv",
      "name": "Incident with Git Operations and Pull Requests",
      "start": "2026-11-10T16:10:52Z",
-     "status": "resolved"
-    },
-    "jk2dy5h9yp3m": {
-     "end": "2026-09-01T16:01:21Z",
-     "impact": "minor",
-     "link": "https://stspg.io/0xbhhq84v4mt",
-     "name": "Delays in commit processing",
-     "start": "2026-09-01T15:00:22Z",
      "status": "resolved"
     },
     "khv5nj9qy2kk": {

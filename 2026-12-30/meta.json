@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-30",
+ "headline": "kev",
+ "headlineId": "CVE-2026-52728",
+ "text": "CYGON Threat of the Day · Dec 30\n\n🔴 CISA confirms pluginsGLPI GenericObject CVE-2026-52728 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (42,938)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 248,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-52728",
+   "what": "pluginsGLPI GenericObject",
+   "flaw": "Improper Control of Generation of Code",
+   "added": "2026-12-29",
+   "age": 1,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-162528",
+   "what": "miroslavpejic85 MiroTalk SFU",
+   "score": 8.8,
+   "sev": "HIGH",
+   "desc": "MiroTalk SFU before 3.1.93 contains a missing authentication vulnerability in the Socket.IO join handler in app/src/Server.js when HOST_USER_AUTH and HOST_USERS_FROM_DB are enabled"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 42938,
+   "total": 155676,
+   "pct": 28
+  },
+  "outage": {
+   "svc": "Kraken",
+   "name": "Bittensor (TAO) Funding Delays",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2026-12-30T14:59Z",
+ "prev": null
+}

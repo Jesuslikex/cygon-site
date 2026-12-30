@@ -1,0 +1,8 @@
+CYGON Threat of the Day · Dec 30
+
+🔴 CISA confirms pluginsGLPI GenericObject CVE-2026-52728 is being exploited in the wild. Patch now.
+
+🌍 Most flagged IPs today: United States (42,938)
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

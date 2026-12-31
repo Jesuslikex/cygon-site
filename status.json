@@ -859,6 +859,16 @@
    "name": "GitHub",
    "t": "2026-12-30T23:33:08Z",
    "to": "minor"
+  },
+  {
+   "desc": "All Systems Operational",
+   "from": "minor",
+   "host": "www.githubstatus.com",
+   "incident": "",
+   "link": "https://www.githubstatus.com",
+   "name": "GitHub",
+   "t": "2026-12-31T03:52:42Z",
+   "to": "none"
   }
  ],
  "hosts": {
@@ -6058,8 +6068,8 @@
   },
   "www.githubstatus.com": {
    "coverage_from": "2026-08-21T14:00:00Z",
-   "description": "Partially Degraded Service",
-   "incident": "Run start delays for Actions runners",
+   "description": "All Systems Operational",
+   "incident": "",
    "incidents": {
     "07jlls0lbzmr": {
      "end": "2026-12-10T17:32:26Z",
@@ -6262,12 +6272,12 @@
      "status": "resolved"
     },
     "7tc25rmr251l": {
-     "end": null,
+     "end": "2026-12-31T00:19:06Z",
      "impact": "minor",
      "link": "https://stspg.io/8nth7qgx66br",
      "name": "Run start delays for Actions runners",
      "start": "2026-12-30T20:05:27Z",
-     "status": "investigating"
+     "status": "resolved"
     },
     "891rm8181xdf": {
      "end": "2026-11-18T09:34:15Z",
@@ -6766,9 +6776,9 @@
      "status": "resolved"
     }
    },
-   "indicator": "minor",
+   "indicator": "none",
    "name": "GitHub",
-   "since": "2026-12-30T23:33:08Z"
+   "since": "2026-12-31T03:52:42Z"
   },
   "www.redditstatus.com": {
    "coverage_from": "2024-06-28T02:17:49Z",

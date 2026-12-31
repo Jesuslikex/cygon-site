@@ -1,43 +1,43 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "headline": "kev",
- "headlineId": "CVE-2026-52728",
- "text": "CYGON Threat of the Day · Dec 30\n\n🔴 CISA confirms pluginsGLPI GenericObject CVE-2026-52728 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (42,938)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
- "xLength": 248,
+ "headlineId": "CVE-2026-94182",
+ "text": "CYGON Threat of the Day · Dec 31\n\n🔴 CISA confirms PaperCut PaperCut NG/MF CVE-2026-94182 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (42,242)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 246,
  "facts": {
   "kev": {
-   "id": "CVE-2026-52728",
-   "what": "pluginsGLPI GenericObject",
-   "flaw": "Improper Control of Generation of Code",
-   "added": "2026-12-29",
+   "id": "CVE-2026-94182",
+   "what": "PaperCut PaperCut NG/MF",
+   "flaw": "NG/MF Weak Authentication",
+   "added": "2026-12-30",
    "age": 1,
    "ransom": false
   },
   "cve": {
-   "id": "CVE-2026-162528",
-   "what": "miroslavpejic85 MiroTalk SFU",
-   "score": 8.8,
+   "id": "CVE-2026-163563",
+   "what": "data-infra cube-studio",
+   "score": 7.1,
    "sev": "HIGH",
-   "desc": "MiroTalk SFU before 3.1.93 contains a missing authentication vulnerability in the Socket.IO join handler in app/src/Server.js when HOST_USER_AUTH and HOST_USERS_FROM_DB are enabled"
+   "desc": "Cube-studio before 2026.11.01 contains a missing authorization vulnerability in the K8s_View API that allows authenticated non-admin users to read other tenants' pod logs and metad"
   },
   "country": {
    "cc": "US",
    "name": "United States",
-   "n": 42938,
-   "total": 155676,
-   "pct": 28
+   "n": 42242,
+   "total": 155054,
+   "pct": 27
   },
   "outage": {
    "svc": "Kraken",
-   "name": "Bittensor (TAO) Funding Delays",
+   "name": "Gno.land (GNOT) Funding Delays",
    "impact": "minor",
    "ongoing": true
   }
  },
- "snapshot": "2026-12-30T14:59Z",
+ "snapshot": "2026-12-31T15:13Z",
  "prev": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "headline": "kev",
-  "headlineId": "CVE-2026-155261"
+  "headlineId": "CVE-2026-52728"
  }
 }

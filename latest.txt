@@ -1,8 +1,8 @@
-CYGON Threat of the Day · Dec 30
+CYGON Threat of the Day · Dec 31
 
-🔴 CISA confirms pluginsGLPI GenericObject CVE-2026-52728 is being exploited in the wild. Patch now.
+🔴 CISA confirms PaperCut PaperCut NG/MF CVE-2026-94182 is being exploited in the wild. Patch now.
 
-🌍 Most flagged IPs today: United States (42,938)
+🌍 Most flagged IPs today: United States (42,242)
 
 Live tracker 👉 https://cygon.xyz
 $CYGON #cybersecurity

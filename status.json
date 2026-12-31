@@ -997,14 +997,6 @@
      "start": "2026-09-24T02:08:27Z",
      "status": "resolved"
     },
-    "ty5bs3l7xgcf": {
-     "end": "2026-09-02T18:26:50Z",
-     "impact": "major",
-     "link": "https://stspg.io/1msh0252j36w",
-     "name": "Server Unavailability",
-     "start": "2026-09-02T16:12:20Z",
-     "status": "resolved"
-    },
     "yb8bzhp6nd87": {
      "end": "2026-10-01T20:52:47Z",
      "impact": "minor",
@@ -1932,7 +1924,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "TAC (TAC) - The Open Network Funding Delays",
+   "incident": "Gno.land (GNOT) Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",

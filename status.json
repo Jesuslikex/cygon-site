@@ -1932,7 +1932,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Bittensor (TAO) Funding and Custody Delays",
+   "incident": "TAC (TAC) - The Open Network Funding Delays",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -2535,12 +2535,12 @@
      "status": "resolved"
     },
     "jxpsvyxv8hhb": {
-     "end": null,
+     "end": "2026-12-31T10:32:25Z",
      "impact": "minor",
      "link": "https://stspg.io/8k5d7vdvnxw7",
      "name": "Bittensor (TAO) Funding and Custody Delays",
      "start": "2026-12-30T08:56:38Z",
-     "status": "identified"
+     "status": "resolved"
     },
     "k16r5rfykk3v": {
      "end": "2026-12-17T13:23:07Z",

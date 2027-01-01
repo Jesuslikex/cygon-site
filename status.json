@@ -957,14 +957,6 @@
      "start": "2026-10-30T15:23:30Z",
      "status": "resolved"
     },
-    "h3xfmqrqhqw3": {
-     "end": "2026-09-02T23:42:44Z",
-     "impact": "major",
-     "link": "https://stspg.io/ys9tgzwhjxtk",
-     "name": "Voice endpoint selection issues",
-     "start": "2026-09-02T23:26:42Z",
-     "status": "resolved"
-    },
     "lf84xp6q5qjc": {
      "end": "2026-09-03T15:37:47Z",
      "impact": "major",

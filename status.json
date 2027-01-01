@@ -957,14 +957,6 @@
      "start": "2026-10-30T15:23:30Z",
      "status": "resolved"
     },
-    "lf84xp6q5qjc": {
-     "end": "2026-09-03T15:37:47Z",
-     "impact": "major",
-     "link": "https://stspg.io/c16w1zbh6v2x",
-     "name": "Some servers unavailable",
-     "start": "2026-09-03T14:35:27Z",
-     "status": "resolved"
-    },
     "nrwykczfny3n": {
      "end": "2026-11-09T17:05:03Z",
      "impact": "major",
@@ -1916,7 +1908,7 @@
   "status.kraken.com": {
    "coverage_from": "2026-09-04T21:43:59Z",
    "description": "Partially Degraded Service",
-   "incident": "Gno.land (GNOT) Funding Delays",
+   "incident": "Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues",
    "incidents": {
     "074rbtn08wzw": {
      "end": "2026-10-07T22:25:47Z",
@@ -3577,7 +3569,7 @@
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
    "description": "All Systems Operational",
-   "incident": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
+   "incident": "",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -3673,14 +3665,6 @@
      "link": "https://stspg.io/98hq1m8jvmsy",
      "name": "Service Degradation Affecting Meeting AI Summary in EU Region",
      "start": "2026-12-01T07:24:57Z",
-     "status": "resolved"
-    },
-    "2zvhxwkw7j63": {
-     "end": "2026-09-03T14:00:48Z",
-     "impact": "none",
-     "link": "https://stspg.io/yhcywgp2hss5",
-     "name": "Service Degradation Affecting Zoom Phone and Contact Center Audio in US Region",
-     "start": "2026-09-03T13:42:21Z",
      "status": "resolved"
     },
     "46gxqcgp3jyt": {
@@ -3916,12 +3900,12 @@
      "status": "resolved"
     },
     "cmm3t5xk04ln": {
-     "end": null,
+     "end": "2027-01-01T07:59:38Z",
      "impact": "minor",
      "link": "https://stspg.io/2gy7bfrhxx48",
      "name": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
      "start": "2027-01-01T04:39:26Z",
-     "status": "monitoring"
+     "status": "resolved"
     },
     "cpn6krxwf1tn": {
      "end": "2026-11-16T17:39:24Z",
@@ -4305,14 +4289,6 @@
      "link": "https://stspg.io/b8fpb3z71xrv",
      "name": "Service Degradation Affecting Zoom Android clients downloaded through Intune.",
      "start": "2026-12-28T20:15:39Z",
-     "status": "resolved"
-    },
-    "y4b9mvr00vgw": {
-     "end": "2026-09-03T11:35:50Z",
-     "impact": "none",
-     "link": "https://stspg.io/jzqz8w2b45lc",
-     "name": "Service Degradation Affecting Zoom Phone and Contact Center Audio in Europe Region",
-     "start": "2026-09-03T11:15:59Z",
      "status": "resolved"
     },
     "ynlgp6grmqp1": {

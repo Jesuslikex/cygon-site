@@ -3551,6 +3551,14 @@
      "name": "Elevated errors and latency across several APIs",
      "start": "2026-12-20T01:03:17Z",
      "status": "resolved"
+    },
+    "01MB7AAGHASVXSPJ2ZP2PPWX8S": {
+     "end": "2026-12-31T20:09:00Z",
+     "impact": "minor",
+     "link": "https://status.openai.com/incidents/01MB7AAGHASVXSPJ2ZP2PPWX8S",
+     "name": "Elevated errors with ChatGPT Work and Projects",
+     "start": "2027-01-01T00:27:46Z",
+     "status": "resolved"
     }
    },
    "indicator": "none",
@@ -3569,7 +3577,7 @@
   "status.zoom.us": {
    "coverage_from": "2026-09-03T05:39:07Z",
    "description": "All Systems Operational",
-   "incident": "",
+   "incident": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
    "incidents": {
     "0hgqwjz0lzwf": {
      "end": "2026-09-10T17:06:28Z",
@@ -3907,6 +3915,14 @@
      "start": "2026-10-28T14:31:21Z",
      "status": "resolved"
     },
+    "cmm3t5xk04ln": {
+     "end": null,
+     "impact": "minor",
+     "link": "https://stspg.io/2gy7bfrhxx48",
+     "name": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
+     "start": "2027-01-01T04:39:26Z",
+     "status": "monitoring"
+    },
     "cpn6krxwf1tn": {
      "end": "2026-11-16T17:39:24Z",
      "impact": "minor",
@@ -3937,14 +3953,6 @@
      "link": "https://stspg.io/vdm18nms43cr",
      "name": "Subset of users may have experienced issues with Zoom Phone Voicemail and Recording",
      "start": "2026-12-14T14:53:44Z",
-     "status": "resolved"
-    },
-    "fypk8gvjj87k": {
-     "end": "2026-09-03T05:49:05Z",
-     "impact": "none",
-     "link": "https://stspg.io/ypw19k1pxscg",
-     "name": "Service degradation with In-Meeting summary for Indonesian language in the Singapore region",
-     "start": "2026-09-03T05:39:07Z",
      "status": "resolved"
     },
     "g4m0gcb6hq9f": {

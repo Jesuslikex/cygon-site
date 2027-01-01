@@ -1,0 +1,8 @@
+CYGON Threat of the Day · Jan 1
+
+🔴 CISA confirms Halo Service Solutions HaloPSA CVE-2026-160777 is being exploited in the wild. Patch now.
+
+🌍 Most flagged IPs today: United States (42,662)
+
+Live tracker 👉 https://cygon.xyz
+$CYGON #cybersecurity

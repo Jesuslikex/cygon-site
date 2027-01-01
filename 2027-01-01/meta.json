@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-01",
+ "headline": "kev",
+ "headlineId": "CVE-2026-160777",
+ "text": "CYGON Threat of the Day · Jan 1\n\n🔴 CISA confirms Halo Service Solutions HaloPSA CVE-2026-160777 is being exploited in the wild. Patch now.\n\n🌍 Most flagged IPs today: United States (42,662)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 253,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-160777",
+   "what": "Halo Service Solutions HaloPSA",
+   "flaw": "Authentication Bypass Using an Alternate Path or Channel",
+   "added": "2026-12-31",
+   "age": 1,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-163880",
+   "what": "Countly Countly Server",
+   "score": 8.7,
+   "sev": "HIGH",
+   "desc": "Countly Server before 24.05.53 and 25.03.0 before 25.03.53-LTS contains a prototype pollution vulnerability that allows unauthenticated attackers to pollute Object.prototype by sub"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 42662,
+   "total": 173111,
+   "pct": 25
+  },
+  "outage": {
+   "svc": "Zoom",
+   "name": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2027-01-01T15:45Z",
+ "prev": null
+}

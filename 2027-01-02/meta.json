@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-02",
+ "headline": "cve",
+ "headlineId": "CVE-2026-163832",
+ "text": "CYGON Threat of the Day · Jan 2\n\n🧨 Fresh CVE: Tenda HG9 CVE-2026-163832, CVSS 10\n\n🌍 Most flagged IPs today: United States (41,644)\n\nLive tracker 👉 https://cygon.xyz\n$CYGON #cybersecurity",
+ "xLength": 195,
+ "facts": {
+  "kev": {
+   "id": "CVE-2026-160777",
+   "what": "Halo Service Solutions HaloPSA",
+   "flaw": "Authentication Bypass Using an Alternate Path or Channel",
+   "added": "2026-12-31",
+   "age": 2,
+   "ransom": false
+  },
+  "cve": {
+   "id": "CVE-2026-163832",
+   "what": "Tenda HG9",
+   "score": 10,
+   "sev": "CRITICAL",
+   "desc": "A vulnerability was identified in Tenda HG9 and HG10 3.3.0-250113. This issue affects some unknown processing of the component tftpd. The manipulation leads to missing authenticati"
+  },
+  "country": {
+   "cc": "US",
+   "name": "United States",
+   "n": 41644,
+   "total": 173164,
+   "pct": 24
+  },
+  "outage": {
+   "svc": "Kraken",
+   "name": "Gno.land (GNOT) Funding Delays",
+   "impact": "minor",
+   "ongoing": true
+  }
+ },
+ "snapshot": "2027-01-02T14:23Z",
+ "prev": null
+}

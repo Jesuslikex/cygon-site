@@ -998,7 +998,7 @@
   "status.coinbase.com": {
    "coverage_from": "2026-09-17T06:50:14Z",
    "description": "All Systems Operational",
-   "incident": "",
+   "incident": "Delayed Sends & Receives - VARA",
    "incidents": {
     "0sldycvpmwz6": {
      "end": "2026-10-12T16:04:49Z",
@@ -1488,6 +1488,14 @@
      "start": "2026-09-22T01:28:22Z",
      "status": "resolved"
     },
+    "p2x3qnpfzz7p": {
+     "end": null,
+     "impact": "none",
+     "link": "https://stspg.io/lhwvvj7k9zl6",
+     "name": "Delayed Sends & Receives - VARA",
+     "start": "2027-01-02T05:44:50Z",
+     "status": "investigating"
+    },
     "p5vynslkgbjd": {
      "end": "2026-09-22T22:21:21Z",
      "impact": "none",
@@ -1826,14 +1834,6 @@
      "link": "https://stspg.io/3nkxmczlvvft",
      "name": "Dropbox is not working as expected for some users",
      "start": "2026-12-08T18:00:12Z",
-     "status": "resolved"
-    },
-    "9pw2xsg6vsr6": {
-     "end": "2026-09-04T05:02:56Z",
-     "impact": "minor",
-     "link": "https://stspg.io/rshdbf10lkv8",
-     "name": "Customer support via telephone may be unavailable for some users",
-     "start": "2026-09-03T22:13:35Z",
      "status": "resolved"
     },
     "h0w7s25x3j7z": {
@@ -4001,14 +4001,6 @@
      "link": "https://stspg.io/psnrrqd2wgz2",
      "name": "Service Degradation Affecting a subset of users with ZVA and ZoomMate",
      "start": "2026-11-10T01:08:06Z",
-     "status": "resolved"
-    },
-    "k4l03tnw5wwr": {
-     "end": "2026-09-04T05:35:57Z",
-     "impact": "none",
-     "link": "https://stspg.io/9bd10dj5yyrb",
-     "name": "Service Degradation Affecting Zoom Phone Audio in Japan",
-     "start": "2026-09-04T05:23:13Z",
      "status": "resolved"
     },
     "l8lk2p2v9sgr": {
